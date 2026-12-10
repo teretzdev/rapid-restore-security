@@ -10,10 +10,33 @@ Result so far, checked on Dec 10, 2026:
 |-------|--------|
 | Domain, rapidrestoresecurity.com and .net | **Clear.** Both are not registered. |
 | USPTO trademark | **One close mark.** RAPIDRESTORE, reg. 4088796, owned by Daikin Applied Americas Inc. Live. Computer and software services class. |
-| Missouri business registry | **Not checked yet.** The state site blocks automated requests. Do this one yourself. |
-| Exact name "Rapid Restore Security" | **No match found** in web search, in the USPTO files or in state listings. |
+| Missouri business registry | **Clear.** No active business uses "Rapid Restore" or "Restore Security". One old fictitious name is on file and it expired in 2012. The name-availability check for "Rapid Restore Security LLC" found nothing on file. |
+| Exact name "Rapid Restore Security" | **No match** in the Missouri registry, in web search or in the USPTO files. |
 
-So the name is not blocked, and not proven free. Two of the three checks are clear. The state check is still yours.
+So the name is free to use as far as these checks go. Nothing blocks it. The state makes the final call when it reads your filing.
+
+What the Missouri search showed (run in a browser on Dec 10, 2026, 5:14 to 5:16 PM)
+
+- "RAPID RESTORE", all words: **1 record.** "Rapid Restore", charter X01195149, type Fictitious Name (Domestic), status **Fictitious Expired**, created 1/10/2012, no registered agent listed. An expired fictitious name is not an active business. It does not block you.
+- "RESTORE SECURITY", all words: **0 records.**
+- "RAPID RESTORE SECURITY", all words: **0 records.**
+- Name Availability check for "RAPID RESTORE SECURITY LLC": **0 records.** The state shows nothing on file that would stop that name.
+
+How to run the same check again
+
+1. Open https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx?SearchType=0
+2. Choose Business Name.
+3. Leave off "LLC" unless you pick Exact Match.
+4. The box marked "Includes names" starts at "Starting With". Change it to "All Words".
+5. Search "RAPID RESTORE". Then search "RESTORE SECURITY".
+6. Change the Search box to Name Availability, type the full name you plan to file, and press SEARCH.
+7. The list stops at about 1,000 records. If you hit the cap, search again with fewer words.
+
+If a new hit appears in the same trade before you file:
+
+- A close match in a different county: still file. Add "of Warrenton" if the state asks you to tell the two apart.
+- A close match that the state flags: the state tells you during the filing. Fix the name then. You lose no fee if you correct it before you pay.
+- You can hold the name first with a reservation, form BE-1, $25 for 60 days. Only do this if the name is likely to be taken while you wait.
 
 The domain
 
@@ -29,22 +52,9 @@ What the trademark result means
 - Do not spend money on logo design or a trademark application yet. Ask the SBDC counsellor or a lawyer to look at this one page of notes first.
 - You do not need a trademark to start. You need no one else using the same name in the same trade nearby.
 
-The Missouri check, do it yourself in 10 minutes
+The Missouri check, done
 
-1. Open https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx?SearchType=0
-2. Choose Business Name.
-3. Leave off "LLC" unless you pick Exact Match.
-4. The box marked "Includes names" starts at "Starting With". Change it to "All Words" so you see names that contain your words.
-5. Search "RAPID RESTORE". Then search "RESTORE SECURITY".
-6. The list stops at about 1,000 records. If you hit the cap, search again with fewer words.
-7. Write down any Missouri business that does website or computer security work with a name close to yours.
-
-What to do with the result:
-
-- No close match in the same trade: file the LLC with confidence.
-- A close match in the same trade, but a different county: still file. Add "of Warrenton" if the state asks you to tell the two apart.
-- A close match that the state flags: the state will tell you in the filing. Fix the name then. You lose no fee if you correct it before you pay.
-- You can hold the name first with a reservation, form BE-1, $25 for 60 days. Only do this if the name is likely to be taken while you wait.
+The state search was run in a browser on Dec 10, 2026. See the result above. Run it again the day you file, because a name can be taken between now and then.
 
 Further checks, only if you want them
 

@@ -14,7 +14,7 @@ Go to the Missouri business entity search: https://bsd.sos.mo.gov/BusinessEntity
 
 Also check these two, because a state record does not clear a brand:
 
-- Trademark: https://tmsearch.usgov (USPTO, free search, no login). Search "rapid restore".
+- Trademark: https://tmsearch.uspto.gov (USPTO, free search, no login). Search "rapid restore".
 - Domain: whois for rapidrestoresecurity.com and .net.
 
 A clear state search is only a first signal. The state decides when it reads the filing. If you want to hold the name before you file, a name reservation is $25 for 60 days (form BE-1).
@@ -44,10 +44,10 @@ Watch the fee: a $5 technology fee is set to end on Dec 31, 2026. Some guides sa
 
 5. Ask for free advice (free, book this week)
 
-Small business counseling, free and confidential:
+Small business counselling, free and confidential:
 
 - Missouri SBDC, St. Louis Region. It covers Warren County. Phone 314-241-1005. Sign up: https://missouri.ecenterdirect.com/signup?centerid=31
-The listed counselor is Colleen Mulvihill, CMulvihill@stlpartnership.com, (314) 615-7694.
+The listed counsellor is Colleen Mulvihill, CMulvihill@stlpartnership.com, (314) 615-7694.
 - SCORE St. Louis, free mentoring: https://score.org/mo/st-louis/mentors/ Phone 866-726-7340. National line 1-800-634-0245.
 
 What to ask them:
@@ -62,7 +62,7 @@ Doc 03 is the one that matters. You cannot touch a client system without it.
 
 - BAMSL (Bar Association of Metropolitan St. Louis) has a free lawyer directory: https://bamsl.org. Lawyers charge for their work. Ask for a flat fee for one review, not an hourly arrangement.
 - Missouri Bar LawyerSearch: https://mobar.org/public/LawyerSearch.aspx
-- If money is very tight, ask the SBDC counselor for a free legal clinic or a nonprofit that helps small businesses.
+- If money is very tight, ask the SBDC counsellor for a free legal clinic or a nonprofit that helps small businesses.
 - Show the lawyer docs 03, 13, 14 and 15. Ask for plain-English changes, not a rewrite.
 
 7. Set up the free tools

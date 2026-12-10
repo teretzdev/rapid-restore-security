@@ -71,7 +71,8 @@
     .toolbar { display: none; }
     a { color: inherit; text-decoration: none; }
   }
-  @media (max-width: 900px) {
+  /* Screen only: a printed Letter page is 730px of usable width and must keep two columns. */
+  @media screen and (max-width: 900px) {
     .sheet { width: auto; min-height: 0; margin: 0; padding: 18px; }
     .cols { column-count: 1; }
     .head { flex-wrap: wrap; }

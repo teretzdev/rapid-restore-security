@@ -13,3 +13,6 @@ index.html
 src/
 vendor/
 union-walker.zip
+
+# Print output
+out/

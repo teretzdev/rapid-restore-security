@@ -6,11 +6,23 @@ What the business does: emergency clean-up for hacked websites, web servers and 
 
 This repo is the shared source of truth. The original documents live in the Google Drive folder "Incident Response Business". Chats work from this repo, not from Drive.
 
+## Live site
+
+https://rapid-restore-security-i5g6bd-preview.freebuff.site
+
+Free hosting on Freebuff Sites. The site is `site/` in this repo, served by `worker.js` through `env.ASSETS`. To change the site: edit `site/`, deploy with the manifest `sites.manifest.json`, then publish.
+
+The production environment is created but not published. Use it when you want to move off the preview URL.
+
+## One price list
+
+`docs/pricing.md` is the only place a price lives. Docs 01, 09, 11, 18 and the flyer all follow it. Change the price list first, then the quote, the site and the flyer.
+
 ## Documents
 
 | # | File | What it is |
 |---|------|-----------|
-| 01 | [docs/01-business-plan-and-offer.md](docs/01-business-plan-and-offer.md) | Services, prices, why clients pick us, risks |
+| 01 | [docs/01-business-plan-and-offer.md](docs/01-business-plan-and-offer.md) | Services, why clients pick us, risks |
 | 02 | [docs/02-business-setup-checklist.md](docs/02-business-setup-checklist.md) | LLC, EIN, bank, insurance, tools, presence |
 | 03 | [docs/03-service-agreement.md](docs/03-service-agreement.md) | Contract and authorization to work (template) |
 | 04 | [docs/04-client-intake-form.md](docs/04-client-intake-form.md) | First-call questions and access list |
@@ -20,18 +32,32 @@ This repo is the shared source of truth. The original documents live in the Goog
 | 08 | [docs/08-marketing-launch-plan.md](docs/08-marketing-launch-plan.md) | First 30 days |
 | 09 | [docs/09-quote-and-invoice-templates.md](docs/09-quote-and-invoice-templates.md) | Quote and invoice wording |
 | 10 | [docs/10-client-message-templates.md](docs/10-client-message-templates.md) | Replies for each stage of a job |
-| 11 | [docs/11-one-page-website-copy.md](docs/11-one-page-website-copy.md) | Website text |
+| 11 | [docs/11-one-page-website-copy.md](docs/11-one-page-website-copy.md) | The website text, and what the site is built from |
 | 12 | [docs/12-evidence-and-timeline-kit.md](docs/12-evidence-and-timeline-kit.md) | How to keep evidence and write the timeline |
 | 13 | [docs/13-data-breach-notice-letter.md](docs/13-data-breach-notice-letter.md) | Notice letter (template) |
 | 14 | [docs/14-partner-and-white-label-agreement.md](docs/14-partner-and-white-label-agreement.md) | Deal with agencies and IT shops |
 | 15 | [docs/15-privacy-and-records-retention-policy.md](docs/15-privacy-and-records-retention-policy.md) | Data handling and deletion schedule |
 | 16 | [docs/16-case-story-and-review-kit.md](docs/16-case-story-and-review-kit.md) | Case story and review asks |
 | 17 | [docs/17-lead-tracker.md](docs/17-lead-tracker.md) | Lead sheet and fields |
-| 18 | [docs/18-pricing-rules-and-response-times.md](docs/18-pricing-rules-and-response-times.md) | Price rules and response times |
+| 18 | [docs/18-pricing-rules-and-response-times.md](docs/18-pricing-rules-and-response-times.md) | Rules for odd jobs and response times |
 | 19 | [docs/19-gamma-deck-outline.md](docs/19-gamma-deck-outline.md) | Slide outline for Gamma |
-| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer text (v1) |
+| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 2 |
+| - | [docs/pricing.md](docs/pricing.md) | The one price list |
 
 Brand: [logo.svg](logo.svg)
+
+## Site files
+
+| File | What it is |
+|------|-----------|
+| [site/index.html](site/index.html) | One page: headline, signs, services, prices, about, questions, contact |
+| [site/report.html](site/report.html) | The "My site is hacked" intake, doc 04 questions |
+| [site/styles.css](site/styles.css) | Dark navy and green, mobile first |
+| [site/app.js](site/app.js) | Builds the intake summary and opens the mail app. No backend, nothing stored |
+| [site/assets/logo.svg](site/assets/logo.svg) | Logo |
+| [worker.js](worker.js), [sites.manifest.json](sites.manifest.json) | Static hosting on Freebuff Sites |
+
+The intake form does not store anything. It makes a plain-text summary and opens the visitor's mail app to teretz@gmail.com. If that gets busy, swap it for a form service with a free tier.
 
 ## Rules to keep
 
@@ -39,7 +65,8 @@ Brand: [logo.svg](logo.svg)
 - Never promise a finish time. Promise when work starts.
 - Offer the monitoring plan at the end of every clean-up. That is the steady income.
 - A lawyer must review 03, 13, 14 and 15 before use.
+- Quote the start time. Keep the price in the quote only.
 
 ## For a new chat
 
-Read the document you need from `docs/`. Put new or changed documents here first, then copy them back to the Drive folder if the client-facing copy must match.
+Read the document you need from `docs/`. Put new or changed documents here first, then copy them back to the Drive folder if the client-facing copy must match. After a price change, check the site and the flyer for the old number.

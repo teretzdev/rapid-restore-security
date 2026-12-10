@@ -6,6 +6,10 @@ What the business does: emergency clean-up for hacked websites, web servers and 
 
 This repo is the shared source of truth. The original documents live in the Google Drive folder "Incident Response Business". Chats work from this repo, not from Drive.
 
+## Start here
+
+[`docs/21-startup-steps-and-links.md`](docs/21-startup-steps-and-links.md) is the free and cheap path: name check, LLC, EIN, bank, free counselling, contract review, tools, flyer printing. Do that first.
+
 ## Live site
 
 https://rapid-restore-security-i5g6bd-preview.freebuff.site
@@ -14,9 +18,11 @@ Free hosting on Freebuff Sites. The site is `site/` in this repo, served by `wor
 
 The production environment is created but not published. Use it when you want to move off the preview URL.
 
+Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Print, then Save as PDF. It is set for US Letter at 100%.
+
 ## One price list
 
-`docs/pricing.md` is the only place a price lives. Docs 01, 09, 11, 18 and the flyer all follow it. Change the price list first, then the quote, the site and the flyer.
+`docs/pricing.md` is the only place a price lives. Docs 01, 09, 11, 18, 20 and the site all follow it. Change the price list first, then the quote, the site and the flyer.
 
 ## Documents
 
@@ -42,6 +48,7 @@ The production environment is created but not published. Use it when you want to
 | 18 | [docs/18-pricing-rules-and-response-times.md](docs/18-pricing-rules-and-response-times.md) | Rules for odd jobs and response times |
 | 19 | [docs/19-gamma-deck-outline.md](docs/19-gamma-deck-outline.md) | Slide outline for Gamma |
 | 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 2 |
+| 21 | [docs/21-startup-steps-and-links.md](docs/21-startup-steps-and-links.md) | Free and cheap first steps, with links and fees |
 | - | [docs/pricing.md](docs/pricing.md) | The one price list |
 
 Brand: [logo.svg](logo.svg)
@@ -52,10 +59,15 @@ Brand: [logo.svg](logo.svg)
 |------|-----------|
 | [site/index.html](site/index.html) | One page: headline, signs, services, prices, about, questions, contact |
 | [site/report.html](site/report.html) | The "My site is hacked" intake, doc 04 questions |
+| [site/flyer.html](site/flyer.html) | Printable flyer, version 2 prices, US Letter |
 | [site/styles.css](site/styles.css) | Dark navy and green, mobile first |
 | [site/app.js](site/app.js) | Builds the intake summary and opens the mail app. No backend, nothing stored |
 | [site/assets/logo.svg](site/assets/logo.svg) | Logo |
 | [worker.js](worker.js), [sites.manifest.json](sites.manifest.json) | Static hosting on Freebuff Sites |
+
+## Tracker
+
+[`tracker/leads.csv`](tracker/leads.csv) has the columns from doc 17, ready to import into Google Sheets. Delete the example row first.
 
 The intake form does not store anything. It makes a plain-text summary and opens the visitor's mail app to teretz@gmail.com. If that gets busy, swap it for a form service with a free tier.
 
@@ -65,8 +77,8 @@ The intake form does not store anything. It makes a plain-text summary and opens
 - Never promise a finish time. Promise when work starts.
 - Offer the monitoring plan at the end of every clean-up. That is the steady income.
 - A lawyer must review 03, 13, 14 and 15 before use.
-- Quote the start time. Keep the price in the quote only.
+- Do not cut the price because money is short. Offer the $75 check or the $100 triage.
 
 ## For a new chat
 
-Read the document you need from `docs/`. Put new or changed documents here first, then copy them back to the Drive folder if the client-facing copy must match. After a price change, check the site and the flyer for the old number.
+Read the document you need from `docs/`. Put new or changed documents here first, then copy them back to the Drive folder if the client-facing copy must match. After a price change, check the site, the flyer and the tracker for the old number.

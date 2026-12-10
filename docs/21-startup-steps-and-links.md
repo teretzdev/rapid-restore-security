@@ -2,22 +2,54 @@ Startup Steps, Free and Cheap
 
 The first steps cost little or nothing. Do them in this order. Fees and phone numbers were checked on Dec 10, 2026. Check each official page again before you pay.
 
-1. Check the name (free, 10 minutes)
+1. Check the name (free, 30 minutes)
 
-Go to the Missouri business entity search: https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx?SearchType=0
+Result so far, checked on Dec 10, 2026:
 
-- Choose Business Name. Leave off "LLC" unless you pick Exact Match.
-- The search starts with "Starting With". Change it to "All Words" or "Any Word" so you see close names.
-- Also look at the "Name Availability" search option.
-- Search "Rapid Restore" and "Restore Security".
-- The result list has a cap. If you see many names, search again with fewer words.
+| Check | Result |
+|-------|--------|
+| Domain, rapidrestoresecurity.com and .net | **Clear.** Both are not registered. |
+| USPTO trademark | **One close mark.** RAPIDRESTORE, reg. 4088796, owned by Daikin Applied Americas Inc. Live. Computer and software services class. |
+| Missouri business registry | **Not checked yet.** The state site blocks automated requests. Do this one yourself. |
+| Exact name "Rapid Restore Security" | **No match found** in web search, in the USPTO files or in state listings. |
 
-Also check these two, because a state record does not clear a brand:
+So the name is not blocked, and not proven free. Two of the three checks are clear. The state check is still yours.
 
-- Trademark: https://tmsearch.uspto.gov (USPTO, free search, no login). Search "rapid restore".
-- Domain: whois for rapidrestoresecurity.com and .net.
+The domain
 
-A clear state search is only a first signal. The state decides when it reads the filing. If you want to hold the name before you file, a name reservation is $25 for 60 days (form BE-1).
+- A free lookup of the .com and .net registry files shows no record for rapidrestoresecurity.com or rapidrestoresecurity.net. Both are free to buy.
+- Buy the .com when you file the LLC. Expect about $12 a year. Use a registrar that gives free privacy protection.
+
+What the trademark result means
+
+- The one mark to know about is RAPIDRESTORE, one word, registration 4088796, owner Daikin Applied Americas Inc. It is live and it covers computer and software services. That is close to your line of work.
+- It is not your exact name. Your name is three words, "Rapid Restore Security", and the mark is one word.
+- Other "Rapid Restore" businesses exist in roofing and water damage restoration, in New York, Florida and Georgia. That is a different industry and does not stop you.
+- Do not use the one-word spelling "RapidRestore" in your brand, your logo or your domain.
+- Do not spend money on logo design or a trademark application yet. Ask the SBDC counsellor or a lawyer to look at this one page of notes first.
+- You do not need a trademark to start. You need no one else using the same name in the same trade nearby.
+
+The Missouri check, do it yourself in 10 minutes
+
+1. Open https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx?SearchType=0
+2. Choose Business Name.
+3. Leave off "LLC" unless you pick Exact Match.
+4. The box marked "Includes names" starts at "Starting With". Change it to "All Words" so you see names that contain your words.
+5. Search "RAPID RESTORE". Then search "RESTORE SECURITY".
+6. The list stops at about 1,000 records. If you hit the cap, search again with fewer words.
+7. Write down any Missouri business that does website or computer security work with a name close to yours.
+
+What to do with the result:
+
+- No close match in the same trade: file the LLC with confidence.
+- A close match in the same trade, but a different county: still file. Add "of Warrenton" if the state asks you to tell the two apart.
+- A close match that the state flags: the state will tell you in the filing. Fix the name then. You lose no fee if you correct it before you pay.
+- You can hold the name first with a reservation, form BE-1, $25 for 60 days. Only do this if the name is likely to be taken while you wait.
+
+Further checks, only if you want them
+
+- Trademark search yourself: https://tmsearch.uspto.gov Search "rapid restore" and look at class 42, computer and software services. Free, no login.
+- A lawyer or a trademark service can run a full clearance search. Pay for that after the first paid job, not before.
 
 2. Form the LLC (about $50, 30 minutes)
 
@@ -52,6 +84,7 @@ The listed counsellor is Colleen Mulvihill, CMulvihill@stlpartnership.com, (314)
 
 What to ask them:
 
+- Is the name "Rapid Restore Security" safe to use, given one live mark, RAPIDRESTORE, in software services?
 - Where can I get a low-cost review of one contract (doc 03)?
 - Which cyber liability insurance do local IT shops carry, and when will a client ask for a certificate?
 - Who should I talk to about a small business loan or a line of credit for a laptop and tools?
@@ -78,29 +111,31 @@ Doc 03 is the one that matters. You cannot touch a client system without it.
 - Open site/flyer.html on the live site: /flyer.html
 - On Samsung DeX, use Chrome. Then Print, then Save as PDF.
 - Print the PDF at a library, a copy shop or an office store.
-- The page is built for US Letter at 100%. No scaling needed.
+- The page is built for US Letter at 100%. No scaling needed. It fits one page.
 
 9. What waits
 
 - Errors and omissions and cyber liability insurance: buy it when a client or partner asks for a certificate. Say plainly that you carry none until then.
 - A laptop or a test machine used only for client work: buy it from job income. Until then, use a cloud machine for anything you cannot do on the server.
 - Paid scanning tools: start with the free tiers.
+- A trademark application: after the name is settled and a lawyer has looked at it.
 
 Cost table
 
 | Step | Cost | When |
 |------|------|------|
-| Name search | $0 | Now |
+| Name search, state and federal | $0 | Now |
 | Name reservation (optional) | $25 for 60 days | Only if you want to hold the name |
 | LLC filing, online | $50 plus card fee | Now |
 | EIN | $0 | Now |
 | Business bank account | $0 | Now |
 | SBDC and SCORE help | $0 | Now |
 | Contract review | Flat fee, ask for a quote | Before the first client |
-| Domain | About $12 a year | When the site gets its own address |
+| Domain | About $12 a year | When you file the LLC |
 | Bitwarden | $0 | Now |
 | Flyer printing | $0 to $1 | This week |
 | Insurance | Ask for a quote | When a client asks |
+| Trademark application | $250 to $350 per class, plus a lawyer if you use one | After the name is settled and the first job is paid |
 
 Rules that do not change
 
@@ -114,9 +149,10 @@ Source links (check them again before you pay)
 - Missouri business entity search: https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx?SearchType=0
 - Missouri Secretary of State business filings: https://bsd.sos.mo.gov
 - Missouri Secretary of State fees: https://sos.mo.gov/business/corporations/forms
+- USPTO trademark search: https://tmsearch.uspto.gov
+- USPTO status page for registration 4088796: https://tsdr.uspto.gov/#caseNumber=85147000&caseType=SERIAL_NO&searchType=statusSearch
 - IRS EIN: https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-ein
 - Missouri SBDC St. Louis: https://sbdc.missouri.edu/locations/missouri-sbdc-in-st-louis-region
 - SCORE St. Louis: https://score.org/mo/st-louis
 - BAMSL: https://bamsl.org
 - Missouri Bar LawyerSearch: https://mobar.org/public/LawyerSearch.aspx
-- USPTO trademark search: https://tmsearch.uspto.gov

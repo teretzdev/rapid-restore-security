@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" width="400" height="80">
+  <rect width="400" height="80" fill="#0b1220"/>
+  <g transform="translate(10,8)">
+    <path d="M32 3 L56 12 V30 C56 45 46 56 32 61 C18 56 8 45 8 30 V12 Z" fill="#121b2e" stroke="#22c55e" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M43.5 24.5 A13 13 0 1 0 45 33" fill="none" stroke="#22c55e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M38.5 21.5 L45.5 23.5 L44 16.5" fill="none" stroke="#22c55e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M25.5 32.5 L30.5 37.5 L39 28" fill="none" stroke="#e8eef9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="84" y="40" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="27" font-weight="800" fill="#e8eef9" letter-spacing="0.5">RAPID RESTORE</text>
+  <text x="85" y="62" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="15" font-weight="700" fill="#22c55e" letter-spacing="6">SECURITY</text>
+</svg>

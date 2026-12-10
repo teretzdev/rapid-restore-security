@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tell me what happened | Rapid Restore Security</title>
+<meta name="description" content="Answer a few questions about your hacked site. I reply within one business day. Call or text (314) 467-0696." />
+<meta name="theme-color" content="#0b1220" />
+<link rel="icon" href="assets/logo.svg" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="Rapid Restore Security, home">
+    <img src="assets/logo.svg" alt="Rapid Restore Security" width="200" height="40" />
+  </a>
+  <div class="topbar-contact">
+    <a class="phone" href="tel:+13144670696">(314) 467-0696</a>
+    <a class="btn btn-ghost btn-small" href="index.html">Back to site</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="kicker">Intake &middot; takes about 3 minutes</p>
+      <h1>Tell me what happened</h1>
+      <p class="lede">Answer what you can. I use these answers to give you a flat price, usually the same day.</p>
+      <p class="alert"><strong>Do not send passwords here.</strong> Put nothing sensitive in this form. When we start, I send a secure link for access.</p>
+
+      <form id="intake" novalidate>
+        <fieldset>
+          <legend>Contact</legend>
+          <div class="field">
+            <label for="business">Business name <span class="req">required</span></label>
+            <input id="business" name="business" autocomplete="organization" required />
+          </div>
+          <div class="field">
+            <label for="contact">Your name <span class="req">required</span></label>
+            <input id="contact" name="contact" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="phone">Phone <span class="req">required</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+          </div>
+          <div class="field">
+            <label for="email">Email <span class="req">required</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="reach">Best way to reach you during the work</label>
+            <input id="reach" name="reach" />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>What happened</legend>
+          <div class="field">
+            <label for="symptom">What do you see? <span class="req">required</span></label>
+            <select id="symptom" name="symptom" required>
+              <option value="">Choose the closest one</option>
+              <option>A warning page in Chrome, Firefox or Google</option>
+              <option>Visitors sent to spam or gambling pages</option>
+              <option>A page was changed or defaced</option>
+              <option>Admin users I did not create</option>
+              <option>Card complaints from customers</option>
+              <option>The site is slow or has strange files</option>
+              <option>Email blocked or sending spam</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="noticed">When did you first notice it?</label>
+            <input id="noticed" name="noticed" placeholder="Example: Tuesday morning" />
+          </div>
+          <div class="field">
+            <label for="changed">Did anyone change anything since? (restored a backup, deleted files, installed plugins)</label>
+            <textarea id="changed" name="changed" rows="2"></textarea>
+          </div>
+          <div class="field">
+            <label for="data">Are customers' cards or personal data involved?</label>
+            <select id="data" name="data">
+              <option value="">Not sure</option>
+              <option>No</option>
+              <option>Yes, cards</option>
+              <option>Yes, personal data</option>
+              <option>Yes, both</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="notified">Has your host, Google or a payment processor contacted you?</label>
+            <textarea id="notified" name="notified" rows="2" placeholder="Paste the message if you can"></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>The system</legend>
+          <div class="field">
+            <label for="platform">Platform <span class="req">required</span></label>
+            <select id="platform" name="platform" required>
+              <option value="">Choose one</option>
+              <option>WordPress</option>
+              <option>WooCommerce</option>
+              <option>Magento</option>
+              <option>OpenCart</option>
+              <option>Joomla</option>
+              <option>Drupal</option>
+              <option>Custom PHP and MySQL</option>
+              <option>C# on IIS</option>
+              <option>Not sure</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="host">Hosting company and plan</label>
+            <input id="host" name="host" placeholder="Example: Bluehost, shared" />
+          </div>
+          <div class="field">
+            <label for="maintainer">Who built the site, and who maintains it?</label>
+            <input id="maintainer" name="maintainer" />
+          </div>
+          <div class="field">
+            <label for="backups">Do you have backups? Where, and how old is the newest one?</label>
+            <input id="backups" name="backups" placeholder="Example: host backup, 3 days old" />
+          </div>
+          <div class="field">
+            <label for="dns">Domain registrar and DNS (Cloudflare?)</label>
+            <input id="dns" name="dns" />
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button class="btn btn-primary btn-large" type="submit">Send this to Jason</button>
+          <a class="btn btn-ghost btn-large" href="tel:+13144670696">Or call now</a>
+        </div>
+        <p class="hint">The button opens your mail app with these answers filled in. Nothing is stored on this site.</p>
+
+        <div id="result" class="result" hidden aria-live="polite">
+          <h2>Your answers are ready</h2>
+          <p id="result-note"></p>
+          <pre id="result-text"></pre>
+          <div class="actions">
+            <button class="btn btn-primary" type="button" id="copy">Copy the answers</button>
+            <a class="btn btn-ghost" id="mailto" href="mailto:teretz@gmail.com">Open mail again</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Rapid Restore Security. Warrenton, Missouri. Serving St. Louis and nearby.</p>
+    <p>Mon to Sat, 8am to 8pm. <a href="tel:+13144670696">(314) 467-0696</a> &middot; <a href="mailto:teretz@gmail.com">teretz@gmail.com</a></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

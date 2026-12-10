@@ -6,10 +6,12 @@ into two videos:
 | Composition | Size | Length |
 | --- | --- | --- |
 | `FlyerVertical` | 1080x1920 | 960 frames, 30 fps (32 s) |
-| `FlyerSquare` | 1080x1080 | 900 frames, 30 fps (30 s) |
+| `FlyerSquare` | 1080x1080 | 960 frames, 30 fps (32 s) |
+| `FlyerAd15` | 1080x1920 | 450 frames, 30 fps (15 s) |
 
-Both use the same `Flyer` component. The square cut is tighter and drops one
-line in the "what a hack costs you" scene.
+The two long cuts use the same `Flyer` component and the same scene lengths, so
+one voice track and one caption sheet fit both. `FlyerAd15` is a separate,
+tighter film.
 
 ## Commands
 
@@ -28,8 +30,11 @@ npx remotion still FlyerVertical out/frame-060.png --frame=60
 - All on-screen text lives in `src/Flyer.tsx`.
 - Phone, hours and email live in `src/theme.ts`.
 - Scene lengths are `TIMELINE`, font sizes and padding are `LAYOUT`.
-- Legal wording: the video says "I start within one business day". It never
+- Legal wording: the video says "I start within two business days". It never
   promises a finish time or a day when a Google warning clears.
+- Voice and captions: `tools/build_vo.py` makes one voice clip per scene from
+  `tools/vo_manifest.json`, and `tools/make_captions.py` builds the .ass files
+  from the same scene windows. Change the manifest, not the old scripts.
 
 ## Two environment notes
 

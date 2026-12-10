@@ -1,5 +1,21 @@
-# Dependencies are rebuilt from the lockfile.
+# Local files only. The kit itself is in the cloud repo.
+
+files/
+shots/
 node_modules/
+.DS_Store
+
+# Copy of the Google Drive originals, used once for conversion
+rs/
+
+# Leftovers from another project (union-walker) that were cloned in here by mistake.
+index.html
+src/
+vendor/
+union-walker.zip
+
+# Print output
+out/
 
 # Voice and music takes are rebuilt by tools/build_vo.py.
 *.wav

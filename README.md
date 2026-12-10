@@ -1,0 +1,84 @@
+# Rapid Restore Security
+
+Cyberattack clean-up and recovery business kit. Owner: Jason James. Based near Warrenton, MO, serving St. Louis. Draft, Dec 10, 2026.
+
+What the business does: emergency clean-up for hacked websites, web servers and office computers, then ongoing monitoring. Flat prices, written report every job.
+
+This repo is the shared source of truth. The original documents live in the Google Drive folder "Incident Response Business". Chats work from this repo, not from Drive.
+
+## Start here
+
+[`docs/21-startup-steps-and-links.md`](docs/21-startup-steps-and-links.md) is the free and cheap path: name check, LLC, EIN, bank, free counselling, contract review, tools, flyer printing. Do that first. It also holds the name check result of Dec 10, 2026.
+
+## Live site
+
+https://rapid-restore-security-i5g6bd-preview.freebuff.site
+
+Free hosting on Freebuff Sites. The site is `site/` in this repo, served by `worker.js` through `env.ASSETS`. To change the site: edit `site/`, deploy with the manifest `sites.manifest.json`, then publish.
+
+The production environment is created but not published. Use it when you want to move off the preview URL.
+
+Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Print, then Save as PDF. It is set for US Letter at 100% and fits one page.
+
+## One price list
+
+`docs/pricing.md` is the only place a price lives. Docs 01, 09, 11, 18, 20 and the site all follow it. Change the price list first, then the quote, the site and the flyer.
+
+## Documents
+
+| # | File | What it is |
+|---|------|-----------|
+| 01 | [docs/01-business-plan-and-offer.md](docs/01-business-plan-and-offer.md) | Services, why clients pick us, risks |
+| 02 | [docs/02-business-setup-checklist.md](docs/02-business-setup-checklist.md) | LLC, EIN, bank, insurance, tools, presence |
+| 03 | [docs/03-service-agreement.md](docs/03-service-agreement.md) | Contract and authorization to work (template) |
+| 04 | [docs/04-client-intake-form.md](docs/04-client-intake-form.md) | First-call questions and access list |
+| 05 | [docs/05-incident-response-playbook.md](docs/05-incident-response-playbook.md) | Step-by-step for every job |
+| 06 | [docs/06-incident-report-template.md](docs/06-incident-report-template.md) | Report for the client, insurer or processor |
+| 07 | [docs/07-monitoring-plan-terms.md](docs/07-monitoring-plan-terms.md) | $100 per month per site, what is included |
+| 08 | [docs/08-marketing-launch-plan.md](docs/08-marketing-launch-plan.md) | First 30 days |
+| 09 | [docs/09-quote-and-invoice-templates.md](docs/09-quote-and-invoice-templates.md) | Quote and invoice wording |
+| 10 | [docs/10-client-message-templates.md](docs/10-client-message-templates.md) | Replies for each stage of a job |
+| 11 | [docs/11-one-page-website-copy.md](docs/11-one-page-website-copy.md) | The website text, and what the site is built from |
+| 12 | [docs/12-evidence-and-timeline-kit.md](docs/12-evidence-and-timeline-kit.md) | How to keep evidence and write the timeline |
+| 13 | [docs/13-data-breach-notice-letter.md](docs/13-data-breach-notice-letter.md) | Notice letter (template) |
+| 14 | [docs/14-partner-and-white-label-agreement.md](docs/14-partner-and-white-label-agreement.md) | Deal with agencies and IT shops |
+| 15 | [docs/15-privacy-and-records-retention-policy.md](docs/15-privacy-and-records-retention-policy.md) | Data handling and deletion schedule |
+| 16 | [docs/16-case-story-and-review-kit.md](docs/16-case-story-and-review-kit.md) | Case story and review asks |
+| 17 | [docs/17-lead-tracker.md](docs/17-lead-tracker.md) | Lead sheet and fields |
+| 18 | [docs/18-pricing-rules-and-response-times.md](docs/18-pricing-rules-and-response-times.md) | Rules for odd jobs and response times |
+| 19 | [docs/19-gamma-deck-outline.md](docs/19-gamma-deck-outline.md) | Slide outline for Gamma |
+| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 2 |
+| 21 | [docs/21-startup-steps-and-links.md](docs/21-startup-steps-and-links.md) | Free and cheap first steps, with links, fees and the name check result |
+| - | [docs/pricing.md](docs/pricing.md) | The one price list |
+
+Brand: [logo.svg](logo.svg)
+
+## Site files
+
+| File | What it is |
+|------|-----------|
+| [site/index.html](site/index.html) | One page: headline, signs, services, prices, about, questions, contact |
+| [site/report.html](site/report.html) | The "My site is hacked" intake, doc 04 questions |
+| [site/flyer.html](site/flyer.html) | Printable flyer, version 2 prices, US Letter, one page |
+| [site/styles.css](site/styles.css) | Dark navy and green, mobile first |
+| [site/app.js](site/app.js) | Builds the intake summary and opens the mail app. No backend, nothing stored |
+| [site/assets/logo.svg](site/assets/logo.svg) | Logo |
+| [worker.js](worker.js), [sites.manifest.json](sites.manifest.json) | Static hosting on Freebuff Sites |
+
+## Tracker
+
+[`tracker/leads.csv`](tracker/leads.csv) has the columns from doc 17, ready to import into Google Sheets. Delete the example row first.
+
+The intake form does not store anything. It makes a plain-text summary and opens the visitor's mail app to teretz@gmail.com. If that gets busy, swap it for a form service with a free tier.
+
+## Rules to keep
+
+- Get the signed service agreement before you scan or touch a client system. See 03 and 04.
+- Never promise a finish time. Promise when work starts.
+- Offer the monitoring plan at the end of every clean-up. That is the steady income.
+- A lawyer must review 03, 13, 14 and 15 before use.
+- Do not cut the price because money is short. Offer the $75 check or the $100 triage.
+
+## For a new chat
+
+Read the document you need from `docs/`. Put new or changed documents here first, then copy them back to the Drive folder if the client-facing copy must match. After a price change, check the site, the flyer and the tracker for the old number.

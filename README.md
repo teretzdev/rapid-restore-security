@@ -8,7 +8,7 @@ This repo is the shared source of truth. The original documents live in the Goog
 
 ## Start here
 
-[`docs/21-startup-steps-and-links.md`](docs/21-startup-steps-and-links.md) is the free and cheap path: name check, LLC, EIN, bank, free counselling, contract review, tools, flyer printing. Do that first.
+[`docs/21-startup-steps-and-links.md`](docs/21-startup-steps-and-links.md) is the free and cheap path: name check, LLC, EIN, bank, free counselling, contract review, tools, flyer printing. Do that first. It also holds the name check result of Dec 10, 2026.
 
 ## Live site
 
@@ -18,7 +18,7 @@ Free hosting on Freebuff Sites. The site is `site/` in this repo, served by `wor
 
 The production environment is created but not published. Use it when you want to move off the preview URL.
 
-Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Print, then Save as PDF. It is set for US Letter at 100%.
+Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Print, then Save as PDF. It is set for US Letter at 100% and fits one page.
 
 ## One price list
 
@@ -48,7 +48,7 @@ Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Pri
 | 18 | [docs/18-pricing-rules-and-response-times.md](docs/18-pricing-rules-and-response-times.md) | Rules for odd jobs and response times |
 | 19 | [docs/19-gamma-deck-outline.md](docs/19-gamma-deck-outline.md) | Slide outline for Gamma |
 | 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 2 |
-| 21 | [docs/21-startup-steps-and-links.md](docs/21-startup-steps-and-links.md) | Free and cheap first steps, with links and fees |
+| 21 | [docs/21-startup-steps-and-links.md](docs/21-startup-steps-and-links.md) | Free and cheap first steps, with links, fees and the name check result |
 | - | [docs/pricing.md](docs/pricing.md) | The one price list |
 
 Brand: [logo.svg](logo.svg)
@@ -59,7 +59,7 @@ Brand: [logo.svg](logo.svg)
 |------|-----------|
 | [site/index.html](site/index.html) | One page: headline, signs, services, prices, about, questions, contact |
 | [site/report.html](site/report.html) | The "My site is hacked" intake, doc 04 questions |
-| [site/flyer.html](site/flyer.html) | Printable flyer, version 2 prices, US Letter |
+| [site/flyer.html](site/flyer.html) | Printable flyer, version 2 prices, US Letter, one page |
 | [site/styles.css](site/styles.css) | Dark navy and green, mobile first |
 | [site/app.js](site/app.js) | Builds the intake summary and opens the mail app. No backend, nothing stored |
 | [site/assets/logo.svg](site/assets/logo.svg) | Logo |

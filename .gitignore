@@ -1,0 +1,11 @@
+# Dependencies are rebuilt from the lockfile.
+node_modules/
+
+# Voice and music takes are rebuilt by tools/build_vo.py.
+*.wav
+
+# Scratch copies of Drive docs used for the text checks.
+tmp-docs/
+
+# Original demo archive; the extracted copy lives in hf-demo/.
+hf-demo.zip

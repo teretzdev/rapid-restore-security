@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <style>
+    :root { --ground: #0b0f14; --fg: #e8eef4; --muted: #7a8a9a; --accent: #00d4aa; --red: #ff4d6a; --card: #121a21; --border: #1e2a36; --font-display: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--fg); }
+    .slide { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 4rem; text-align: center; opacity: 0; visibility: hidden; }
+    .slide.active { opacity: 1; visibility: visible; }
+    .slide::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(0,212,170,0.08), transparent 60%); pointer-events: none; }
+    h1 { font-size: clamp(2.5rem, 4vw, 4rem); font-weight: 800; line-height: 1.1; margin-bottom: 1rem; background: linear-gradient(135deg, var(--fg), var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    h2 { font-size: clamp(1.5rem, 2.5vw, 2.25rem); font-weight: 600; margin-bottom: 1.5rem; color: var(--accent); }
+    p { font-size: clamp(1rem, 1.5vw, 1.25rem); color: var(--muted); max-width: 70ch; margin: 0 auto 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; max-width: 1000px; width: 100%; margin-top: 2rem; }
+    .card { background: #121a21; border: 1px solid #1e2a36; border-radius: 16px; padding: 2rem; text-align: left; }
+    .card-icon { font-size: 2.5rem; margin-bottom: 1rem; display: block; }
+    .card h4 { font-size: 1.125rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--fg); }
+    .card p { font-size: 0.95rem; color: var(--muted); margin: 0; }
+    .slide-num { position: absolute; top: 1.5rem; right: 1.5rem; font-size: 0.75rem; color: var(--muted); font-weight: 600; letter-spacing: 0.1em; }
+    .nav-hint { position: absolute; bottom: 3rem; left: 50%; transform: translateX(-50%); display: flex; gap: 1rem; opacity: 0.6; }
+    .nav-hint kbd { background: #121a21; border: 1px solid #1e2a36; border-radius: 6px; padding: 0.25rem 0.75rem; font-family: inherit; font-size: 0.8rem; color: var(--muted); }
+    .slide-problem .card { background: linear-gradient(135deg, rgba(255,77,106,0.08), #121a21); }
+  </style>
+</head>
+<body>
+  <section class="slide slide-problem active" data-slide="2">
+    <div class="slide-num">02 / 09</div>
+    <h1>Your Site Is Bleeding</h1>
+    <p>Every hour it's hacked, you lose customers, rankings, and trust.</p>
+    <div class="grid">
+      <div class="card"><span class="card-icon">🔴</span><h4>Redirected to Spam/Pharma</h4><p>Visitors sent to malicious sites — Google flags you instantly</p></div>
+      <div class="card"><span class="card-icon">⚠️</span><h4>"This Site May Be Hacked"</h4><p>Chrome warning blocks 80%+ of traffic overnight</p></div>
+      <div class="card"><span class="card-icon">👤</span><h4>Unknown Admin Users</h4><p>Backdoors installed — they return whenever they want</p></div>
+      <div class="card"><span class="card-icon">💳</span><h4>Payment Page Skimmers</h4><p>Customer credit cards stolen — liability lands on YOU</p></div>
+    </div>
+    <div class="nav-hint"><kbd>→</kbd> <kbd>Space</kbd> Next</div>
+  </section>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const slide = document.querySelector('.slide');
+    const elements = slide.querySelectorAll('h1, h2, p, .card');
+    tl.fromTo(elements, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power4.out", stagger: 0.08 }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["slide2-problem"] = tl;
+    tl.seek(0);
+  </script>
+</body>
+</html>

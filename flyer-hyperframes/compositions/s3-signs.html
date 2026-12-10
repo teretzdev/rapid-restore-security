@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/scene.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="s3-root" data-composition-id="s3-signs" data-width="1080" data-height="1920">
+      <section class="scene">
+        <p class="eyebrow">Is your site hacked?</p>
+        <h2 class="h1-small" style="margin-bottom: 22px">Check for these<br /><span class="green">6 signs.</span></h2>
+        <div class="sign"><span class="sign-num">1</span><span>Warning page replaces your site</span></div>
+        <div class="sign"><span class="sign-num">2</span><span>Redirects to spam or gambling</span></div>
+        <div class="sign"><span class="sign-num">3</span><span>Unknown admin accounts</span></div>
+        <div class="sign"><span class="sign-num">4</span><span>Files you never uploaded</span></div>
+        <div class="sign"><span class="sign-num">5</span><span>Unauthorized customer charges</span></div>
+        <div class="sign"><span class="sign-num">6</span><span>Alert from Google, host or processor</span></div>
+      </section>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s3-root", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out", immediateRender: false }, 0);
+      tl.fromTo(".eyebrow", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 0.08);
+      tl.fromTo(".h1-small", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out", immediateRender: false }, 0.24);
+      tl.fromTo(".sign", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out", stagger: 0.16, immediateRender: false }, 0.7);
+      tl.to("#s3-root", { opacity: 0, duration: 0.24, ease: "power1.in" }, 4.26);
+      window.__timelines["s3-signs"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

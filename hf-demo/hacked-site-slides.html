@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hacked Site Cleanup — St. Louis Local</title>
+<style>
+:root{--bg:#0b0f14;--fg:#e8eef4;--muted:#7a8a9a;--accent:#00d4aa;--accent-dim:#00b896;--card:#121a21;--border:#1e2a36;--red:#ff4d6a;--amber:#ffb84d}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.5;overflow-x:hidden}
+.slides{display:flex;flex-direction:column;gap:0;min-height:100vh}
+.slide{width:100%;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:clamp(2rem,5vw,4rem);text-align:center;position:relative}
+.slide::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(0,212,170,0.08),transparent 60%);pointer-events:none}
+h1{font-size:clamp(2.5rem,6vw,4rem);font-weight:800;line-height:1.1;margin-bottom:1rem;background:linear-gradient(135deg,var(--fg),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.5rem,3.5vw,2.25rem);font-weight:600;margin-bottom:1.5rem;color:var(--accent)}
+h3{font-size:clamp(1.25rem,2.5vw,1.75rem);font-weight:600;margin-bottom:1rem;color:var(--fg)}
+p{font-size:clamp(1rem,2vw,1.25rem);color:var(--muted);max-width:70ch;margin:0 auto 1rem}
+.cta{display:inline-flex;align-items:center;gap:0.75rem;padding:1rem 2rem;background:var(--accent);color:#0b0f14;font-weight:700;font-size:1.125rem;border-radius:9999px;text-decoration:none;transition:background 0.2s,transform 0.2s;margin-top:1.5rem}
+.cta:hover{background:var(--accent-dim);transform:scale(1.02)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;max-width:1000px;width:100%;margin-top:2rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:2rem;text-align:left;transition:border-color 0.2s,transform 0.2s}
+.card:hover{border-color:var(--accent);transform:translateY(-4px)}
+.card-icon{font-size:2.5rem;margin-bottom:1rem;display:block}
+.card h4{font-size:1.125rem;font-weight:700;margin-bottom:0.5rem;color:var(--fg)}
+.card p{font-size:0.95rem;color:var(--muted);margin:0}
+.badge{display:inline-block;padding:0.35rem 0.875rem;border-radius:9999px;font-size:0.8rem;font-weight:700;margin:0 0.25rem 0.5rem}
+.badge-emergency{background:rgba(255,77,106,0.2);color:var(--red);border:1px solid rgba(255,77,106,0.3)}
+.badge-included{background:rgba(0,212,170,0.15);color:var(--accent);border:1px solid rgba(0,212,170,0.25)}
+.price{font-size:clamp(3rem,8vw,5rem);font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
+.price-sub{color:var(--muted);font-size:clamp(1rem,2vw,1.25rem)}
+.checklist{list-style:none;text-align:left;max-width:600px;margin:2rem auto 0}
+.checklist li{display:flex;align-items:flex-start;gap:0.75rem;padding:0.75rem 0;border-bottom:1px solid var(--border);font-size:clamp(1rem,2vw,1.125rem)}
+.checklist li:last-child{border-bottom:none}
+.checklist svg{flex-shrink:0;color:var(--accent);margin-top:0.15rem}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:1000px;width:100%;margin-top:2rem;text-align:left}
+@media(max-width:768px){.two-col{grid-template-columns:1fr}}
+.footer{position:fixed;bottom:0;left:0;right:0;padding:1rem;background:rgba(11,15,20,0.9);backdrop-filter:blur(8px);border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;font-size:0.85rem;color:var(--muted);z-index:10}
+.footer a{color:var(--accent);text-decoration:none}
+.footer a:hover{text-decoration:underline}
+.slide-num{position:fixed;top:1.5rem;right:1.5rem;font-size:0.75rem;color:var(--muted);font-weight:600;letter-spacing:0.1em}
+.nav-hint{position:fixed;bottom:4rem;left:50%;transform:translateX(-50%);display:flex;gap:1rem;opacity:0.6;transition:opacity 0.3s}
+.nav-hint:hover{opacity:1}
+.nav-hint kbd{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:0.25rem 0.75rem;font-family:inherit;font-size:0.8rem;color:var(--muted)}
+.slide-intro{background:linear-gradient(180deg,var(--bg) 0%,#0d141c 100%)}
+.slide-problem .card{background:linear-gradient(135deg,rgba(255,77,106,0.08),var(--card))}
+.slide-solution .card{background:linear-gradient(135deg,rgba(0,212,170,0.08),var(--card))}
+.slide-proof .card{background:linear-gradient(135deg,rgba(255,184,77,0.08),var(--card))}
+.slide-offer .card{background:linear-gradient(135deg,rgba(0,212,170,0.1),var(--card));border-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="slides">
+  <section class="slide slide-intro">
+    <div class="slide-num">01 / 08</div>
+    <span class="badge badge-emergency">EMERGENCY CLEANUP</span>
+    <h1>Hacked WordPress / WooCommerce?</h1>
+    <h2>Cleaned. Scanned. Hardened.</h2>
+    <p>St. Louis local. Starts within 1 business day. $500 flat — no hourly surprises.</p>
+    <a href="#contact" class="cta">Get My Site Clean Now →</a>
+    <div class="nav-hint"><kbd>↓</kbd> <kbd>Space</kbd> <kbd>→</kbd> Next</div>
+  </section>
+
+  <section class="slide slide-problem">
+    <div class="slide-num">02 / 08</div>
+    <h1>Your Site Is Bleeding</h1>
+    <p>Every hour it's hacked, you lose customers, rankings, and trust.</p>
+    <div class="grid">
+      <div class="card"><span class="card-icon">🔴</span><h4>Redirected to Spam/Pharma</h4><p>Visitors sent to malicious sites — Google flags you instantly</p></div>
+      <div class="card"><span class="card-icon">⚠️</span><h4>"This Site May Be Hacked"</h4><p>Chrome warning blocks 80%+ of traffic overnight</p></div>
+      <div class="card"><span class="card-icon">👤</span><h4>Unknown Admin Users</h4><p>Backdoors installed — they return whenever they want</p></div>
+      <div class="card"><span class="card-icon">💳</span><h4>Payment Page Skimmers</h4><p>Customer credit cards stolen — liability lands on YOU</p></div>
+    </div>
+    <div class="nav-hint"><kbd>↓</kbd> <kbd>Space</kbd> <kbd>→</kbd> Next</div>
+  </section>
+
+  <section class="slide">
+    <div class="slide-num">03 / 08</div>
+    <h1>National Firms Are Booked Solid</h1>
+    <p>AI-driven attacks surged <strong>30–100% YoY</strong> (Reuters, Oct 2026). Top IR firms rationing capacity.</p>
+    <div class="two-col">
+      <div>
+        <h3>If You Call Cold:</h3>
+        <ul class="checklist">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Wait 24–48 hours for response</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> $1,200–$3,000+ for emergency</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> No local context, no GP/Centerprism knowledge</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="color:var(--accent)">If You Call Me (St. Louis):</h3>
+        <ul class="checklist">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> <strong>Starts within 1 business day</strong></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> <strong>$500 flat</strong> — includes vuln scan + hardening</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> GP/Dynamics + Centerprism + WooCommerce expert</li>
+        </ul>
+      </div>
+    </div>
+    <div class="nav-hint"><kbd>↓</kbd> <kbd>Space</kbd> <kbd>→</kbd> Next</div>
+  </section>
+
+  <section class="slide slide-solution">
+    <div class="slide-num">04 / 08</div>
+    <h1>What You Get in 2 Hours</h1>
+    <p>Not a scan-and-delete. Root cause found. Door locked. Recovery proven.</p>
+    <div class="grid">
+      <div class="card"><span class="card-icon">🧹</span><h4>Complete Malware Removal</h4><p>Files + database — every backdoor, injector, spam page, hidden admin</p></div>
+      <div class="card"><span class="card-icon">🔍</span><h4>Nmap / OpenVAS Vuln Scan</h4><p><span class="badge badge-included">INCLUDED</span> Find the exact entry point — not just symptoms</p></div>
+      <div class="card"><span class="card-icon">✅</span><h4>Google/Blocklist Delisting</h4><p>Safe Browsing review request submitted — "This site may be hacked" gone</p></div>
+      <div class="card"><span class="card-icon">🛡️</span><h4>Production Hardening</h4><p>WAF rules, file perms, 2FA on admin, credential rotation, XML-RPC disabled</p></div>
+      <div class="card"><span class="card-icon">🔄</span><h4>Backup Restore Tested</h4><p><span class="badge badge-included">INCLUDED</span> Prove you can recover next time — not hope</p></div>
+      <div class="card"><span class="card-icon">📋</span><h4>Written Incident Report</h4><p>Root cause, timeline, actions taken, hardening checklist — for insurance/compliance</p></div>
+    </div>
+    <div class="nav-hint"><kbd>↓</kbd> <kbd>Space</kbd> <kbd>→</kbd> Next</div>
+  </section>
+
+  <section class="slide slide-proof">
+    <div class="slide-num">05 / 08</div>
+    <h1>Proof I Know the Stack</h1>
+    <p>I don't just clean — I build and secure these platforms daily.</p>
+    <div class="two-col">
+      <div>
+        <h3>Platforms I Own</h3>
+        <ul class="checklist">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> WordPress + WooCommerce (PHP, MySQL, Nginx/IIS)</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Centerprism Ecommerce (C#, IIS, SQL Server, GP/Dynamics)</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> GP eConnect / REST API integrations</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Security Tooling</h3>
+        <ul class="checklist">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Nmap / OpenVAS / Nuclei vulnerability scanning</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> WAF rule deployment (ModSecurity / Cloudflare / IIS)</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Credential rotation + 2FA enforcement automation</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:2rem"><a href="#" class="cta" style="background:transparent;border:2px solid var(--accent);color:var(--accent)">Watch 60-sec Loom Demo →</a></p>
+    <div class="nav-hint"><kbd>↓</kbd> <kbd>Space</kbd> <kbd>→</kbd> Next</div>
+  </section>
+
+  <section class="slide slide-offer">
+    <div class="slide-num">06 / 08</div>
+    <h1>Simple. Transparent. No Surprises.</h1>
+    <div class="price">$500</div>
+    <p class="price-sub">Flat fee — emergency same-day • 2 hours • includes vuln scan + hardening + report</p>
+    <div class="grid" style="margin-top:3rem;max-width:800px">
+      <div class="card"><h4>vs. National IR Firms</h4><p>$1,200–$3,000+ • 24–48 hr wait • no local context</p></div>
+      <div class="card"><h4>vs. Managed Plans</h4><p>$200–$550/yr • ongoing cost • no emergency SLA</p></div>
+      <div class="card"><h4>vs. DIY</h4><p>$0 + your time • miss root cause • reinfected in days</p></div>
+    </div>
+    <div style="margin-top:2rem;padding:1.5rem;background:rgba(0,212,170,0.1);border:1px solid rgba(0,212,170,0.2);border-radius:12px;max-width:600px">
+      <strong>Upsell after cleanup:</strong> $100/mo monitoring — continuous scan, auto-patch, monthly report
+    </div>
+    <div class="nav-hint"><kbd>↓</kbd> <kbd>Space</kbd> <kbd>→</kbd> Next</div>
+  </section>
+
+  <section class="slide">
+    <div class="slide-num">07 / 08</div>
+    <h1>30 Min → Clean → Hardened</h1>
+    <div class="two-col">
+      <div>
+        <h3>0:00 — You Message "hacked"</h3>
+        <p>I reply with Loom demo + confirm scope</p>
+      </div>
+      <div>
+        <h3>0:30 — I Start</h3>
+        <p>SSH/SFTP access → immediate triage</p>
+      </div>
+      <div>
+        <h3>0:45 — Cleanup Begins</h3>
+        <p>Files + DB cleaned, backdoors removed</p>
+      </div>
+      <div>
+        <h3>1:15 — Vuln Scan</h3>
+        <p>Nmap/OpenVAS finds the entry vector</p>
+      </div>
+      <div>
+        <h3>1:45 — Hardening</h3>
+        <p>WAF, 2FA, perms, creds rotated, XML-RPC off</p>
+      </div>
+      <div>
+        <h3>2:00 — Delivered</h3>
+        <p>Site clean, blocklist request sent, report emailed, backup tested</p>
+      </div>
+    </div>
+    <div class="nav-hint"><kbd>↓</kbd> <kbd>Space</kbd> <kbd>→</kbd> Next</div>
+  </section>
+
+  <section class="slide slide-intro" id="contact">
+    <div class="slide-num">08 / 08</div>
+    <span class="badge badge-emergency">AVAILABLE NOW</span>
+    <h1>Message "hacked" — I Start in 30 Min</h1>
+    <p>St. Louis local. Zelle/Venmo/CashApp on completion. References provided.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem">
+      <a href="https://www.facebook.com/groups/stlouissmallbusiness" target="_blank" class="cta" style="background:#1877f2">FB: STL Small Business</a>
+      <a href="https://www.facebook.com/groups/woocommercehelp" target="_blank" class="cta" style="background:#1877f2">FB: WooCommerce Help</a>
+      <a href="https://discord.gg/stlouisdevs" target="_blank" class="cta" style="background:#5865f2">Discord: STL Devs</a>
+      <a href="https://stlouis-tech.slack.com" target="_blank" class="cta" style="background:#4a154b">Slack: STL Tech</a>
+    </div>
+    <p style="margin-top:2rem;color:var(--muted)">Or DM me directly — fastest path to clean.</p>
+    <a href="mailto:you@domain.com" class="cta" style="margin-top:1rem">Email Me →</a>
+  </section>
+</div>
+
+<script>
+let current=0;const slides=document.querySelectorAll('.slide');
+function show(i){slides.forEach((s,idx)=>{s.style.display=idx===i?'flex':'none'});current=i}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();show(Math.min(current+1,slides.length-1))}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(Math.max(current-1,0))}else if(e.key==='Home'){show(0)}else if(e.key==='End'){show(slides.length-1)}});
+show(0);
+</script>
+</body>
+</html>

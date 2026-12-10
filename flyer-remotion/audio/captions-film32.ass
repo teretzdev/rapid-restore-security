@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H660B1220,-1,0,0,0,100,100,0,0,3,10,0,2,150,150,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.63,Cap,,0,0,0,,Your website just got hacked.
+Dialogue: 0,0:00:03.67,0:00:04.99,Cap,,0,0,0,,A Chrome warning
+Dialogue: 0,0:00:05.03,0:00:06.69,Cap,,0,0,0,,turns visitors away.
+Dialogue: 0,0:00:06.73,0:00:07.63,Cap,,0,0,0,,Sales stop.
+Dialogue: 0,0:00:07.67,0:00:08.49,Cap,,0,0,0,,Six signs.
+Dialogue: 0,0:00:08.53,0:00:09.62,Cap,,0,0,0,,Rogue admins.
+Dialogue: 0,0:00:09.66,0:00:10.83,Cap,,0,0,0,,Strange files.
+Dialogue: 0,0:00:10.87,0:00:11.96,Cap,,0,0,0,,Card charges.
+Dialogue: 0,0:00:12.00,0:00:13.72,Cap,,0,0,0,,Do not delete files.
+Dialogue: 0,0:00:13.76,0:00:14.96,Cap,,0,0,0,,Call me first.
+Dialogue: 0,0:00:15.00,0:00:16.13,Cap,,0,0,0,,I clean it,
+Dialogue: 0,0:00:16.17,0:00:17.72,Cap,,0,0,0,,close the hole,
+Dialogue: 0,0:00:17.76,0:00:19.63,Cap,,0,0,0,,and send a report.
+Dialogue: 0,0:00:19.67,0:00:21.54,Cap,,0,0,0,,Five hundred dollars flat.
+Dialogue: 0,0:00:21.58,0:00:23.96,Cap,,0,0,0,,I start within two business days.
+Dialogue: 0,0:00:24.00,0:00:26.29,Cap,,0,0,0,,Twenty years of web work.
+Dialogue: 0,0:00:26.33,0:00:28.96,Cap,,0,0,0,,Monitoring is a hundred a month.
+Dialogue: 0,0:00:29.00,0:00:29.90,Cap,,0,0,0,,Three one four,
+Dialogue: 0,0:00:29.94,0:00:30.84,Cap,,0,0,0,,four six seven,
+Dialogue: 0,0:00:30.88,0:00:31.96,Cap,,0,0,0,,zero six nine six.

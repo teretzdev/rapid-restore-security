@@ -1,0 +1,43 @@
+{
+  "film32": {
+    "duration": 32,
+    "bed_seconds": 32,
+    "scenes": [
+      {"start": 0.0, "end": 3.0, "scale": 0.95, "text": "Your website just got hacked."},
+      {"start": 3.0, "end": 7.0, "scale": 0.95, "text": "A Chrome warning turns visitors away. Sales stop."},
+      {"start": 7.0, "end": 11.0, "scale": 0.88, "text": "Six signs. Rogue admins. Strange files. Card charges."},
+      {"start": 11.0, "end": 14.0, "scale": 0.95, "text": "Do not delete files. Call me first."},
+      {"start": 14.0, "end": 17.5, "scale": 0.95, "text": "I clean it, close the hole, and send a report."},
+      {"start": 17.5, "end": 21.5, "scale": 0.95, "text": "Five hundred dollars flat. I start within two business days."},
+      {"start": 21.5, "end": 25.0, "scale": 0.95, "text": "Twenty years of web work. St. Louis local."},
+      {"start": 25.0, "end": 28.5, "scale": 0.95, "text": "Monitoring is a hundred a month."},
+      {"start": 28.5, "end": 32.0, "scale": 0.85, "text": "Three one four, four six seven, zero six nine six."}
+    ]
+  },
+  "film32rm": {
+    "duration": 32,
+    "bed_seconds": 32,
+    "scenes": [
+      {"start": 0.0, "end": 3.667, "scale": 0.95, "text": "Your website just got hacked."},
+      {"start": 3.667, "end": 7.667, "scale": 0.95, "text": "A Chrome warning turns visitors away. Sales stop."},
+      {"start": 7.667, "end": 12.0, "scale": 0.88, "text": "Six signs. Rogue admins. Strange files. Card charges."},
+      {"start": 12.0, "end": 15.0, "scale": 0.95, "text": "Do not delete files. Call me first."},
+      {"start": 15.0, "end": 19.667, "scale": 0.95, "text": "I clean it, close the hole, and send a report."},
+      {"start": 19.667, "end": 24.0, "scale": 0.95, "text": "Five hundred dollars flat. I start within two business days."},
+      {"start": 24.0, "end": 26.333, "scale": 0.95, "text": "Twenty years of web work."},
+      {"start": 26.333, "end": 29.0, "scale": 0.95, "text": "Monitoring is a hundred a month."},
+      {"start": 29.0, "end": 32.0, "scale": 0.80, "text": "Three one four, four six seven, zero six nine six."}
+    ]
+  },
+  "ad15": {
+    "duration": 15,
+    "bed_seconds": 15,
+    "scenes": [
+      {"start": 0.0, "end": 3.0, "scale": 0.95, "text": "Your website just got hacked."},
+      {"start": 3.0, "end": 6.0, "scale": 0.92, "text": "Do not delete files. Call me first."},
+      {"start": 6.0, "end": 9.0, "scale": 0.95, "text": "I clean it and send a report."},
+      {"start": 9.0, "end": 12.0, "scale": 0.92, "text": "I start within two business days."},
+      {"start": 12.0, "end": 15.0, "scale": 0.78, "text": "Three one four, four six seven, zero six nine six."}
+    ]
+  }
+}

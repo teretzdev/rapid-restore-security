@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/scene.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="s2-root" data-composition-id="s2-cost" data-width="1080" data-height="1920">
+      <section class="scene">
+        <p class="eyebrow">What it costs an owner</p>
+        <div>
+          <div class="cost-line"><span class="tick"></span><span>A Chrome warning turns paying visitors away.</span></div>
+          <div class="cost-line"><span class="tick"></span><span>Google can drop your site. Sales stop.</span></div>
+          <div class="cost-line"><span class="tick"></span><span>Your host or card processor may send a warning.</span></div>
+          <div class="cost-line"><span class="tick"></span><span>Even on a Friday night, you can ask for help.</span></div>
+        </div>
+      </section>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s2-root", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out", immediateRender: false }, 0);
+      tl.fromTo(".eyebrow", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 0.1);
+      tl.fromTo(".cost-line", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", stagger: 0.18, immediateRender: false }, 0.35);
+      tl.to("#s2-root", { opacity: 0, duration: 0.24, ease: "power1.in" }, 3.76);
+      window.__timelines["s2-cost"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

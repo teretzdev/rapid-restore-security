@@ -1,0 +1,13 @@
+{
+  "name": "flyer-hyperframes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.29 preview",
+    "lint": "npx --yes hyperframes@0.10.29 lint",
+    "check": "npx --yes hyperframes@0.10.29 check",
+    "snapshot": "npx --yes hyperframes@0.10.29 snapshot",
+    "render": "npx --yes hyperframes@0.10.29 render",
+    "share": "npx --yes hyperframes@0.10.29 share"
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/scene.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="s6-root" data-composition-id="s6-prices" data-width="1080" data-height="1920">
+      <section class="scene">
+        <p class="eyebrow">Flat prices</p>
+        <h2 class="h1-small" style="margin-bottom: 22px">No surprise bills.</h2>
+        <div>
+          <div class="price-row"><span class="price-label">WordPress and store platforms</span><span class="price-value">$500 flat</span></div>
+          <div class="price-row"><span class="price-label">Custom PHP and MySQL</span><span class="price-value">from $750</span></div>
+          <div class="price-row"><span class="price-label">Web servers, first server</span><span class="price-value">from $750</span></div>
+          <div class="price-row"><span class="price-label">Forensics report</span><span class="price-value">$250</span></div>
+          <div class="price-row"><span class="price-label">Office computers, first machine</span><span class="price-value">from $150</span></div>
+        </div>
+        <div class="addon">
+          Extra sites, servers and computers cost less. Ransomware triage from
+          <strong>$400</strong>. On-site <strong>+$150</strong>. After-hours
+          <strong>+$150</strong>.
+        </div>
+      </section>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s6-root", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out", immediateRender: false }, 0);
+      tl.fromTo(".eyebrow", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out", immediateRender: false }, 0.08);
+      tl.fromTo(".h1-small", { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 0.22);
+      tl.fromTo(".price-row", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", stagger: 0.14, immediateRender: false }, 0.55);
+      tl.fromTo(".addon", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out", immediateRender: false }, 1.1);
+      tl.to("#s6-root", { opacity: 0, duration: 0.24, ease: "power1.in" }, 3.76);
+      window.__timelines["s6-prices"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

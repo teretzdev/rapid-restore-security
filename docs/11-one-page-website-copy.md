@@ -1,10 +1,10 @@
 One-Page Website Copy
 
-Ready to use. Draft, Dec 10, 2026. Contact details are filled in. Put the "My site is hacked" button on every screen.
+Ready to use. Draft, Dec 10, 2026. The site is built from this page: site/index.html and site/report.html in this repo. Prices follow docs/pricing.md.
 
 Page title (browser tab): Hacked Website Cleanup in St. Louis | Rapid Restore Security
 
-Meta description: Fast, flat-price cleanup for hacked WordPress and custom sites. Local, remote same day, written report every time. Call (314) 467-0696.
+Meta description: Fast, flat-price cleanup for hacked WordPress and custom sites. Local, remote the same day, a written report every time. Call (314) 467-0696.
 
 HEADLINE
 
@@ -12,11 +12,11 @@ Your site got hacked. I clean it, fix the hole, and write it down.
 
 Under the headline
 
-Emergency cleanup for hacked websites and web servers in St. Louis and nearby. Flat prices. Remote same day. A written report for your insurer, your host and your customers.
+Emergency cleanup for hacked websites and web servers in St. Louis and nearby. Flat prices. Remote the same day. A written report for your insurer, your host and your customers.
 
 Buttons
 
-Main: My site is hacked - call (314) 467-0696
+Main: My site is hacked - call (314) 467-0696 (links to report.html)
 
 Second: See prices
 
@@ -56,17 +56,19 @@ SECTION: Signs your site was hacked
 
 - Your site drops out of Google search results
 
+- Not sure? A check-only visit is $75. If there is no hack, that is all you pay.
+
 SECTION: What I do
 
 Emergency cleanup, WordPress and common store platforms. $500 flat.
 
-Custom site recovery, hand-coded PHP and MySQL. From $750.
+Custom site recovery, hand-coded PHP and MySQL. From $750, after triage.
 
-Web server cleanup and hardening, Linux and Windows. From $750 per server.
+Web server cleanup and hardening, Linux and Windows. $750 for the first server.
 
-Forensics report for insurers and payment processors. From $250.
+Forensics report for insurers and payment processors. $250.
 
-Office computer cleanup and ransomware triage. From $150 per computer.
+Office computer cleanup and ransomware triage. $150 for the first computer.
 
 Monitoring plan, so it does not happen again. $100 per month per site.
 
@@ -82,25 +84,49 @@ SECTION: Prices
 
 Emergency cleanup, standard site: $500 flat.
 
-Custom site recovery: from $750, quoted after I look.
+Custom site recovery: from $750, after triage.
 
-Web server cleanup and hardening: from $750 per server.
+Web server cleanup and hardening: $750 first server, plus $125 for each extra site on it, plus $500 for each extra server.
 
-Forensics report: from $250.
+Forensics report: $250.
 
-Office computer cleanup: from $150 per computer.
+Office computer cleanup: $150 first, $100 each extra. Ransomware triage: from $400.
+
+Check-only visit, no hack found: $75.
+
+Paid triage, up to 45 minutes: $100, credited against the job.
+
+Hourly work after triage: $125 per hour, capped in writing.
+
+Blocklist cleanup and follow-up checks: $100.
 
 Monitoring: $100 per month per site.
 
 On-site visit in the St. Louis area: +$150. Remote is the default.
 
-After-hours or weekend rush: +$150.
+Rush: +$150, after hours, weekend or front of the line.
+
+No job under $250, except the $75 check.
+
+SECTION: What you get at the end
+
+A clean, working site, tested on checkout, forms and email.
+
+The entry point named, in plain words, with the evidence.
+
+A written incident report for your insurer, your host or your processor.
+
+Google and blocklist review requested, and checked again on day 3 and day 7.
+
+A must-do list that keeps the same thing from happening again.
 
 SECTION: About
 
 I am Jason James. I have built and fixed websites for about 20 years, starting with HTML in 1994 and freelancing since 2006. I have 60+ PHP projects behind me and I work as a senior web developer in St. Louis. I have also cleaned and hardened my own store after malware, so I know the owner's side of this.
 
 Based near Warrenton, Missouri. Remote work for anyone in the US. On-site visits around St. Louis.
+
+I am not your host and not your developer. I only clean and harden.
 
 SECTION: Questions owners ask
 
@@ -124,6 +150,10 @@ Do you need my passwords?
 
 Yes, through a secure link. Never by plain email or text.
 
+How do I pay?
+
+Card, Zelle, Venmo or Cash App. Custom work takes 50% upfront.
+
 SECTION: Contact
 
 Call or text: (314) 467-0696
@@ -138,4 +168,4 @@ FOOTER
 
 Rapid Restore Security. Warrenton, Missouri. Serving St. Louis and nearby, remote anywhere in the US.
 
-Links to the service agreement and the monitoring terms.
+The service agreement and the monitoring terms are sent with every quote.

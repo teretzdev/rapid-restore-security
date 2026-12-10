@@ -1,6 +1,6 @@
 Pricing Rules and Response Times
 
-Draft, Dec 10, 2026. Doc 01 has the starting prices. This doc says how to set the price when the job is not a standard cleanup, and how fast you answer.
+Draft, Dec 10, 2026. The numbers live in docs/pricing.md and nowhere else. This doc has the rules for non-standard work, the response times, and the yearly check. If a rule here changes a number, change docs/pricing.md first, then every quote, the site and the flyer.
 
 PART 1: RULES FOR NON-STANDARD WORK
 
@@ -12,13 +12,13 @@ PART 1: RULES FOR NON-STANDARD WORK
 
 4. Set a floor. No job under $250, except a check-only visit at $75.
 
-5. Standard cleanup is flat at $500. Do not discount it. If the owner cannot pay, offer a smaller paid step instead.
+5. Standard cleanup is flat at $500. Do not discount it. If the owner cannot pay, offer the smaller paid step instead: the $75 check or the $100 triage.
 
 6. Servers: $750 for the first server, including a check of every site on it. Each extra site on the same server: $125. Each extra server: $500.
 
 7. Office computers: $150 for the first machine, $100 for each extra one on the same visit. Ransomware triage: from $400, and say plainly that files may not come back.
 
-8. Add-ons: forensics report $250. On-site visit $150. After-hours or weekend rush $150. Blocklist cleanup and follow-up checks $100.
+8. Add-ons: forensics report $250. On-site visit $150. After-hours, weekend or front of the line $150. Blocklist cleanup and follow-up checks $100.
 
 9. Reinfection within 30 days through the same weakness: no charge, if the client applied the must-do list. If the client did not, it is a new job at full price.
 
@@ -32,7 +32,7 @@ WORKED EXAMPLES
 
 - WooCommerce store, Chrome warning, one rogue admin user, site on shared hosting. Standard cleanup: $500 flat. Start next business day.
 
-- The same store, plus a card skimmer that ran for 9 days and the owner needs a report for the processor. Triage $100, then quoted at $1,200, capped at $1,500. Report included.
+- The same store, plus a card skimmer that ran for 9 days, and the owner needs a report for the processor. Triage $100, then quoted at $1,200, capped at $1,500. Report included.
 
 - Dedicated server, 12 WordPress sites, one web shell found. $750 plus 11 extra sites at $125 = $2,125, quoted after triage, capped at $2,500.
 
@@ -68,12 +68,6 @@ What you never promise:
 
 - That stolen data can be recovered.
 
-PART 3: PASTE THIS INTO DOC 07
+PART 3: YEARLY CHECK
 
-Add after "Priority response":
-
-"Priority response means: a reply within 4 business hours and cleanup started within 1 business day. After-hours messages are answered the next business morning. New clients get a reply within 1 business day and a start within 2 business days of a signed authorization."
-
-PART 4: YEARLY CHECK
-
-Once a year, check the price against your real hours. If a standard cleanup takes more than 6 hours on average, raise the flat price to $600. Raise the monitoring price by $25 only when the plan has 10 or more sites.
+Once a year, check the price against your real hours. If a standard cleanup takes more than 6 hours on average, raise the flat price to $600. Raise the monitoring price by $25 only when the plan has 10 or more sites. Write the new number in docs/pricing.md, then in every quote, the site and the flyer.

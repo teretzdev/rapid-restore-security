@@ -1,6 +1,6 @@
 Quote and Invoice Templates
 
-Ready to send. Draft, Dec 10, 2026.
+Ready to send. Draft, Dec 10, 2026. Prices follow docs/pricing.md. If a number there changes, change it here too.
 
 PART 1: QUOTE
 
@@ -39,6 +39,12 @@ Not included
 Price
 
 [Service]: $[500] flat
+
+[Paid triage, credited if the job goes ahead]: $[100]
+
+[Check-only visit, when no hack is found]: $[75]
+
+[Blocklist cleanup and follow-up checks]: $[100]
 
 [Add-ons]: $[ ]
 
@@ -82,11 +88,23 @@ Description | Qty | Amount
 
 [Emergency cleanup] | 1 | $[500]
 
-[On-site visit, St. Louis area] | [1] | $[150]
+[Paid triage, credited against the job] | 1 | $[100]
 
-[After-hours or weekend rush] | [1] | $[150]
+[Check-only visit, no hack found] | 1 | $[75]
+
+[Web server cleanup, first server] | 1 | $[750]
+
+[Extra site on the same server] | [ ] | $[125]
+
+[Extra server] | [ ] | $[500]
 
 [Forensics report add-on] | 1 | $[250]
+
+[Blocklist cleanup and follow-up checks] | 1 | $[100]
+
+[On-site visit, St. Louis area] | [1] | $[150]
+
+[Rush: after hours, weekend or front of the line] | [1] | $[150]
 
 Subtotal: $[ ]
 

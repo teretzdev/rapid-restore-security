@@ -42,23 +42,35 @@ Infected workstations, ransomware triage, network cleanup, backups checked.
 
 Ongoing scans, updates and patches, uptime and blocklist checks, monthly report, priority response if anything happens.
 
-Pricing (starting point)
+Pricing
+
+The full list is docs/pricing.md. Every quote, the website and the flyer take their numbers from there. Short version:
 
 •  Emergency cleanup, standard CMS: $500 flat
 
-•  Custom site recovery: from $750, quoted after triage
+•  Custom site recovery: from $750, after triage
 
-•  Web server cleanup and hardening: from $750 per server, quoted after triage
+•  Web server cleanup: $750 first server, plus $125 for each extra site on it, plus $500 for each extra server
 
-•  Forensics report add-on: from $250
+•  Forensics report: $250
 
-•  Office computer cleanup: from $150 per computer
+•  Office computers: $150 first, $100 each extra; ransomware triage from $400
+
+•  Check-only visit, when no hack is found: $75
+
+•  Paid triage, up to 45 minutes: $100, credited against the job
+
+•  Hourly work after triage: $125 per hour, capped in writing
+
+•  Blocklist cleanup and follow-up checks: $100
 
 •  Monitoring plan: $100 per month per site
 
-•  On-site visit (St. Louis area): +$150 per visit, added to the job price. Farther out: quoted. Remote is the default.
+•  On-site visit, St. Louis area: +$150 per visit. Farther out: quoted. Remote is the default.
 
-•  After-hours or weekend rush: +$150
+•  Rush, after hours, weekend or front of the line: +$150
+
+•  No job under $250, except the $75 check
 
 Why clients pick you
 

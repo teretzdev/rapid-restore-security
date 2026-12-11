@@ -16,7 +16,7 @@ https://rapid-restore-security.pages.dev
 
 Hosted on Cloudflare Pages. The site is `site/` in this repo, served by `worker.js` through `env.ASSETS`. To change the site: edit `site/`, deploy with the manifest `sites.manifest.json`, then publish.
 
-The same `site/` folder also builds on Freebuff Sites (site `i5g6bd`), which is a preview copy, not the public address.
+The same `site/` folder also builds on Freebuff Sites (site `i5g6bd`), which is a preview copy, not the public address. The Cloudflare Pages deploy is not done yet: see [`DEPLOY.md`](DEPLOY.md).
 
 Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Print, then Save as PDF. It is set for US Letter at 100% and fits one page.
 
@@ -68,7 +68,7 @@ voice tool with `tools/setup_voice.sh`, rebuild the takes with
 | 17 | [docs/17-lead-tracker.md](docs/17-lead-tracker.md) | Lead sheet and fields |
 | 18 | [docs/18-pricing-rules-and-response-times.md](docs/18-pricing-rules-and-response-times.md) | Rules for odd jobs and response times |
 | 19 | [docs/19-gamma-deck-outline.md](docs/19-gamma-deck-outline.md) | Slide outline for Gamma |
-| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 3, phone checks first |
+| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 4, phone checks first |
 | 21 | [docs/21-startup-steps-and-links.md](docs/21-startup-steps-and-links.md) | Free and cheap first steps, with links, fees and the name check result |
 | - | [docs/pricing.md](docs/pricing.md) | The one price list |
 
@@ -80,7 +80,7 @@ Brand: [logo.svg](logo.svg)
 |------|-----------|
 | [site/index.html](site/index.html) | One page: phone checks first, then website signs, services, prices, about, questions, contact |
 | [site/report.html](site/report.html) | Intake, doc 04 questions. It says a phone check starts by phone, not with the form |
-| [site/flyer.html](site/flyer.html) | Printable flyer, version 3, phone checks first, US Letter, one page |
+| [site/flyer.html](site/flyer.html) | Printable flyer, version 4, phone checks first, US Letter, one page |
 | [site/styles.css](site/styles.css) | Dark navy and green, mobile first |
 | [site/app.js](site/app.js) | Builds the intake summary and opens the mail app. No backend, nothing stored |
 | [site/assets/logo.svg](site/assets/logo.svg) | Logo |

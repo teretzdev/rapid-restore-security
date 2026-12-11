@@ -2,7 +2,7 @@ Is someone watching your phone?
 
 Rapid Restore Security. Call or text (314) 467-0696. Jason James, St. Louis.
 
-Version 3, Dec 11, 2026. The printed flyer is site/flyer.html and flyer-print.pdf. It leads with the phone check, and the website work follows. Prices follow docs/pricing.md. Edit here, then export to PDF to print.
+Version 4, Dec 11, 2026. The printed flyer is site/flyer.html and flyer-print.pdf. It leads with the phone check, and the website work follows. Prices follow docs/pricing.md. Edit here, then export to PDF to print.
 
 SPY APPS ON A PHONE: THE SIGNS
 
@@ -145,3 +145,11 @@ WHAT CHANGED IN VERSION 2
 6. Added the services line at the bottom for search.
 
 7. Added the $75 check, the $100 triage and the extra-site price, so every number matches docs/pricing.md.
+
+WHAT CHANGED IN VERSION 4
+
+1. One phone price: a $100 triage, credited against the cleanup.
+
+2. Phone cleanup is $150 to $200 in total, so $50 to $100 more.
+
+3. Took out the $75 phone check, the $150 deep check and the $250 business review.

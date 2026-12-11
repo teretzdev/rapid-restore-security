@@ -40,6 +40,8 @@ Facebook groups to join and post in (checked Dec 11, 2026)
 
 Join in this order. Wait for the admin to let you in. Read the rules on the group page before you post. If the rules say no ads, answer questions only.
 
+The same list is in tracker/fb-groups.csv, with the post days, the post limits and the date of the next post. Fill in the status and the date after each post.
+
 A. Groups that allow an ad post, St. Charles County
 
 •  What's Happening in O'Fallon Missouri? (facebook.com/groups/829221844452244, 50,600 members, public). Best fit. The rules allow occasional ads, one per 30 days, and say businesses in St. Charles County may announce themselves. The post must carry the business name, phone and location. No "DM for details". One post when you join.

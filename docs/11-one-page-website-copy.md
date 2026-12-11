@@ -2,23 +2,25 @@ One-Page Website Copy
 
 Ready to use. Draft, Dec 10, 2026. The site is built from this page: site/index.html and site/report.html in this repo. Prices follow docs/pricing.md.
 
-Page title (browser tab): Hacked Website Cleanup in St. Louis | Rapid Restore Security
+Page title (browser tab): Phone Spy App Checks and Hacked Site Cleanup | Rapid Restore Security
 
-Meta description: Fast, flat-price cleanup for hacked WordPress and custom sites. Local, remote by default, a written report every time. Call (314) 467-0696.
+Meta description: Spy app and hidden monitoring checks for phones from $75, plus emergency cleanup for hacked WordPress sites and servers. St. Louis and nearby, remote by default. Call (314) 467-0696.
+
+Phone checks lead the page. The website services sit below them.
 
 HEADLINE
 
-Your site got hacked. I clean it, fix the hole, and write it down.
+Someone may be watching your phone. I find it, and I tell you how to stop it.
 
 Under the headline
 
-Emergency cleanup for hacked websites and web servers in St. Louis and nearby. Flat prices. Remote by default. A written report for your insurer, your host and your customers.
+A monitoring app can show your texts, your location and your photos to another person. It takes five minutes to install, and it does not show in your app list. I check the phone with you on a video call, from $75. I also clean hacked websites and servers when that is the problem.
 
 Buttons
 
-Main: My site is hacked - call (314) 467-0696 (links to report.html)
+Main: Call or text (314) 467-0696 (links to tel:+13144670696)
 
-Second: See prices
+Second: What a phone check covers (links to #phone)
 
 Contact bar (top of the page)
 
@@ -30,7 +32,7 @@ Hours: Mon to Sat, 8am to 8pm
 
 Taking new jobs now.
 
-SECTION: First, three things to do
+SECTION: If your website was hacked, three things to do first
 
 Do not delete files or reinstall the site.
 

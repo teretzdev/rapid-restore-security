@@ -17,17 +17,17 @@ What we sell
 
 What we check (user-level, standard settings)
 
-iPhone:
-- Settings, General, VPN and Device Management: unknown profiles or management profiles.
-- Settings, Privacy and Security, Safety Check: who has access, and stop sharing.
+iPhone (paths checked against Apple Support, Dec 2026):
+- Settings > General > VPN & Device Management: unknown profiles or management profiles.
+- Settings > Privacy & Security > Safety Check: who has access, Manage Sharing & Access, Emergency Reset.
 - Family Sharing members and Screen Time limits.
-- The device list under the Apple account name: unknown devices.
+- Settings > [your name] > Devices: unknown devices.
 - Location sharing in Find My and in Messages.
 - iOS version, and signs that the phone is jailbroken.
 
-Android:
+Android (menu names differ by maker):
 - Google Play Protect scan result.
-- Settings, Security, Device admin apps: unknown admins.
+- Search Settings for "Device admin apps". Stock Android: Settings > Security and privacy > More security settings > Device admin apps. Samsung: Settings > Security and privacy > Other security settings > Device admin apps.
 - Accessibility, notification access, and usage access: apps that should not be there.
 - Apps installed from outside the Play Store.
 - Work profile or management app that the owner did not set up.
@@ -44,6 +44,7 @@ What we do not do, and say so in writing
 - We do not install monitoring software, and we do not help anyone watch another person.
 - We only check a phone the client owns and controls. We ask for a one-line written permission before we start, and we keep it.
 - We cannot find nation-grade spyware that hides below the operating system. That needs a forensic lab. If the client needs that, we say so and stop.
+- We can say what we saw. We cannot say the phone is clean. These are settings-level checks, and they miss the rarest spyware.
 - We do not give legal advice, and we do not promise the phone is clean forever.
 - A rooted or jailbroken phone cannot be trusted. The answer there is a factory reset, not a cleanup.
 

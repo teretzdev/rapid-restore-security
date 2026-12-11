@@ -26,13 +26,21 @@ Hourly work after triage: $125 per hour, in 15-minute steps, with a written cap.
 
 Blocklist cleanup and follow-up checks: $100.
 
+Phone checks, remote. One phone, 30 minutes, spoken findings only: $75.
+
+Deep phone check, up to two phones, with evidence and a written report: $150.
+
+Business phone review, up to five phones that carry work mail, with a written summary: $250.
+
 On-site visit, St. Louis area: +$150 per visit. Farther out: quoted. Remote is the default.
 
 Rush: +$150, for after hours, a weekend, or a place at the front of the line.
 
 Rules that go with these prices
 
-No job under $250, except the $75 check-only visit.
+No job under $250, except the $75 check-only visit, the $75 phone check, and the $150 deep phone check.
+
+Phone rules. Only check a phone the client owns and controls, and get a one-line permission first. If the client is afraid of another person, give the hotline (1-800-799-7233) and a safety plan before any removal. Never install monitoring software. Do not upload phone logs, screenshots or reports to a cloud service or an AI agent.
 
 Do not discount the $500 cleanup. If the owner cannot pay, offer the $75 check or the $100 triage.
 

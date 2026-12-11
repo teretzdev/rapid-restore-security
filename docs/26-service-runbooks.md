@@ -131,10 +131,10 @@ Tier 10: Hourly work after triage, $125 per hour, 15-minute steps
 Extras
 
 - On-site visit, St. Louis area: +$150 per visit. Farther out: quote it. Remote is the default.
-- Rush: +$150 for after hours, a weekend, or the front of the line.
+- Rush: +$150 for after hours, a weekend, or the front of the line. This includes phone work.
 - Partners: 15% off for white-label, or a 10% referral fee. Never both.
 
-Tier 11: Phone check, $75 (proposed, not in pricing.md yet)
+Tier 11: Phone check, $75
 
 Client gets: a 30-minute video call, one phone, spoken findings.
 
@@ -146,7 +146,7 @@ Client gets: a 30-minute video call, one phone, spoken findings.
 - [ ] Say what you saw. Say clearly that you cannot prove the phone is clean.
 - [ ] Give the next steps in order: passwords from a safe device, 2FA, account review, then decide about the phone.
 
-Tier 12: Deep phone check, $150 (proposed)
+Tier 12: Deep phone check, $150
 
 - [ ] Everything in tier 11, for up to two phones.
 - [ ] Android only: run tools/phone_check_android.sh with USB debugging on, and keep the log file.
@@ -154,7 +154,7 @@ Tier 12: Deep phone check, $150 (proposed)
 - [ ] Written report: what was found, what was not found, the evidence, and the 30-day plan.
 - [ ] Never upload the log or the screenshots to a cloud service or an AI agent.
 
-Tier 13: Business phone review, $250 (proposed)
+Tier 13: Business phone review, $250
 
 - [ ] Everything in tier 12, for up to five phones that carry work mail.
 - [ ] Check the mail account, the shared password vault, and the location sharing.

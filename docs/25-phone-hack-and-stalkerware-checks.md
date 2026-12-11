@@ -1,6 +1,6 @@
 Phone hack and stalkerware checks: new service line
 
-Status: draft offer. Prices are a proposal. They are not in docs/pricing.md yet, so do not quote them until you approve them.
+Status: live offer. The prices are in docs/pricing.md as of Dec 11, 2026. Quote only those numbers.
 
 Why this fits
 
@@ -58,16 +58,16 @@ Sources: Coalition Against Stalkerware (stopstalkerware.org), NNEDV Safety Net (
 - If the person is in danger, we stop the technical work and help them reach an advocate. Safety beats a clean phone.
 - Do not tell a client to "just delete the app" in a message. Ask first whether deleting it is safe.
 
-Price proposal (not live until approved)
+Prices (in docs/pricing.md)
 
-| Service | Proposed price | Notes |
+| Service | Price | Notes |
 | --- | --- | --- |
 | Phone check, remote, one phone | $75 | Same as the website check-only price |
 | Deep phone check, up to two phones, with report | $150 | Written report and evidence photos |
 | Business phone review, up to five phones | $250 | Written summary, same as the site report price |
 | Rush, same day | +$150 | Same rush rule as the website work |
 
-Say yes and I will add these four lines to docs/pricing.md. Until then, send the price by message only, and say "I will send the price list" in any post.
+Send the price by message only, and say "I will send the price list" in any post. No price in a group post.
 
 How a job runs
 

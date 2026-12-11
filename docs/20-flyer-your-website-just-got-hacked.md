@@ -20,7 +20,7 @@ SPY APPS ON A PHONE: THE SIGNS
 
 PHONE CHECKS
 
-Phone check, one phone, 30 minutes: $75. Deep check with a written report, up to two phones: $150. We do it together on a video call. You hold the phone, and I never ask for the passcode. If you are in danger, call the National Domestic Violence Hotline first: 1-800-799-7233, or text START to 88788.
+Phone triage, one phone, 30 to 45 minutes: $100, and the $100 comes off the cleanup. Cleanup is $150 to $200 in total, so $50 to $100 more. We do it together on a video call. You hold the phone, and I never ask for the passcode. If you are in danger, call the National Domestic Violence Hotline first: 1-800-799-7233, or text START to 88788.
 
 A WARNING PAGE TURNS PAYING VISITORS AWAY
 
@@ -73,6 +73,10 @@ Office computers: $150 first, $100 each extra
 Ransomware triage: from $400
 
 Check-only visit, when no hack is found: $75
+
+Phone triage, one phone: $100, credited against the cleanup
+
+Phone cleanup, after the triage: $150 to $200 in total
 
 A custom job starts with a $100 triage, credited against the job if it goes ahead
 

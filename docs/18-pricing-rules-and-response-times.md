@@ -10,7 +10,7 @@ PART 1: RULES FOR NON-STANDARD WORK
 
 3. Price by time after triage. Use $125 per hour, in 15-minute steps, with a stated cap: "not more than $[X] without your written approval".
 
-4. Set a floor. No job under $250, except a check-only visit at $75.
+4. Set a floor. No job under $250, except a check-only visit at $75, and phone work: the $100 triage and the $150 to $200 cleanup. The $100 comes off the cleanup.
 
 5. Standard cleanup is flat at $500. Do not discount it. If the owner cannot pay, offer the smaller paid step instead: the $75 check or the $100 triage.
 

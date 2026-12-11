@@ -12,11 +12,11 @@ This repo is the shared source of truth. The original documents live in the Goog
 
 ## Live site
 
-https://rapid-restore-security-i5g6bd-preview.freebuff.site
+https://rapid-restore-security.pages.dev
 
-Free hosting on Freebuff Sites. The site is `site/` in this repo, served by `worker.js` through `env.ASSETS`. To change the site: edit `site/`, deploy with the manifest `sites.manifest.json`, then publish.
+Hosted on Cloudflare Pages. The site is `site/` in this repo, served by `worker.js` through `env.ASSETS`. To change the site: edit `site/`, deploy with the manifest `sites.manifest.json`, then publish.
 
-The production environment is created but not published. Use it when you want to move off the preview URL.
+The same `site/` folder also builds on Freebuff Sites (site `i5g6bd`), which is a preview copy, not the public address.
 
 Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Print, then Save as PDF. It is set for US Letter at 100% and fits one page.
 

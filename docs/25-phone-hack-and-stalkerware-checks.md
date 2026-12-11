@@ -11,9 +11,9 @@ The website work already sells "find out what is wrong before you pay". A phone 
 
 What we sell
 
-1. Phone check, remote. One phone, 30 minutes on a video call. We walk the owner through the settings, look for monitoring apps, profiles and admin rights, and say what we found. No written report.
-2. Deep phone check. Up to two phones, 60 to 90 minutes. The same work, plus screenshots of what we find, a written report, and a plan for the next 30 days. This is the one to sell when the person is afraid, or when a lawyer or the police may ask later.
-3. Business phone review. Up to five phones that carry work email and customer data. Check for monitoring apps, old management profiles, and shared accounts. Written summary for the owner.
+1. Phone triage, remote. One phone, 30 to 45 minutes on a video call. We walk the owner through the settings, look for monitoring apps, profiles and admin rights, and say what we found. $100, and the $100 comes off the cleanup.
+2. Phone cleanup. When the triage finds a monitoring app, a profile or admin rights to remove, we remove it together, after a safety plan. $150 to $200 in total, so $50 to $100 more after the $100 triage. Screenshots and a short written report are included, for the client, a lawyer or the police.
+3. More than one phone, or phones that carry work mail and customer data: quoted after the triage. Check each phone for monitoring apps, old management profiles and shared accounts.
 
 What we check (user-level, standard settings)
 
@@ -62,9 +62,9 @@ Prices (in docs/pricing.md)
 
 | Service | Price | Notes |
 | --- | --- | --- |
-| Phone check, remote, one phone | $75 | Same as the website check-only price |
-| Deep phone check, up to two phones, with report | $150 | Written report and evidence photos |
-| Business phone review, up to five phones | $250 | Written summary, same as the site report price |
+| Phone triage, remote, one phone | $100 | 30 to 45 minutes, findings in plain words. Credited against the cleanup |
+| Phone cleanup, after the triage | $150 to $200 in total | So $50 to $100 more. Screenshots and a short report included |
+| More than one phone, or phones that carry work mail | Quoted after the triage | Never quoted on the phone |
 | Rush, same day | +$150 | Same rush rule as the website work |
 
 Send the price by message only, and say "I will send the price list" in any post. No price in a group post.
@@ -107,7 +107,7 @@ Where it must not be used:
 
 Next steps
 
-- Approve or change the four prices.
+- Approve or change these prices.
 - Add a section to the site with the same copy, and a line on the flyer.
 - Add "Phone check" to the lead sheet as a service, so leads can be tagged.
-- Build a local Android check script (adb, read-only) for the deep check. Nothing leaves the laptop.
+- Build a local Android check script (adb, read-only) for the triage. Nothing leaves the laptop.

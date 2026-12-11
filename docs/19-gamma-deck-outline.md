@@ -38,7 +38,7 @@ Jason James. St. Louis and nearby. (314) 467-0696. teretz@gmail.com
 
 Someone may be watching your phone. I check it, and I clean hacked sites.
 
-Phone checks for spy apps and hidden monitoring, from $75. Emergency cleanup for hacked websites and web servers. Flat prices. Remote by default. A written report every time.
+Phone checks for spy apps and hidden monitoring, from $100, credited against the cleanup. Emergency cleanup for hacked websites and web servers. Flat prices. Remote by default. A written report every time.
 
 Call or text (314) 467-0696. Mon to Sat, 8am to 8pm. Taking new jobs now.
 

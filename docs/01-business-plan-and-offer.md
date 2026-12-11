@@ -48,6 +48,10 @@ Pricing
 
 The full list is docs/pricing.md. Every quote, the website and the flyer take their numbers from there. Short version:
 
+•  Phone triage, remote, one phone: $100, credited against the cleanup
+
+•  Phone cleanup: $150 to $200 in total, less the $100 triage
+
 •  Emergency cleanup, standard CMS: $500 flat
 
 •  Custom site recovery: from $750, after triage
@@ -72,7 +76,7 @@ The full list is docs/pricing.md. Every quote, the website and the flyer take th
 
 •  Rush, after hours, weekend or front of the line: +$150
 
-•  No job under $250, except the $75 check
+•  No job under $250, except the $75 check-only visit and phone work: the $100 triage and the $150 to $200 cleanup
 
 Why clients pick you
 

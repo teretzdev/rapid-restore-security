@@ -4,7 +4,7 @@ Ready to use. Draft, Dec 10, 2026. The site is built from this page: site/index.
 
 Page title (browser tab): Phone Spy App Checks and Hacked Site Cleanup | Rapid Restore Security
 
-Meta description: Spy app and hidden monitoring checks for phones from $75, plus emergency cleanup for hacked WordPress sites and servers. St. Louis and nearby, remote by default. Call (314) 467-0696.
+Meta description: Spy app and hidden monitoring checks for phones from $100, plus emergency cleanup for hacked WordPress sites and servers. St. Louis and nearby, remote by default. Call (314) 467-0696.
 
 Phone checks lead the page. The website services sit below them.
 
@@ -14,7 +14,7 @@ Someone may be watching your phone. I find it, and I tell you how to stop it.
 
 Under the headline
 
-A monitoring app can show your texts, your location and your photos to another person. It takes five minutes to install, and it does not show in your app list. I check the phone with you on a video call, from $75. I also clean hacked websites and servers when that is the problem.
+A monitoring app can show your texts, your location and your photos to another person. It takes five minutes to install, and it does not show in your app list. I check the phone with you on a video call, for $100, and that comes off the cleanup. I also clean hacked websites and servers when that is the problem.
 
 Buttons
 
@@ -108,7 +108,7 @@ On-site visit in the St. Louis area: +$150. Remote is the default.
 
 Rush: +$150, after hours, weekend or front of the line.
 
-No job under $250, except the $75 check.
+No job under $250, except the $75 check-only visit and phone work: the $100 triage and the $150 to $200 cleanup.
 
 SECTION: What you get at the end
 

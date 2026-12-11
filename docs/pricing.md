@@ -4,11 +4,11 @@ The one price list. Every other document, the website and the flyer must match t
 
 Phone checks
 
-Phone check, one phone, 30 minutes, spoken findings only: $75.
+Phone triage, remote, one phone, 30 to 45 minutes, findings in plain words: $100. The $100 comes off the cleanup.
 
-Deep phone check, up to two phones, with evidence and a written report: $150.
+Phone cleanup, when the triage finds something to remove: $150 to $200 in total, so $50 to $100 more after the $100 triage. Screenshots and a short written report are included.
 
-Business phone review, up to five phones that carry work mail, with a written summary: $250.
+More than one phone, or phones that carry work mail: quoted after the triage.
 
 Phone work is remote and always done with the owner. Never ask for a passcode. The phone safety rules at the end of this page apply to every phone job.
 
@@ -42,7 +42,7 @@ Rush: +$150, for after hours, a weekend, or a place at the front of the line.
 
 Rules that go with these prices
 
-No job under $250, except the $75 check-only visit, the $75 phone check, and the $150 deep phone check.
+No job under $250, except the $75 check-only visit, the $100 phone triage and the $150 to $200 phone cleanup.
 
 Phone rules. Only check a phone the client owns and controls, and get a one-line permission first. If the client is afraid of another person, give the hotline (1-800-799-7233) and a safety plan before any removal. Never install monitoring software. Do not upload phone logs, screenshots or reports to a cloud service or an AI agent.
 

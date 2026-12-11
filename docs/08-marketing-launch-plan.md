@@ -10,7 +10,7 @@ Week 1: set up
 
 •  Google Business Profile for the service, with the service area set to St. Charles County and St. Louis
 
-•  Update Facebook and LinkedIn with the offer
+•  Update Facebook and LinkedIn with the offer. The LinkedIn daily posts are in docs/22-linkedin-daily-posts.md (28 days of copy), and the post log is tracker/linkedin-posts.csv
 
 •  Trim the deck: remove client names and unsourced stats, and promise start times rather than finish times
 

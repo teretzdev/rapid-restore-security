@@ -88,8 +88,26 @@ I check phones for hidden monitoring apps, unknown profiles and admin rights, an
 
 Rapid Restore Security, (314) 467-0696, teretz@gmail.com, St. Charles County and St. Louis. Remote anywhere in the US."
 
+Tooling decision (Dec 11, 2026)
+
+We looked at running this checklist with Hermes Agent, the open-source agent from Nous Research. It has a security skills category (1password, oss-forensics, sherlock, unbroker, web-pentest) and plugins such as hermes-security and snyk.
+
+Those tools read code, repositories and websites. None of them reads a phone. So Hermes cannot do the phone check itself.
+
+Where it can help:
+
+- The website side of the business: an authorized check of a client site, and faster report writing.
+- Drafting the customer report from notes the technician writes by hand.
+
+Where it must not be used:
+
+- No client phone data goes into an agent or a cloud model. The promise is private work.
+- The phone check stays a person on a video call, with a local script or the printed checklist.
+- No agent runs unattended on a machine that holds other people's data.
+
 Next steps
 
 - Approve or change the four prices.
 - Add a section to the site with the same copy, and a line on the flyer.
 - Add "Phone check" to the lead sheet as a service, so leads can be tagged.
+- Build a local Android check script (adb, read-only) for the deep check. Nothing leaves the laptop.

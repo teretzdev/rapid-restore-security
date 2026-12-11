@@ -40,6 +40,20 @@ Step 7: Is it a custom platform, or more than one site or server?
 - No → $500 flat cleanup: [doc 26, tier 3](26-service-runbooks.md).
 - Yes → $100 triage first, then a quote with a written cap: [doc 26, tier 2](26-service-runbooks.md), [doc 18](18-pricing-rules-and-response-times.md).
 
+Check or triage? The two website steps are different jobs.
+
+| | Check-only, $75 | Triage, $100 |
+| --- | --- | --- |
+| The question | "Is the site hacked?" | "What will this job cost?" |
+| When | The owner is not sure anything is wrong | A custom site, or the scope is not clear |
+| What you do | Look outside and inside, 45 minutes | Open the files, name the platform, count sites, mail accounts and users |
+| What they get | 5 to 8 lines: what you checked, what you found, the next step | A scope in 6 lines, and a fixed quote with a written cap |
+| The money | $75, no credit | $100, credited if the job goes ahead |
+
+A check can turn into a triage. If the check finds real work, a web shell or a card skimmer, stop and send a quote: [doc 26, tier 1](26-service-runbooks.md).
+
+A phone has one step only: the $100 triage, then the $150 to $200 cleanup.
+
 Step 8: Are cards or customer data involved?
 
 - Yes → report and notice letter: [doc 06](06-incident-report-template.md), [doc 13](13-data-breach-notice-letter.md).

@@ -2,11 +2,13 @@ Marketing Launch Plan
 
 First 30 days. Reuse the hacked site deck and demo video already in your Drive.
 
+Focus towns: St. Charles, O'Fallon, St. Peters and St. Louis. Warrenton is the home town, not the market. Remote work is the default, so distance costs nothing. An on-site visit in St. Charles County is the "St. Louis area" rate in docs/pricing.md: +$150 per visit.
+
 Week 1: set up
 
 •  Finish the one-page site with the "My site is hacked" button
 
-•  Google Business Profile for the service
+•  Google Business Profile for the service, with the service area set to St. Charles County and St. Louis
 
 •  Update Facebook and LinkedIn with the offer
 
@@ -14,7 +16,7 @@ Week 1: set up
 
 Week 2: show up where owners ask for help
 
-•  Join the groups in the list below, in that order; answer hacked-site questions with real advice before you sell anything
+•  Join the groups in the list below, St. Charles County first; answer hacked-site questions with real advice before you sell anything
 
 •  Post the demo video on TikTok, Reels and YouTube Shorts
 
@@ -22,7 +24,7 @@ Week 2: show up where owners ask for help
 
 Week 3: partners
 
-•  Message 10 local web designers and IT support shops offering white-label cleanup or a referral fee
+•  Message 10 web designers and IT support shops in St. Charles County and St. Louis, offering white-label cleanup or a referral fee
 
 •  Offer a free 15-minute "is my site safe" check as the hook
 
@@ -38,63 +40,71 @@ Facebook groups to join and post in (checked Dec 11, 2026)
 
 Join in this order. Wait for the admin to let you in. Read the rules on the group page before you post. If the rules say no ads, answer questions only.
 
-Tier 1: home ground, ads allowed
+A. Groups that allow an ad post, St. Charles County
 
-•  Warrenton/Warren County Missouri Community Group (facebook.com/groups/warrenton.mo, about 20,000 to 30,000 members, public). The description allows advertisements for businesses. This is the first place to post.
-•  Warrenton Small Business Group (facebook.com/groups/1151306869316354, 100 members, private). Warrenton businesses only, monthly meetings. Small, but every member is a possible client.
-•  What's happening in Warren County, MO (facebook.com/groups/1031591487241072, about 5,000 members, private). The description allows sales posts.
-•  Wright City MO 411 (facebook.com/groups/482418537863542, about 3,400 members, private) and Wright City Talks (facebook.com/groups/1450005919152896, about 1,000 members, public). Local business posts are normal.
-•  We Love Troy Missouri 2.0 (facebook.com/groups/266178618482641, about 14,000 members, public) and Troy Talk (facebook.com/groups/556592571435160, about 37,000 members, public). Large local audience. Check the rules on the page.
-•  Warrenton to Wentzville Community (facebook.com/groups/352873714879436, about 24,000 members, private). The rules discourage spam but say the group encourages small businesses. Offer to buy the banner ad.
+•  What's Happening in O'Fallon Missouri? (facebook.com/groups/829221844452244, 50,600 members, public). Best fit. The rules allow occasional ads, one per 30 days, and say businesses in St. Charles County may announce themselves. The post must carry the business name, phone and location. No "DM for details". One post when you join.
+•  Wentzville MO 411 (facebook.com/groups/763482090390936, 46,600 members, public). Business posts on Monday, Wednesday and Friday only, one per day.
+•  St Charles 411 (facebook.com/groups/176305229764872, 2,100 members, public). Local services may post.
+•  St. Charles County Small Businesses (facebook.com/groups/1184315541626551, 3,200 members, public). Made "to get the word out about local businesses".
+•  Small Businesses of Lake St. Louis & Surrounding Areas (facebook.com/groups/smallbusinessesoflakestlouissurroundingareas, 4,600 members, public). Made to promote small businesses. Covers St. Charles, Wentzville and St. Louis.
 
-Tier 2: business owners, where owners look for help
+B. St. Louis business and referral groups
 
-•  Small Businesses of Lake St. Louis & Surrounding Areas (facebook.com/groups/smallbusinessesoflakestlouissurroundingareas, about 4,600 members, public). Made to promote small businesses. Covers Wentzville and St. Charles.
-•  St. Charles County Small Businesses (facebook.com/groups/1184315541626551, about 2,000 members, public).
-•  STL Small Business Owners (facebook.com/groups/69667955407, about 1,500 members, private). The rules say owners who offer business services may promote here.
-•  St Louis Missouri Small Business Referrals (facebook.com/groups/STLSmallBusinessReferrals, about 5,700 members, private). Ads allowed, but a post must carry real contact details. No repeat posts.
-•  St. Louis Business Owners (facebook.com/groups/stlouisbusinessowners, about 12,700 members, public).
-•  Small Business Owners in Missouri (facebook.com/groups/559176624554398, about 26,000 members, public). Very busy. Use it for answers, not for ads.
+•  St Louis Small Business (facebook.com/groups/867375351697344, 8,500 members, public). "Share your business info here." Must be a real St. Louis area business.
+•  St. Louis Business Owners (facebook.com/groups/stlouisbusinessowners, 13,700 members, public). Made to network and promote.
+•  St Louis Missouri Small Business Referrals (facebook.com/groups/STLSmallBusinessReferrals, 5,700 members, private). Ads allowed, but the post must carry a phone, website or email. No repeat posts.
+•  STL Small Business Owners (facebook.com/groups/69667955407, 1,500 members, private). The rules say owners who offer business services may promote here.
+•  Contractors & Businesses of STL/STC (facebook.com/groups/642276319633420, 5,900 members, public). Leans to contractors, but open to any business that serves homes and offices.
 
-Tier 3: website owners, where a security answer earns trust
+C. Answer-only groups: the triage rooms
 
-•  WordPress Security (facebook.com/groups/wordpresssec). Made for small business owners who need help. Answer, do not sell.
-•  Website Owners Helping Website Owners (facebook.com/groups/235295287866454, about 16,000 members, public). Advice posts from providers are normal.
-•  WordPress Website Help (facebook.com/groups/333188818070406, about 5,600 members, public).
-•  WPBeginner Engage (facebook.com/groups/wpbeginner). No promotion at all. Answer only, and let people find your name.
+These are where owners ask "who can help me". No ads. Answer with real advice, and let people message you.
 
-Skip these
+•  What's going on in St. Charles? (facebook.com/groups/371848226201608, 110,600 members, public). The biggest room in the county, and full of "anyone have recommendations" threads. No rules are posted. Ask the admin before you post a standalone ad.
+•  Wentzville Hub (facebook.com/groups/1392250994430493, 29,600 members, public). Question and answer group. Check with the admin before posting.
+•  What's Going on in St. Peters, MO (facebook.com/groups/1108457326400709, 21,400 members, public). The description invites service questions, but the rules ban promotion and self-promotion. Answer requests only.
+•  Lake St Louis Neighbors (facebook.com/groups/139995881083215, 12,400 members, public). Recommendation threads are common. Reply, do not post an ad.
 
-•  Whats happening in Lincoln County, MO (facebook.com/groups/694624500568382). The rules ban advertising a business, and a post can get you removed.
-•  The Community Market of Lincoln County, MO. No business marketing unless you are an approved event vendor.
-•  Business Leaders Network, St. Louis. No self-promotion.
+D. Home town, low priority
 
-Pages to follow and ask about joining
+•  Warrenton/Warren County Missouri Community Group (facebook.com/groups/warrenton.mo, about 20,000 to 30,000 members, public). Advertisements are allowed. One post, then stop.
+•  Warrenton Small Business Group (facebook.com/groups/1151306869316354, 100 members, private). Warrenton businesses only. Join for the monthly meeting, not for ads.
 
-•  Warrenton Area Chamber of Commerce (facebook.com/warrentonareachamber, 636-456-2530). About 200 member businesses. Ask about a membership and about speaking at one meeting.
-•  Wright City Chamber of Commerce (facebook.com/wrightcityarea.chamberofcommerce).
-•  BNI Rise and Refer, Warrenton. Meets Tuesdays at 12:15 at 1101 E Veterans Memorial Pkwy. One seat per trade, so call first.
+E. Skip these
+
+•  What's Happening In St Charles MO (facebook.com/groups/1760767790914475). Private, and events only: no buying, selling or trading.
+•  O'Fallon, MO Happenings & Small Businesses (facebook.com/groups/543305176947386). 214 members, and the rules ban promotion.
+•  Whats happening in Lincoln County, MO. The rules ban advertising a business, and a post can get you removed.
+•  WPBeginner Engage, and Business Leaders Network St. Louis. No promotion at all. Answer only, if you join.
+
+F. Chambers and pages to follow
+
+•  St. Charles Regional Chamber (facebook.com/StCharlesRegionalChamber, 8,200 followers, 1,200 members). Also runs a members group (facebook.com/groups/stcharlesregionalchamber, 474 members). Ask about membership and about speaking at one meeting.
+•  O'Fallon Chamber of Commerce & Industries (facebook.com/OFallonChamber). ofallonchamber.org.
+•  Greater Western St. Charles County Chamber (gowscc.com). Serves Wentzville.
+•  There is no separate St. Peters chamber. It merged into the St. Charles Regional Chamber, which sits at 5988 Mid Rivers Mall Dr, St. Peters.
 
 Rules of the game
 
 •  Join with your own name, not a business page. Groups let people in faster, and people trust a person.
 •  Answer first. Give a real answer to a hacked-site question with no price and no link. Two or three of these, then post your offer.
-•  One ad post per group per month. More than that gets you removed.
+•  One ad post per group per 30 days. More than that gets you removed.
 •  Never post in a group that bans ads, even as a comment. One report can cost the whole account.
+•  Put the business name, phone and town in every ad post. The O'Fallon and St. Louis referral groups require it.
 •  Do not name a client. Do not post a screenshot of a client site.
-•  Keep the price out of the post. Send the price in a message, so the post is not a price war in public.
+•  Keep the price out of the post. Send the price list in a message, so the post is not a price war in public.
 •  Reply to a comment within the hour if you can. Local groups move fast.
 •  Write the group name in the "Source" column of tracker/leads.csv when a lead comes from it.
 
-Post 1: the offer (Tier 1 groups)
+Post 1: the offer (group A and B)
 
 "If your website shows a warning page, or Google says it may be hacked, do not pay the first company that calls you. Those calls are often scams.
 
-I clean hacked WordPress and store sites for local businesses. I work remote, I tell you the price before I start, and I give you a short written report of what was changed.
+I clean hacked WordPress and store sites for businesses in St. Charles County and St. Louis. I work remote, I tell you the price before I start, and I give you a short written report of what was changed.
 
-I am in Warrenton. Message me if you want to know what to do first. The first question is free, and I will send you the price list before any work starts."
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com. Remote anywhere in the US, on-site around St. Louis. The first question is free, and I will send you the price list before any work starts."
 
-Post 2: the warning signs (Tier 1 and Tier 2 groups)
+Post 2: the warning signs (group A, B and C)
 
 "Five signs a small business website is in trouble:
 
@@ -104,9 +114,9 @@ Post 2: the warning signs (Tier 1 and Tier 2 groups)
 4. Customers say the site asked for a card number in a strange place.
 5. The site is slow, or it sends mail your staff did not write.
 
-Two or more of these means get help now, not next month. I do this work in Warren and Lincoln County. Ask me anything in the comments, and I will answer without a sales pitch."
+Two or more of these means get help now, not next month. I do this work in St. Charles County and St. Louis. Ask me anything in the comments, and I will answer without a sales pitch."
 
-Post 3: the check (Tier 2 and Tier 3 groups)
+Post 3: the check (group B and C)
 
 "Owners ask me what a security check should cost. A real one starts with the outside: is the site on a blocklist, is the certificate current, is there a login page open to the world, and are the plugins out of date. You can check three of those in ten minutes yourself.
 

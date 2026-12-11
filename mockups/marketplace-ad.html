@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Marketplace listing mock</title>
+<style>
+  :root{
+    --fb:#1877f2; --ink:#050505; --muted:#65676b; --line:#ced0d4; --bg:#f0f2f5;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#e4e6eb;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);padding:28px 20px 40px}
+  .wrap{display:flex;gap:28px;justify-content:center;align-items:flex-start;flex-wrap:wrap}
+  .caption{width:100%;text-align:center;color:#4b4f56;font-size:13px;margin:0 0 18px}
+  .phone{width:392px;background:#fff;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.22);overflow:hidden;border:1px solid #d0d3d8}
+  .status{display:flex;justify-content:space-between;font-size:12px;font-weight:600;padding:8px 18px 4px;color:#111}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:6px 12px 10px;border-bottom:1px solid var(--line)}
+  .topbar .t{font-size:17px;font-weight:700}
+  .icon{width:26px;height:26px;color:#1c1e21;display:flex;align-items:center;justify-content:center}
+  .icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .hero{position:relative;height:300px;background:#0b1b2b;color:#fff;padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between}
+  .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 85% 0%,rgba(24,119,242,.55),transparent 60%),radial-gradient(90% 80% at 0% 100%,rgba(0,196,180,.35),transparent 60%)}
+  .hero *{position:relative}
+  .badge{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#8fd3ff;border:1px solid rgba(143,211,255,.45);border-radius:999px;padding:5px 10px}
+  .hero h1{font-size:27px;line-height:1.2;margin:14px 0 0;font-weight:800;max-width:300px}
+  .hero p{font-size:13px;line-height:1.45;color:#c6d4e2;margin:10px 0 0;max-width:280px}
+  .hero .foot{display:flex;justify-content:space-between;align-items:flex-end;font-size:11px;color:#9fb3c6}
+  .hero .shield{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center}
+  .hero .shield svg{width:26px;height:26px;stroke:#7fe3d2;fill:none;stroke-width:1.8}
+  .body{padding:14px 16px 0}
+  .price{font-size:26px;font-weight:800}
+  .title{font-size:16px;line-height:1.35;margin:6px 0 4px;font-weight:600}
+  .meta{font-size:13px;color:var(--muted)}
+  .row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .row:last-child{border-bottom:none}
+  .row .l{color:var(--muted)}
+  .seller{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#1877f2,#00b2a9);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
+  .seller .n{font-size:14px;font-weight:600}
+  .seller .s{font-size:12px;color:var(--muted)}
+  .desc{padding:12px 0 4px;font-size:15px;line-height:1.45;white-space:pre-line}
+  .desc b{font-weight:600}
+  .detail{margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:10px}
+  .detail .h{font-size:14px;font-weight:700;margin-bottom:8px}
+  .detail div{font-size:14px;line-height:1.5}
+  .actions{display:flex;gap:8px;padding:14px 0 16px}
+  .btn{flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 0;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}
+  .btn.primary{background:var(--fb);border-color:var(--fb);color:#fff}
+  .btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+  /* messenger */
+  .msghead{display:flex;align-items:center;gap:10px;padding:8px 12px 10px;border-bottom:1px solid var(--line)}
+  .msghead .av{width:34px;height:34px}
+  .msghead .n{font-size:15px;font-weight:600}
+  .msghead .s{font-size:11px;color:var(--muted)}
+  .thread{padding:14px 12px 8px;background:#fff;min-height:640px;display:flex;flex-direction:column;gap:8px}
+  .day{align-self:center;font-size:11px;color:var(--muted);margin:2px 0 6px}
+  .bubble{max-width:82%;padding:9px 12px;border-radius:16px;font-size:14px;line-height:1.42;white-space:pre-line}
+  .bubble.in{background:#f0f2f5;border-bottom-left-radius:5px;align-self:flex-start}
+  .bubble.out{background:var(--fb);color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+  .bubble small{display:block;font-size:10px;opacity:.6;margin-top:4px}
+  .composer{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:10px 12px}
+  .composer .field{flex:1;border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:13px;color:var(--muted)}
+  .composer .send{width:32px;height:32px;border-radius:50%;background:var(--fb);display:flex;align-items:center;justify-content:center}
+  .composer .send svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2}
+  .cardnote{margin:0 12px 10px;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:12px;color:#3a3b3c;background:#fafbfc}
+  .cardnote b{display:block;font-size:12px;margin-bottom:3px}
+  .flag{width:100%;text-align:center;font-size:12px;color:#4b4f56;margin-top:10px}
+  .label{width:392px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5b6068;text-align:center;margin-bottom:8px}
+  .col{display:flex;flex-direction:column;align-items:center}
+</style>
+</head>
+<body>
+<p class="caption">Mock only. Not a live post. Left: the Marketplace listing. Right: the first reply.</p>
+<div class="wrap">
+
+  <div class="col">
+    <div class="label">Marketplace listing</div>
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>▮▮▮ ⌁ ▰</span></div>
+      <div class="topbar">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></div>
+        <div class="t">Marketplace</div>
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
+      </div>
+
+      <div class="hero">
+        <div>
+          <span class="badge">Phone check &amp; site cleanup</span>
+          <h1>Someone may be watching your phone.</h1>
+          <p>I find it, and I tell you how to stop it.</p>
+        </div>
+        <div class="foot">
+          <div>
+            <div style="color:#fff;font-weight:700;font-size:13px">Rapid Restore Security</div>
+            <div>(314) 467-0696 · St. Louis area</div>
+          </div>
+          <div class="shield"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        </div>
+      </div>
+
+      <div class="body">
+        <div class="price">$100</div>
+        <div class="title">Phone spy app check and hacked website cleanup, St. Louis area</div>
+        <div class="meta">Listed 2 days ago in St. Charles, MO</div>
+
+        <div class="row"><span class="l">Condition</span><span>Service</span></div>
+        <div class="row"><span class="l">Category</span><span>Business &amp; office services</span></div>
+
+        <div class="seller">
+          <div class="av">RR</div>
+          <div>
+            <div class="n">Rapid Restore Security</div>
+            <div class="s">Seller · Joined 2026 · St. Charles, MO</div>
+          </div>
+        </div>
+
+        <div class="desc">Your phone can be watched without an app you can see. A spy app can show your texts, your location and your photos, and it does not sit in your app list.
+
+I check the phone with you on a video call. We look at what is installed, what can read your messages, and where the phone says it is. You get the findings in plain words, on the call. If we find something, I remove it with you and send a short written report.
+
+I also clean hacked WordPress and store sites, and web servers.
+
+Rapid Restore Security, Warrenton, Missouri. Remote anywhere in the US, on-site around St. Louis. Call or text (314) 467-0696, or write to teretz@gmail.com.
+
+I never ask for your passcode, and I never install monitoring software.
+
+The first question is free. Send a message and I will send the price list before any work starts.</div>
+
+        <div class="detail">
+          <div class="h">Listing details</div>
+          <div>Location: St. Charles, Missouri · Remote, and on-site around St. Louis<br>Hours: Mon to Sat, 8am to 8pm<br>Payment: card, Zelle or Venmo</div>
+        </div>
+
+        <div class="actions">
+          <div class="btn primary"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-8 8H7l-4 3v-7a8 8 0 018-8h2a8 8 0 018 4z"/></svg>Message</div>
+          <div class="btn"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Save</div>
+          <div class="btn"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg>Share</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="label">The first reply</div>
+    <div class="phone">
+      <div class="status"><span>9:44</span><span>▮▮▮ ⌁ ▰</span></div>
+      <div class="msghead">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></div>
+        <div class="av">RR</div>
+        <div>
+          <div class="n">Rapid Restore Security</div>
+          <div class="s">Active now</div>
+        </div>
+      </div>
+
+      <div class="thread">
+        <div class="cardnote">
+          <b>Phone spy app check and hacked website cleanup, St. Louis area</b>
+          $100 · St. Charles, MO
+        </div>
+        <div class="day">Today 9:42 AM</div>
+        <div class="bubble in">Hi, is this about a phone spy app? I think someone is watching my phone.<small>Dana · 9:42 AM</small></div>
+        <div class="bubble out">Thanks for writing. Two quick questions, and then I send the price.
+
+1. Is this about a phone, a website, or both?
+2. What did you see: a warning page, a strange app, or a message from someone?
+
+I check a phone with you on a video call. If we find something to remove, that price includes the check. For a site, the price depends on the platform, and I send it in writing before any work starts.
+
+When can you talk for ten minutes?
+
+Rapid Restore Security, (314) 467-0696.<small>9:44 AM</small></div>
+        <div class="bubble in">Both, I think. The phone first. I can talk at 11.<small>Dana · 9:45 AM</small></div>
+        <div class="bubble out">Good. 11 it is, on video, about 30 to 45 minutes.
+
+Have a second device ready for passwords, and do not remove any app before we talk.<small>9:45 AM</small></div>
+      </div>
+
+      <div class="composer">
+        <div class="field">Write a message…</div>
+        <div class="send"><svg viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-3-6z"/></svg></div>
+      </div>
+      <div class="flag">Mock only. Test names and times.</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

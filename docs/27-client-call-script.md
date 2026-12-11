@@ -6,25 +6,41 @@ One page. Keep it open on a call. Prices come from docs/pricing.md. Phone checks
 
 "Rapid Restore Security, this is Jason."
 
-"Is this about a phone, or a website?"
+"Phone, website, or both?"
 
 Then let them talk for one minute. Write down their words.
 
+Order of work when the answer is "both":
+
+1. A person in danger comes first. Phone, then the site.
+2. A live warning page or card charges comes next. Site, then the phone.
+3. Anything else: the phone, then the site.
+
+If they got an email, a text or a call that says the site is hacked, take it first:
+
+"Send me the message. I will tell you if it is real. Ten minutes, and it is free."
+
+Never tell anyone to click the link in that message.
+
 2. Phone call
 
-Ask these three first. Do not skip them.
+Ask these three first. Do not skip them. "I don't know" is an answer: write it down and move on. Do not ask again.
 
 1. "Do you own the phone, and can you unlock it?"
 2. "Does anyone else know your passcode, or your Apple or Google password?"
 3. "Are you afraid of someone, or does someone else live in the house?"
 
-If the answer to 3 is yes, give the hotline first: 1-800-799-7233, or text START to 88788.
+If the answer to 3 is yes, or "not violent, but he turns up", give the hotline first: 1-800-799-7233, or text START to 88788. Say: "You do not have to be in danger to call them. They help with a plan."
 
 Then say: "Do not remove the app yet. Removal can tell the other person."
 
 Ask what they see: battery, heat, a message someone should not know, an app they did not install, an unknown device on the account.
 
+If the account is not theirs, for example a phone that was their daughter's, say: "Then the account comes first. That changes the job." The fix is a new Apple or Google account and a reset, quoted as its own job.
+
 Price: "$100 for the triage, on a video call, 30 to 45 minutes. The $100 comes off the cleanup. To remove what I find is $150 to $200 in total."
+
+Money is tight? Say: "A payday is a date. I hold the quote until then. The price does not change." Never discount.
 
 Say: "I can tell you what I see. I cannot prove the phone is clean."
 
@@ -42,6 +58,10 @@ Five questions:
 
 Then say: "Do not delete files, reinstall, or restore a backup. That destroys the clues."
 
+The owner is not on this call? Say: "Then we book a time when the owner is here. I do not quote before that."
+
+"I don't know" the platform, or whether it takes cards? Treat it as a custom job and quote after the triage.
+
 Price: $500 flat, $75 check-only, or $100 triage for a custom job. Promise the start time, not the finish time.
 
 4. Before you hang up
@@ -50,6 +70,7 @@ Price: $500 flat, $75 check-only, or $100 triage for a custom job. Promise the s
 - Say what you need: a one-line written permission for a phone, or the agreement and a temporary login for a site.
 - Say how to pay: card, Zelle, Venmo or Cash App. Custom work takes 50% upfront.
 - Set the next step and the time: "I send the quote in 10 minutes. You reply yes. We start at 10am."
+- Send a written recap: the price, the next step, and the date. Do this on every call, even when the caller has not decided.
 
 5. Right after the call
 

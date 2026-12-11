@@ -94,4 +94,6 @@ To doc 27 and doc 28:
 
 Status
 
-These lines are not in docs 27 and 28 yet. The prices and the safety rules did not change in this review. Say the word and I will add the lines.
+Applied on Dec 11, 2026. The nine lines are in docs 27 and 28 now. The prices and the safety rules did not change.
+
+Doc 28 has more steps than the version tested here. The message check is step 1a, and the site steps are 6 to 9. The numbers in the tables above are from the version that was tested, not from the current file.

@@ -68,7 +68,7 @@ Price: $500 flat, $75 check-only, or $100 triage for a custom job. Promise the s
 
 - Say the price again, in one sentence.
 - Say what you need: a one-line written permission for a phone, or the agreement and a temporary login for a site.
-- Say how to pay: card, Zelle, Venmo or Cash App. Custom work takes 50% upfront.
+- Say how to pay: card, Zelle or Venmo. Custom work takes 50% upfront.
 - Set the next step and the time: "I send the quote in 10 minutes. You reply yes. We start at 10am."
 - Send a written recap: the price, the next step, and the date. Do this on every call, even when the caller has not decided.
 

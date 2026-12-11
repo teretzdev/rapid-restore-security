@@ -80,7 +80,7 @@ Hi [name], if the work went well, would you leave a short review here? [link] On
 
 Subject: Invoice [INV-0001] is open
 
-Hi [name], a friendly note that invoice [INV-0001] for $[amount] is still open. You can pay by card, Zelle, Venmo or Cash App. If something is wrong with the invoice, tell me and I will fix it today.
+Hi [name], a friendly note that invoice [INV-0001] for $[amount] is still open. You can pay by card, Zelle or Venmo. If something is wrong with the invoice, tell me and I will fix it today.
 
 11. When you must say no
 

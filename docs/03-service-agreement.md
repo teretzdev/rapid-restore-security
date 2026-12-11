@@ -36,7 +36,7 @@ Client will give the access Provider needs. Provider stores credentials securely
 
 •  Payment due: [on completion / 50% upfront for custom work]
 
-•  Accepted: card, Zelle, Venmo, Cash App
+•  Accepted: card, Zelle, Venmo
 
 •  Work beyond the agreed scope is quoted and approved in writing first
 

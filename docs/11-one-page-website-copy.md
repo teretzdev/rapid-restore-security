@@ -154,7 +154,7 @@ Yes, through a secure link. Never by plain email or text.
 
 How do I pay?
 
-Card, Zelle, Venmo or Cash App. Custom work takes 50% upfront.
+Card, Zelle or Venmo. Custom work takes 50% upfront.
 
 SECTION: Contact
 

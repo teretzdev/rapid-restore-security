@@ -20,7 +20,7 @@ Money
 
 •  Open a separate business checking account
 
-•  Set up payments: card (Stripe or Square) plus Zelle, Venmo and Cash App
+•  Set up payments: card (Stripe or Square) plus Zelle and Venmo
 
 •  Invoicing and bookkeeping tool
 

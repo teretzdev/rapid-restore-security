@@ -4,11 +4,11 @@ For the next agent. Read this before you touch the site.
 
 Status on Dec 11, 2026
 
-The repo is ready. `site/` has the phone-first page, the $100 phone triage and the $150 to $200 cleanup. `docs/pricing.md` is the price list.
+Deployed, and the live page matches the repo. `https://rapid-restore-security.pages.dev` serves this repo's `site/`: the headline "Someone may be watching your phone.", the phone triage at $100, the cleanup at $150 to $200 in total, and "Card, Zelle or Venmo".
 
-The live site does not match yet. `https://rapid-restore-security.pages.dev` still serves the older page. Its title is "Rapid Restore Security | Emergency Hacked Website Cleanup, St. Louis". It has no phone section and the old prices.
+The owner checked the live page on Dec 11, 2026: title, phone section, `/flyer` and `/report` all good.
 
-Your job: deploy `site/` to the existing Cloudflare Pages project, then check the result.
+The first deploy is done. The steps below are for the next deploy. Run them after every change to `site/`.
 
 What to deploy
 

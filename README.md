@@ -16,7 +16,7 @@ https://rapid-restore-security.pages.dev
 
 Hosted on Cloudflare Pages. The site is `site/` in this repo, served by `worker.js` through `env.ASSETS`. To change the site: edit `site/`, deploy with the manifest `sites.manifest.json`, then publish.
 
-The same `site/` folder also builds on Freebuff Sites (site `i5g6bd`), which is a preview copy, not the public address. The Cloudflare Pages deploy is not done yet: see [`DEPLOY.md`](DEPLOY.md).
+The same `site/` folder also builds on Freebuff Sites (site `i5g6bd`), which is a preview copy, not the public address. The page was deployed to Cloudflare Pages on Dec 11, 2026, and it matches the repo. For the next deploy, see [`DEPLOY.md`](DEPLOY.md).
 
 Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Print, then Save as PDF. It is set for US Letter at 100% and fits one page.
 

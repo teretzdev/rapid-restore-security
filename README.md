@@ -2,7 +2,7 @@
 
 Cyberattack clean-up and recovery business kit. Owner: Jason James. Based near Warrenton, MO, serving St. Louis. Draft, Dec 10, 2026.
 
-What the business does: emergency clean-up for hacked websites, web servers and office computers, then ongoing monitoring. Flat prices, written report every job.
+What the business does: phone checks for spy apps and hidden monitoring, and emergency clean-up for hacked websites, web servers and office computers, then ongoing monitoring. Flat prices, written report every job. The phone check leads every page, flyer, ad and post.
 
 This repo is the shared source of truth. The original documents live in the Google Drive folder "Incident Response Business". Chats work from this repo, not from Drive.
 
@@ -68,7 +68,7 @@ voice tool with `tools/setup_voice.sh`, rebuild the takes with
 | 17 | [docs/17-lead-tracker.md](docs/17-lead-tracker.md) | Lead sheet and fields |
 | 18 | [docs/18-pricing-rules-and-response-times.md](docs/18-pricing-rules-and-response-times.md) | Rules for odd jobs and response times |
 | 19 | [docs/19-gamma-deck-outline.md](docs/19-gamma-deck-outline.md) | Slide outline for Gamma |
-| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 2 |
+| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 3, phone checks first |
 | 21 | [docs/21-startup-steps-and-links.md](docs/21-startup-steps-and-links.md) | Free and cheap first steps, with links, fees and the name check result |
 | - | [docs/pricing.md](docs/pricing.md) | The one price list |
 
@@ -78,9 +78,9 @@ Brand: [logo.svg](logo.svg)
 
 | File | What it is |
 |------|-----------|
-| [site/index.html](site/index.html) | One page: headline, signs, services, prices, about, questions, contact |
-| [site/report.html](site/report.html) | The "My site is hacked" intake, doc 04 questions |
-| [site/flyer.html](site/flyer.html) | Printable flyer, version 2 prices, US Letter, one page |
+| [site/index.html](site/index.html) | One page: phone checks first, then website signs, services, prices, about, questions, contact |
+| [site/report.html](site/report.html) | Intake, doc 04 questions. It says a phone check starts by phone, not with the form |
+| [site/flyer.html](site/flyer.html) | Printable flyer, version 3, phone checks first, US Letter, one page |
 | [site/styles.css](site/styles.css) | Dark navy and green, mobile first |
 | [site/app.js](site/app.js) | Builds the intake summary and opens the mail app. No backend, nothing stored |
 | [site/assets/logo.svg](site/assets/logo.svg) | Logo |

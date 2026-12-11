@@ -30,15 +30,15 @@ Rules for this deck (from doc 08)
 
 ===== START COPY HERE =====
 
-Rapid Restore Security - Hacked Website Cleanup
+Rapid Restore Security - Phone Checks and Hacked Site Cleanup
 
 Jason James. St. Louis and nearby. (314) 467-0696. teretz@gmail.com
 
 ---
 
-Your site is hacked. Here is who to call.
+Someone may be watching your phone. I check it, and I clean hacked sites.
 
-Emergency cleanup for hacked websites and web servers. Flat prices. Remote by default. A written report every time.
+Phone checks for spy apps and hidden monitoring, from $75. Emergency cleanup for hacked websites and web servers. Flat prices. Remote by default. A written report every time.
 
 Call or text (314) 467-0696. Mon to Sat, 8am to 8pm. Taking new jobs now.
 

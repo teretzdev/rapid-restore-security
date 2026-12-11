@@ -4,9 +4,11 @@ Business name: Rapid Restore Security. Owner: Jason James. Based near Warrenton,
 
 What the business does
 
-Emergency cleanup and recovery for hacked websites, web servers and office computers, followed by ongoing monitoring so it doesn't happen again. Fast local response, flat prices, a written report every time.
+Phone checks for spy apps and hidden monitoring, plus emergency cleanup and recovery for hacked websites, web servers and office computers, followed by ongoing monitoring so it doesn't happen again. The phone check is the front of the offer: more owners worry about a watched phone than a hacked site, and it is the cheaper first job. Flat prices, a written report every time.
 
 Who it serves
+
+•  People who think someone is watching their phone: spy apps, hidden monitoring, or a device they do not know on their account
 
 •  Small businesses and online stores whose site was hacked, defaced, redirected to spam, flagged by Google, or skimming cards
 

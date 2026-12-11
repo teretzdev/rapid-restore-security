@@ -6,15 +6,25 @@ Draft, Dec 10, 2026. Copy, paste and fill in the brackets. Keep it short. Plain 
 
 Subject: Your message about [site name]
 
-Hi [name], I got your message. I clean hacked websites for a living and I can help.
+Hi [name], I got your message, and I can help. I check phones for spy apps and hidden monitoring, and I clean hacked websites.
 
-Before we talk, please do not delete files, reinstall, or restore a backup. That can destroy the clues I need.
+If this is about a phone, three questions so I can give you a price today:
 
-Two quick questions so I can give you a price today:
+1. Do you own the phone, and is it an iPhone or an Android?
+
+2. Does anyone else know your passcode, or your Apple or Google password?
+
+3. Are you afraid of someone, or does someone else live in the house? I ask because removing an app can tell the other person, and I plan the safety first.
+
+Please do not remove an app or reset the phone until we talk.
+
+If this is about a website, two questions:
 
 1. What do you see? A warning in Chrome, redirects, a changed page, strange admin users, or card complaints?
 
 2. What platform is the site on, and who hosts it?
+
+For a website, please do not delete files, reinstall, or restore a backup. That can destroy the clues I need.
 
 If you can, send a screenshot. I will call you at [time] today.
 

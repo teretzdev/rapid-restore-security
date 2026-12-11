@@ -2,6 +2,16 @@ Prices
 
 The one price list. Every other document, the website and the flyer must match this page. If a number changes, change it here first. Draft, Dec 10, 2026.
 
+Phone checks
+
+Phone check, one phone, 30 minutes, spoken findings only: $75.
+
+Deep phone check, up to two phones, with evidence and a written report: $150.
+
+Business phone review, up to five phones that carry work mail, with a written summary: $250.
+
+Phone work is remote and always done with the owner. Never ask for a passcode. The phone safety rules at the end of this page apply to every phone job.
+
 Standard work
 
 Emergency cleanup, WordPress and common store platforms (WooCommerce, Magento, OpenCart, Joomla, Drupal, Exponent): $500 flat.
@@ -25,12 +35,6 @@ Paid triage, for a custom or unclear job: $100, up to 45 minutes. Credited again
 Hourly work after triage: $125 per hour, in 15-minute steps, with a written cap. Example: "not more than $1,500 without your written approval".
 
 Blocklist cleanup and follow-up checks: $100.
-
-Phone checks, remote. One phone, 30 minutes, spoken findings only: $75.
-
-Deep phone check, up to two phones, with evidence and a written report: $150.
-
-Business phone review, up to five phones that carry work mail, with a written summary: $250.
 
 On-site visit, St. Louis area: +$150 per visit. Farther out: quoted. Remote is the default.
 

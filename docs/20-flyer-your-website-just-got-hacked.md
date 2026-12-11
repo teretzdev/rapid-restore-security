@@ -1,8 +1,26 @@
-Your website just got hacked. Now what?
+Is someone watching your phone?
 
 Rapid Restore Security. Call or text (314) 467-0696. Jason James, St. Louis.
 
-Version 2, Dec 10, 2026. This version applies every note from version 1. Prices follow docs/pricing.md. Edit here, then export to PDF to print.
+Version 3, Dec 11, 2026. The printed flyer is site/flyer.html and flyer-print.pdf. It leads with the phone check, and the website work follows. Prices follow docs/pricing.md. Edit here, then export to PDF to print.
+
+SPY APPS ON A PHONE: THE SIGNS
+
+- Battery drains fast, or the phone is warm when idle
+
+- Data use rises, and your bill shows it
+
+- Someone knows where you were, or repeats a private message
+
+- An app you did not install, or one with no icon
+
+- Your Apple or Google account lists an unknown device
+
+- The screen lights up on its own
+
+PHONE CHECKS
+
+Phone check, one phone, 30 minutes: $75. Deep check with a written report, up to two phones: $150. We do it together on a video call. You hold the phone, and I never ask for the passcode. If you are in danger, call the National Domestic Violence Hotline first: 1-800-799-7233, or text START to 88788.
 
 A WARNING PAGE TURNS PAYING VISITORS AWAY
 

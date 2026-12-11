@@ -2,6 +2,8 @@ LinkedIn: daily posts for 4 weeks
 
 Plan for Dec 14, 2026 to Jan 10, 2027. One post a day. Copy is ready to paste. The tracker is tracker/linkedin-posts.csv.
 
+Phone checks lead the account. Every post opens with the phone. The website work follows in the same post, because the same owner buys both.
+
 Prices live in docs/pricing.md only. No post below carries a price. Send the price list in a message when someone asks.
 
 ## Before day 1: profile in 30 minutes
@@ -9,9 +11,9 @@ Prices live in docs/pricing.md only. No post below carries a price. Send the pri
 The post is only half the job. A stranger reads the post, then looks at your profile. Fix these first.
 
 - Photo: a real head shot, plain background.
-- Banner: dark background, one line: "Hacked website? Fixed remote. Price before work starts." Add the phone number.
-- Headline: "Hacked website cleanup and recovery | WordPress, WooCommerce, custom PHP | Remote, US-wide".
-- About: first two lines must work alone, because LinkedIn cuts the rest. Use: "Your site shows a warning page, or Google says it may be hacked. I clean it, keep the evidence, and give you a short written report. Remote, fixed price, start time agreed before work begins."
+- Banner: dark background, one line: "Someone watching your phone? Phone checks, and hacked site cleanup. Flat price quoted first." Add the phone number.
+- Headline: "Phone spy app checks | Hacked website cleanup and recovery | WordPress, WooCommerce, custom PHP | Remote, US-wide".
+- About: first two lines must work alone, because LinkedIn cuts the rest. Use: "Someone may be watching your phone. A monitoring app shows your texts, your location and your photos to another person, and it hides from the app list. I check the phone with you on a video call, and I write down the next steps in order. I also clean hacked websites and servers. Remote, flat price, start time agreed before work begins."
 - Location: St. Charles, Missouri. Service area: St. Charles County and St. Louis, plus remote anywhere in the US.
 - Featured: the one-page site, the flyer PDF, and the 60-second demo video.
 - Custom URL: linkedin.com/in/ your name, no numbers if you can get it.
@@ -40,88 +42,82 @@ Same pattern every week, so you never stare at a blank box.
 - Reply to every comment within one hour on the day of the post. A reply is worth more than a like.
 - Comment on 5 other posts before you publish, and 5 after. Your comment is seen by more people than your post on most days.
 - Three hashtags at most: #CyberSecurity #SmallBusiness #StLouis. Add #StCharlesCounty on local posts.
-- Never name a client. Never post a screenshot of a client site, a warning page or an email.
+- Never name a client. Never post a screenshot of a client phone, a client site, a warning page or an email.
 - Do not write "DM me for details" alone. Say what you do, then invite a message.
 - No politics, no news rants, no "hackers are everywhere" fear posts.
 - If a post gets under 300 impressions, do not delete it. Change the hook next time.
 
-## Week 1: who you are and why it matters (Dec 14 to 20)
+## Week 1: what phone spying looks like (Dec 14 to 20)
 
 ### Day 1, Mon Dec 14: the introduction
 
-Most small business owners find out their site is hacked from a customer.
+Most people who find a spy app on a phone find it by accident.
 
-Not from Google. Not from the host. From a customer who says "your site tried to take my card number".
+A monitoring app installs in five minutes. It shows your texts, your location and your photos to another person. It does not appear in your app list.
 
-I clean hacked websites for a living. WordPress, WooCommerce, custom PHP, servers. I work remote, I quote before I start, and I hand over a short written report of what changed.
+I check phones with the owner, on a video call, and I say what I see. I have also cleaned hacked websites for small businesses for many years, so I do both.
 
-If your site is in trouble, the first question is free. Message me.
+If your phone feels wrong, that is reason enough to look. The first question is free. Message me.
 
 #CyberSecurity #SmallBusiness #StLouis
 
 ### Day 2, Tue Dec 15: five signs
 
-Five signs a small business website is in trouble:
+Five signs that someone is watching your phone:
 
-1. Google marks the site as dangerous.
-2. There is a user in the admin list that nobody added.
-3. The host sends a warning about malware, or about too much outgoing email.
-4. Customers say the site asked for a card number in a strange place.
-5. The site is slow, or it sends mail your staff did not write.
+1. The battery drains fast, or the phone is warm when you are not using it.
+2. Data use goes up, and the bill shows it.
+3. Someone knows where you were, or repeats a message you only sent to one person.
+4. There is an app you did not install, or one with no icon.
+5. Your Apple or Google account lists a phone or device you do not know.
 
-Two or more of these means get help now, not next month.
+Two or more of these means get it looked at now, not next month.
 
 Ask me anything in the comments. I will answer without a sales pitch.
 
 #CyberSecurity #SmallBusiness
 
-### Day 3, Wed Dec 16: what a hack really costs
+### Day 3, Wed Dec 16: what a spy app really sees
 
-The cleanup is the small part of a hack.
+A monitoring app can see more than your texts.
 
-The big parts:
-- Google puts a warning page in front of your customers.
-- Ads stop working, because the landing page is flagged.
-- Card processors hold your money while they ask questions.
-- Your email starts landing in spam, so quotes never reach the buyer.
+It can read your messages, your call list and your photos. It can follow your location all day. Some record the microphone when the phone is idle.
 
-A store can lose a month of orders and never get the same customers back.
+And it hides. You do not get a notification, and the icon can be removed from the app list.
 
-The cheap move is to check early. The expensive move is to wait for a customer to tell you.
+That is why "I would notice" is not a plan. A 30-minute check is.
 
-#SmallBusiness #CyberSecurity #StCharlesCounty
+#CyberSecurity #SmallBusiness #StCharlesCounty
 
-### Day 4, Thu Dec 17: the backup myth
+### Day 4, Thu Dec 17: the myth
 
-"I will just restore last week's backup."
+"I would know if my phone was being watched."
 
-I hear this every week. It is the most expensive sentence in this business.
+Most people do not know. The app is built to stay quiet, and the person who installed it had the phone in their hand for five minutes.
 
-A backup taken after the break-in carries the backdoor with it. You restore, the site works, and the attacker is back in three days with the same key.
+What owners do notice is a feeling: the battery, the heat, a message someone should not know.
 
-A restore is a step, not a fix. First find how they got in, close that door, then restore a clean copy.
+A feeling is enough to take a look. You do not need proof before you check.
 
-If you have a backup and no answer to "how did they get in", you are not done.
-
-#CyberSecurity #WordPress #SmallBusiness
+#CyberSecurity #SmallBusiness
 
 ### Day 5, Fri Dec 18: the offer
 
 What I do, in one paragraph.
 
-A hacked WordPress or store site, cleaned and hardened. A check that finds the door they used, not just the files they left. A short written report you can send to a host, a card processor or an insurer. And a fixed price quoted before any work starts.
+A phone check, done with you on a video call: the apps, the permissions, the accounts, the location sharing, and the settings that let another person in. You get the next steps written down, in the order to do them. I also clean and harden hacked WordPress and store sites, with a short written report you can send to a host, a card processor or an insurer.
 
-Remote anywhere in the US. On-site around St. Charles County and St. Louis when it helps.
+Flat price quoted before any work starts. Remote anywhere in the US. On-site around St. Charles County and St. Louis when it helps.
 
-If your site is showing a warning page right now, message me. I will tell you what I see.
+If your phone feels wrong right now, message me. I will tell you what I see.
 
 #CyberSecurity #SmallBusiness #StLouis
 
 ### Day 6, Sat Dec 19: one-line question
 
-How would you know, today, if your website was hacked?
+When did you last open the list of devices signed in to your Apple or Google account?
 
-Most owners cannot answer that. That is the whole problem.
+Most people have never opened it. A device you do not know is the first clue, and it takes 30 seconds to check.
 
 #SmallBusiness #CyberSecurity
 
@@ -129,52 +125,52 @@ Most owners cannot answer that. That is the whole problem.
 
 Three questions I answered this week:
 
-- "My host says it is clean, but Google still warns." The warning is separate from the files. Both need clearing.
-- "Can you work on a store that is live?" Yes. I take it out of the checkout path first.
-- "Do I need a new site?" Almost never. A rebuild hides the problem and costs ten times more.
+- "Can you tell if someone read my texts?" I can tell you what the phone shows. I cannot prove it is clean, and I say so.
+- "Will they know I looked?" Opening settings rarely shows. Removing an app can. That is why we plan first.
+- "Should I just factory reset?" Not first. A reset erases what I need to see, and it can raise the danger at home.
 
 Same time next week. Ask below if you have one.
 
-#CyberSecurity #WordPress
+#CyberSecurity #SmallBusiness
 
-## Week 2: how the work is done (Dec 21 to 27)
+## Week 2: how a check works (Dec 21 to 27)
 
-### Day 8, Mon Dec 21: first 60 minutes
+### Day 8, Mon Dec 21: first five steps
 
-You just found out your site is hacked. First 60 minutes:
+If you think your phone is watched, first five steps:
 
-1. Do not delete anything. The logs are the evidence.
-2. Take the site offline, or put up a holding page. A warning page that keeps taking card numbers is a legal problem.
-3. Change the password on the host, the site admin and the email, from a different device.
-4. Tell your host in writing, and keep their reply.
-5. Write down the times. When did you see it, when did you take it down, who did you tell.
+1. Do not delete the app yet. Removal can tell the other person, and that can raise the danger.
+2. Do not factory reset yet. That erases the evidence.
+3. Change your email and Apple or Google password from a different device.
+4. Turn on two-step login.
+5. If you are afraid of someone, call the National Domestic Violence Hotline first: 1-800-799-7233, or text START to 88788.
 
-Then call someone who does this for a living. This part is free advice, mine or anyone else's.
+Then get the phone looked at. This part is free advice, mine or anyone else's.
 
 #CyberSecurity #SmallBusiness
 
 ### Day 9, Tue Dec 22: remote work
 
-People ask if I need to come to the office.
+People ask if I need the phone in my hand.
 
-No. A hacked website lives on a server, and the server is not in your building. I work through the host panel, SSH, the database and the site admin. You watch on a screen share if you want.
+No. We do it on a video call. You hold the phone, you tap, and I tell you what to open and what it means. I never ask for your passcode, and I never install an app on your phone.
 
-On-site is for the computer that opened the invoice, or the server in the back room. Around St. Charles and St. Louis I can be there the same week.
+For a website it is the same idea. The server is not in your building, so I work through the host panel, SSH and the site admin, while you watch on a screen share.
 
-Distance should not change the price of website work. It does not change mine.
+Distance does not change the price. It does not change mine.
 
 #SmallBusiness #StLouis #CyberSecurity
 
-### Day 10, Wed Dec 23: the report
+### Day 10, Wed Dec 23: what you get
 
-Every cleanup ends with a short written report. Not a 40-page deck. Three pages:
+Every check ends with the next steps written down. Not a 40-page deck.
 
-- What was found, with file names and dates.
-- How they got in, in plain English.
-- What was changed, and what you must change yourself (passwords, keys, cards).
-- What is still at risk, said plainly.
+- What I saw, in plain words, with the screen where I saw it.
+- What I could not check, said plainly.
+- The next steps in order: passwords, two-step login, account review, then the phone itself.
+- For a site: what was found, how they got in, what was changed, and what you must change yourself.
 
-You can hand it to your host, your card processor or your insurer. If a report is needed for a payment processor, say so at the start. That changes the scope and I quote it up front.
+You can hand it to a host, a card processor or an insurer.
 
 #CyberSecurity #SmallBusiness
 
@@ -182,9 +178,11 @@ You can hand it to your host, your card processor or your insurer. If a report i
 
 A short one before the holiday.
 
-If your site breaks over the next two days, do not panic-edit it at midnight. Take it offline, change the passwords, write down the times, and send one clear message to your host.
+If your phone starts acting strange over the next two days, do not factory reset it at midnight. Write down what you saw, change your passwords from another device, and call me on Monday.
 
-Then close the laptop. The site will still be there on Monday, and so will I.
+Same for a site. Take it offline, change the passwords, write down the times, and send one clear message to your host.
+
+Then close the laptop. It will still be there on Monday, and so will I.
 
 #SmallBusiness #StLouis
 
@@ -192,7 +190,7 @@ Then close the laptop. The site will still be there on Monday, and so will I.
 
 No pitch today. Just this.
 
-Most of the people who read this run a small business with no IT person, no security budget, and a website that quietly holds their whole income.
+Most of the people who read this run a small business with no IT person, no security budget, and a phone that holds their whole business.
 
 You are doing better than you think. Merry Christmas.
 
@@ -200,22 +198,24 @@ You are doing better than you think. Merry Christmas.
 
 ### Day 13, Sat Dec 26: the myth
 
-"Hacked sites are a big company problem."
+"A factory reset fixes everything."
 
-The opposite is true. Big companies have a team watching. A 12-person shop has one owner, one password used in four places, and a plugin nobody updated since 2023.
+It fixes a lot, and sometimes it is the right answer, mainly when the phone is rooted or jailbroken.
 
-That is not a criticism. It is the normal case. It is also the easiest case to fix.
+But a reset also erases the evidence, and it does not change the account that let the person back in. If the Apple or Google password is still shared, the watch starts again the same week.
 
-#SmallBusiness #CyberSecurity
+Change the account first. Reset second, if it is needed.
+
+#CyberSecurity #SmallBusiness
 
 ### Day 14, Sun Dec 27: poll
 
-Poll: what worries you most about your website?
+Poll: what worries you most about your phone?
 
-- Google putting a warning in front of customers
-- Losing orders for a week
-- A card skimmer on the checkout
-- Not knowing it happened at all
+- Someone reading my messages
+- Someone knowing where I am
+- Photos and files copied
+- Not knowing either way
 
 Vote, and tell me why in a comment. I will write about the top answer next week.
 
@@ -223,40 +223,40 @@ Vote, and tell me why in a comment. I will write about the top answer next week.
 
 ## Week 3: scams and urgency (Dec 28 to Jan 3)
 
-### Day 15, Mon Dec 28: the fake warning
+### Day 15, Mon Dec 28: the fake support call
 
-A call: "This is Google. Your site is hacked. Pay us and we will fix it today."
+A call: "This is Apple support. Your phone is hacked. Pay us and we will fix it today."
 
-Google does not call small businesses. Neither does Microsoft, and neither does your host, asking for a card number by phone.
+Apple does not call small businesses like that. Neither does Google, and neither does your carrier, asking for a card number or a gift card by phone.
 
-Real warnings arrive in a console you log in to, or by email from a domain you already know.
+Real warnings appear in a settings screen you open yourself, or in an email from a domain you already know.
 
-If someone calls you with a fix and a deadline, hang up and call your host first. Then call someone who will look before charging.
-
-#CyberSecurity #SmallBusiness
-
-### Day 16, Tue Dec 29: ransomware on the office computer
-
-A fake invoice. An owner opens it. Every file on the shared drive is locked, and there is a note with a bitcoin address.
-
-What to do: unplug the network cable, do not pay, do not wipe the machine before someone images the drive, and check the backups. Paying funds the next attack and often does not return the files.
-
-What to do after: separate backups, one account per person, and no admin rights for daily work.
-
-I do triage on this. Files may not come back. The business still can.
+If someone calls you with a fix and a deadline, hang up. Then call someone who will look before charging.
 
 #CyberSecurity #SmallBusiness
 
-### Day 17, Wed Dec 30: updates
+### Day 16, Tue Dec 29: it starts on the phone
 
-The plugin update you skipped is the front door nine times out of ten.
+The email that locks a computer usually reaches the phone first.
 
-The short version:
-- Update WordPress core, themes and plugins monthly.
-- Delete the plugins you do not use. A dead plugin is still a door.
-- Remove admin users you do not recognize, today.
-- Turn on two-step login for every admin account.
-- Keep one backup off the host.
+An owner reads it on the phone at 9pm, taps the link, and the work laptop is opened the next morning with the same password.
+
+What to do when ransomware hits: unplug the network cable, do not pay, do not wipe the machine before someone images the drive, and check the backups.
+
+Then fix the habit: one password per service, two-step login, and backups kept off the host.
+
+#CyberSecurity #SmallBusiness
+
+### Day 17, Wed Dec 30: the permission you forgot
+
+The app permission you granted two years ago is still open.
+
+The short list, phone and site:
+- Phone: remove apps you do not use, and check which ones can see your location, microphone and photos.
+- Phone: check the devices signed in to your Apple or Google account.
+- Site: update WordPress core, themes and plugins monthly.
+- Site: delete the plugins you do not use. A dead plugin is still a door.
+- Both: two-step login on every admin account.
 
 None of this costs money. All of it beats a cleanup.
 
@@ -264,12 +264,14 @@ None of this costs money. All of it beats a cleanup.
 
 ### Day 18, Thu Dec 31: 20-minute year-end check
 
-Twenty minutes before the year ends. Open your site and check four things:
+Twenty minutes before the year ends. Four things on the phone:
 
-1. Search your domain on Google. Any warning?
-2. Log in to the admin. Count the users. Do you know every one?
-3. Look at the last backup date on the host.
-4. Open the site on your phone. Does the padlock show, and does the checkout look normal?
+1. Open the device list on your Apple or Google account. Do you know every device?
+2. Look at the apps that can use your location and microphone.
+3. Check who else can see your location in Maps or Find My.
+4. Look for an app you did not install.
+
+And two on the site: search your domain on Google for a warning, and count the admin users.
 
 Anything odd, write it down. Do not fix it in a hurry tonight.
 
@@ -277,11 +279,11 @@ Anything odd, write it down. Do not fix it in a hurry tonight.
 
 ### Day 19, Fri Jan 1: the new year offer
 
-New year, clean site.
+New year, clean phone and clean site.
 
-For January I am offering a free 15-minute look at your site. I check the outside only: blocklists, certificate, open login pages, plugin versions. You get a short list of what to fix, in order, whether you hire me or not.
+For January I am offering a free 15-minute call. Tell me what you see, and I will tell you the first three things to do, in order, whether you hire me or not.
 
-If I find something serious, I quote the fix before any work starts.
+If it needs the paid check or the cleanup, I quote it before any work starts.
 
 Message me "check" and I will send you a time.
 
@@ -289,22 +291,22 @@ Message me "check" and I will send you a time.
 
 ### Day 20, Sat Jan 2: a story
 
-A store owner called me on a Friday. Google had flagged the site, and the ad account was frozen.
+The call I get most often starts with "I just feel like something is off".
 
-Nine days earlier, someone had added an admin user through a plugin with a known hole. The site itself looked fine. The checkout had a card skimmer on it for four of those days.
+Last month it was a woman whose phone ran hot in her bag. The settings showed a monitoring app with a name that looked like a system tool, and her Apple account listed a device in another town. She had given her password to the person two years earlier.
 
-We took the checkout offline, cleaned the files, closed the plugin hole, rotated every key, and cleared the warning. The report went to the card processor.
+We changed the account password from her laptop, turned on two-step login, removed the device, and planned the rest with her safety in mind.
 
-The site was back up on Monday. The habit that caused it took one afternoon to change.
+The phone was calm the next day. The habit that caused it took one afternoon to change.
 
-#CyberSecurity #WooCommerce #SmallBusiness
+#CyberSecurity #SmallBusiness
 
 ### Day 21, Sun Jan 3: what next
 
 Three weeks of posts. Two questions for you:
 
-1. What should I write about next: WordPress, store checkouts, office computers, or email?
-2. What is the one thing about your own site you are not sure about?
+1. What should I write about next: phone spying, store checkouts, office computers, or email?
+2. What is the one thing about your own phone or site you are not sure about?
 
 Answer one of them and I will cover it this month.
 
@@ -316,21 +318,23 @@ Answer one of them and I will cover it this month.
 
 To the web designers and IT shops in St. Charles County and St. Louis:
 
-When a client site gets hacked, you have two bad choices: lose the client, or lose a week.
+When a client says "someone is reading my messages", most of us change the subject. It is not your job, and it is not mine to guess.
 
-I do the cleanup under your name. White-label, fixed price, written report, start time agreed before work begins. You keep the client and the relationship. 15% off the listed price for white-label work, or a 10% referral fee. Never both on one job.
+I do phone checks, and I do them with the owner, on a video call, with nothing installed. I also do the site cleanup when a client site gets hacked: white-label, fixed price, written report, start time agreed before work begins. You keep the client and the relationship. 15% off the listed price for white-label work, or a 10% referral fee. Never both on one job.
 
 Message me and I will send the terms in one page.
 
 #WebDesign #SmallBusiness #StLouis
 
-### Day 23, Tue Jan 5: the monthly plan
+### Day 23, Tue Jan 5: today and tomorrow
 
-A cleanup fixes today. It does not watch tomorrow.
+A check answers today. It does not watch tomorrow.
 
-The monthly plan is simple: a weekly look at the site files, the admin users, the plugin versions and the blocklists. You get a short note when something changes, and a call when something is wrong.
+On the phone, the work after a check is habits: two-step login everywhere, one password per service, and a look at the device list each month.
 
-Owners buy it after a cleanup, not before. That is the right order. Do the fix, then decide.
+On a site, it is the monthly plan: a weekly look at the files, the admin users, the plugin versions and the blocklists. A short note when something changes, a call when something is wrong.
+
+Owners buy the plan after a cleanup, not before. That is the right order.
 
 Message me if you want the one-page terms.
 
@@ -338,9 +342,11 @@ Message me if you want the one-page terms.
 
 ### Day 24, Wed Jan 6: the check visit
 
-Not every call is a hack. Some are a warning page that is already cleared, a plugin conflict, or a host mistake.
+Not every call is a problem.
 
-That is what the check visit is for. I look, I tell you what I see, and if there is no hack you pay the small check fee and nothing else. No cleanup is sold where none is needed.
+Some are a warning page that is already cleared, a plugin conflict, or a host mistake. Some are a phone that turns out to be clean, with a battery that needs replacing.
+
+That is what the check is for. I look, I tell you what I see, and if there is nothing wrong you pay the small check fee and nothing else. I do not sell a cleanup where none is needed.
 
 A quote that starts with "we will see" costs more than one that starts with a look.
 
@@ -348,11 +354,13 @@ A quote that starts with "we will see" costs more than one that starts with a lo
 
 ### Day 25, Thu Jan 7: the report that unblocks money
 
-The worst part of a card skimmer is not the cleanup. It is the processor holding your payouts while they ask what happened.
+The report is the part that unblocks money.
 
-They want dates, files, and what you changed. They do not want a screenshot of a scanner result.
+The worst part of a card skimmer is not the cleanup. It is the processor holding your payouts while they ask what happened. They want dates, files, and what you changed. They do not want a screenshot of a scanner result.
 
 That is why every cleanup ends with a written report: what was found, when it ran, how they got in, what was closed, and what is still open. Three pages, plain English, your name on it.
+
+A phone check ends the same way, with the steps written down.
 
 #CyberSecurity #SmallBusiness #StLouis
 
@@ -360,7 +368,7 @@ That is why every cleanup ends with a written report: what was found, when it ra
 
 Where I work:
 
-Remote anywhere in the US. Most cleanups never need a visit, because the server is not in your building.
+Remote anywhere in the US. Phone checks are always remote, on a video call, because your phone is in your hand and the screen is shared.
 
 On-site around St. Charles, O'Fallon, St. Peters, St. Louis and the county, when the problem is a computer, a back-room server, or a staff member who needs to be shown what happened.
 
@@ -372,7 +380,7 @@ Rapid Restore Security. Message me, or call (314) 467-0696.
 
 ### Day 27, Sat Jan 9: one-line question
 
-Who handles security on your website right now: you, your host, your designer, or nobody?
+Who checks your phone and your website right now: you, your host, your designer, or nobody?
 
 "Nobody" is the most common answer, and the most honest one.
 
@@ -380,11 +388,11 @@ Who handles security on your website right now: you, your host, your designer, o
 
 ### Day 28, Sun Jan 10: the month in review
 
-Four weeks, 28 posts, one idea: most small business hacks are boring, cheap to prevent, and expensive to ignore.
+Four weeks, 28 posts, one idea: most of this is quiet, cheap to check, and expensive to ignore.
 
-What is coming: a short series on store checkouts, then one on office computers.
+What is coming: a short series on phone settings that give another person access, then one on store checkouts.
 
-If you want the free 15-minute look at your site, message me "check". If you want the price list first, ask for it and I will send it before we talk.
+If you want the free 15-minute call, message me "check". If you want the price list first, ask for it and I will send it before we talk.
 
 #SmallBusiness #CyberSecurity #StLouis
 
@@ -405,3 +413,4 @@ Then decide one change for next week. One change, not five.
 - Do not tag strangers to get reach. It reads as spam.
 - Do not write a post that only says "we are open". Nobody shares it.
 - Do not answer a public "who fixes hacked sites" thread with a price. Answer with the fix, then offer a message.
+- Do not describe a spy app in enough detail to help someone install one.

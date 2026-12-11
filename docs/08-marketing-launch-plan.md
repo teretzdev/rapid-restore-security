@@ -2,11 +2,13 @@ Marketing Launch Plan
 
 First 30 days. Reuse the hacked site deck and demo video already in your Drive.
 
+Lead with phone checks. In every post, flyer, ad and message, the phone check comes first and the site cleanup follows. More people have a phone than a website, and the phone worry is easier to say out loud.
+
 Focus towns: St. Charles, O'Fallon, St. Peters and St. Louis. Warrenton is the home town, not the market. Remote work is the default, so distance costs nothing. An on-site visit in St. Charles County is the "St. Louis area" rate in docs/pricing.md: +$150 per visit.
 
 Week 1: set up
 
-•  Finish the one-page site with the "My site is hacked" button
+•  Finish the one-page site, phone checks first, then the "My site is hacked" button
 
 •  Google Business Profile for the service, with the service area set to St. Charles County and St. Louis
 
@@ -26,7 +28,7 @@ Week 3: partners
 
 •  Message 10 web designers and IT support shops in St. Charles County and St. Louis, offering white-label cleanup or a referral fee
 
-•  Offer a free 15-minute "is my site safe" check as the hook
+•  Offer a free 15-minute "is my phone or site safe" check as the hook
 
 Week 4: proof and follow-up
 

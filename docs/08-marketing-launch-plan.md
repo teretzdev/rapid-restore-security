@@ -40,7 +40,7 @@ Facebook groups to join and post in (checked Dec 11, 2026)
 
 Join in this order. Wait for the admin to let you in. Read the rules on the group page before you post. If the rules say no ads, answer questions only.
 
-The same list is in tracker/fb-groups.csv, with the post days, the post limits and the date of the next post. Fill in the status and the date after each post.
+The same list is in tracker/fb-groups.csv (120 groups in St. Charles County, the city and the county), with the post days, the post limits and the date of the next post. The remote groups are in tracker/fb-groups-remote.csv (100 groups). Fill in the status and the date after each post.
 
 A. Groups that allow an ad post, St. Charles County
 
@@ -89,6 +89,7 @@ F. Chambers and pages to follow
 Rules of the game
 
 •  Join with your own name, not a business page. Groups let people in faster, and people trust a person.
+•  Join 5 to 10 groups a day, not 100 at once. Facebook blocks a new account that joins many groups in one day.
 •  Answer first. Give a real answer to a hacked-site question with no price and no link. Two or three of these, then post your offer.
 •  One ad post per group per 30 days. More than that gets you removed.
 •  Never post in a group that bans ads, even as a comment. One report can cost the whole account.

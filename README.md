@@ -72,6 +72,7 @@ voice tool with `tools/setup_voice.sh`, rebuild the takes with
 | 21 | [docs/21-startup-steps-and-links.md](docs/21-startup-steps-and-links.md) | Free and cheap first steps, with links, fees and the name check result |
 | 27 | [docs/27-client-call-script.md](docs/27-client-call-script.md) | One-page script for a client call, phone first |
 | 28 | [docs/28-yes-no-call-workflow.md](docs/28-yes-no-call-workflow.md) | Yes/no call path, with a link for each branch |
+| 29 | [docs/29-call-script-review.md](docs/29-call-script-review.md) | Goals for a call, a test call, and the gaps in docs 27 and 28 |
 | - | [docs/pricing.md](docs/pricing.md) | The one price list |
 
 Brand: [logo.svg](logo.svg)

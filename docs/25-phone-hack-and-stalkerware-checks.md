@@ -1,0 +1,94 @@
+Phone hack and stalkerware checks: new service line
+
+Status: draft offer. Prices are a proposal. They are not in docs/pricing.md yet, so do not quote them until you approve them.
+
+Why this fits
+
+The website work already sells "find out what is wrong before you pay". A phone check is the same promise for a device people carry all day. Two groups ask for it:
+
+- A person who thinks a partner, ex, or family member watches their phone.
+- A small business owner whose phone holds email, banking, and customer texts.
+
+What we sell
+
+1. Phone check, remote. One phone, 30 minutes on a video call. We walk the owner through the settings, look for monitoring apps, profiles and admin rights, and say what we found. No written report.
+2. Deep phone check. Up to two phones, 60 to 90 minutes. The same work, plus screenshots of what we find, a written report, and a plan for the next 30 days. This is the one to sell when the person is afraid, or when a lawyer or the police may ask later.
+3. Business phone review. Up to five phones that carry work email and customer data. Check for monitoring apps, old management profiles, and shared accounts. Written summary for the owner.
+
+What we check (user-level, standard settings)
+
+iPhone:
+- Settings, General, VPN and Device Management: unknown profiles or management profiles.
+- Settings, Privacy and Security, Safety Check: who has access, and stop sharing.
+- Family Sharing members and Screen Time limits.
+- The device list under the Apple account name: unknown devices.
+- Location sharing in Find My and in Messages.
+- iOS version, and signs that the phone is jailbroken.
+
+Android:
+- Google Play Protect scan result.
+- Settings, Security, Device admin apps: unknown admins.
+- Accessibility, notification access, and usage access: apps that should not be there.
+- Apps installed from outside the Play Store.
+- Work profile or management app that the owner did not set up.
+- Developer options and root state.
+- Google account devices, and Find My Device sharing.
+
+Both:
+- Known stalkerware and spy app names, checked against a list of about 40.
+- Who the phone shares location with right now.
+- Shared accounts: one Apple or Google account on two phones, a family plan, a shared password manager.
+
+What we do not do, and say so in writing
+
+- We do not install monitoring software, and we do not help anyone watch another person.
+- We only check a phone the client owns and controls. We ask for a one-line written permission before we start, and we keep it.
+- We cannot find nation-grade spyware that hides below the operating system. That needs a forensic lab. If the client needs that, we say so and stop.
+- We do not give legal advice, and we do not promise the phone is clean forever.
+- A rooted or jailbroken phone cannot be trusted. The answer there is a factory reset, not a cleanup.
+
+Safety rules (these are not optional)
+
+Sources: Coalition Against Stalkerware (stopstalkerware.org), NNEDV Safety Net (techsafety.org), FTC (consumer.ftc.gov).
+
+- Removal can alert the abuser and raise the danger. Before we delete anything, the client needs a safety plan. If they do not have one, we give them the hotline first: 1-800-799-7233, text START to 88788, thehotline.org.
+- Evidence first. Screenshots and notes before any change, if it is safe to take them.
+- Never use the suspect phone to call for help, search for help, or email us. Use another device.
+- If the person is in danger, we stop the technical work and help them reach an advocate. Safety beats a clean phone.
+- Do not tell a client to "just delete the app" in a message. Ask first whether deleting it is safe.
+
+Price proposal (not live until approved)
+
+| Service | Proposed price | Notes |
+| --- | --- | --- |
+| Phone check, remote, one phone | $75 | Same as the website check-only price |
+| Deep phone check, up to two phones, with report | $150 | Written report and evidence photos |
+| Business phone review, up to five phones | $250 | Written summary, same as the site report price |
+| Rush, same day | +$150 | Same rush rule as the website work |
+
+Say yes and I will add these four lines to docs/pricing.md. Until then, send the price by message only, and say "I will send the price list" in any post.
+
+How a job runs
+
+1. First message: ask three questions. Do you own the phone? Do you share an Apple or Google account with anyone? Is anyone else able to unlock it?
+2. If the person says they are afraid of someone: give the hotline, and ask if they have a safe device. Do not book the session until they say they are safe to look.
+3. Video call. The owner holds the phone and taps. We guide and watch. We never ask for a password.
+4. Write down what we saw, with screenshots if the client agrees.
+5. Give the next steps in order: change the important passwords from a safe device, turn on two-factor, check who is in the account, then decide about the phone.
+6. If the phone must be reset: reset it, and do not restore from a backup. Set up fresh, then add back only the apps they need.
+
+Marketing copy (no price)
+
+Short post, for a local group:
+
+"Your phone can be watched without you knowing. A monitoring app can show your texts, your location and your photos to someone else, and it takes five minutes to install.
+
+I check phones for hidden monitoring apps, unknown profiles and admin rights, and I show you what is sharing your location. If something is there, I help you plan the safe way to remove it. If you are in danger, call the National Domestic Violence Hotline first: 1-800-799-7233.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, St. Charles County and St. Louis. Remote anywhere in the US."
+
+Next steps
+
+- Approve or change the four prices.
+- Add a section to the site with the same copy, and a line on the flyer.
+- Add "Phone check" to the lead sheet as a service, so leads can be tagged.

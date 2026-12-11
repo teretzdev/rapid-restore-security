@@ -36,6 +36,26 @@ npx remotion still FlyerVertical out/frame-060.png --frame=60
   `tools/vo_manifest.json`, and `tools/make_captions.py` builds the .ass files
   from the same scene windows. Change the manifest, not the old scripts.
 
+## From a fresh clone
+
+```bash
+npm install                 # Remotion, ffmpeg, ffprobe
+cd .. && tools/render_cuts.sh
+```
+
+`tools/render_cuts.sh` renders all four cuts, adds the voice and burns in the
+captions. It also uses the local `ffmpeg-static` from `npm install`, so nothing
+outside the repo is needed.
+
+The voice and music takes are committed: `audio/mix-film32rm.wav` for the two
+32 s cuts, `audio/mix-ad15.wav` for the 15 s ad, and
+`flyer-hyperframes/assets/audio/flyer-vo.wav` for the HyperFrames cut. The
+Remotion compositions are silent; the script adds the voice after the render.
+
+To change the script: run `../tools/setup_voice.sh` once (it installs Piper and
+the voice model in `tools/.voice/`), edit `../tools/vo_manifest.json`, run
+`python3 ../tools/build_vo.py`, then render again.
+
 ## Two environment notes
 
 1. **No system fonts.** This box has no fontconfig and no fonts, so Chrome drew

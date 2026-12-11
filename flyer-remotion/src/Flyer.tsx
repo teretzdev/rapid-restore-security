@@ -417,7 +417,7 @@ const Prices: React.FC<{l: L}> = ({l}) => (
     <div style={{width: '100%'}}>
       <PriceRow l={l} label="WordPress and store platforms" price="$500 flat" delay={10} />
       <PriceRow l={l} label="Custom PHP and MySQL" price="from $750" delay={18} />
-      <PriceRow l={l} label="Web servers, first server" price="from $750" delay={26} />
+      <PriceRow l={l} label="Web servers, first server" price="$750" delay={26} />
       <PriceRow l={l} label="Forensics report" price="$250" delay={34} />
       <PriceRow
         l={l}

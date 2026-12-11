@@ -24,6 +24,27 @@ Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Pri
 
 `docs/pricing.md` is the only place a price lives. Docs 01, 09, 11, 18, 20 and the site all follow it. Change the price list first, then the quote, the site and the flyer.
 
+## Videos
+
+Four social cuts sit in this repo. The voice files are committed, so a clone
+renders with sound.
+
+| Folder | Cut |
+|--------|-----|
+| `flyer-remotion/` | 32 s vertical, 32 s square, 15 s ad (Remotion) |
+| `flyer-hyperframes/` | 32 s vertical (HyperFrames) |
+
+From a fresh clone:
+
+```bash
+cd flyer-remotion && npm install && cd ..
+tools/render_cuts.sh          # all four cuts, with voice and captions
+```
+
+The script text lives in `tools/vo_manifest.json`. If you change it, install the
+voice tool with `tools/setup_voice.sh`, rebuild the takes with
+`python3 tools/build_vo.py`, then render again. Details: `flyer-remotion/README.md`.
+
 ## Documents
 
 | # | File | What it is |

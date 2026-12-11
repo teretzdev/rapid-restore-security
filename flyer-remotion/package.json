@@ -9,6 +9,7 @@
     "render": "remotion render FlyerVertical out/flyer-vertical.mp4",
     "render:square": "remotion render FlyerSquare out/flyer-square.mp4",
     "render:ad15": "remotion render FlyerAd15 out/flyer-ad15.mp4",
+    "render:cuts": "bash ../tools/render_cuts.sh remotion",
     "still": "remotion still"
   },
   "dependencies": {
@@ -20,6 +21,8 @@
   "devDependencies": {
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
     "typescript": "^5.6.0"
   }
 }

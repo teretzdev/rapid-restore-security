@@ -23,19 +23,39 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 MANIFEST = HERE / "vo_manifest.json"
 
-PIPER = os.environ.get("PIPER", "/tmp/venv/bin/piper")
-MODEL = os.environ.get("PIPER_MODEL", "/tmp/voice/voice.onnx")
-FFMPEG = os.environ.get("FFMPEG", "/tmp/ff/node_modules/ffmpeg-static/ffmpeg")
-FFPROBE = os.environ.get(
-    "FFPROBE", "/tmp/ff/node_modules/ffprobe-static/bin/linux/x64/ffprobe"
-)
-
 OUT = ROOT / "flyer-remotion" / "audio"
 
 
+def pick(env_name, *candidates):
+    """Use the env var, then the copies in this repo, then the bare name."""
+    value = os.environ.get(env_name)
+    if value:
+        return value
+    for candidate in candidates:
+        if candidate and pathlib.Path(candidate).exists():
+            return str(candidate)
+    return candidates[-1] if candidates else env_name.lower()
+
+
+# tools/setup_voice.sh puts the voice tools in tools/.voice/. The /tmp paths are
+# only for the box where the first cuts were made.
+PIPER = pick("PIPER", ROOT / "tools/.voice/venv/bin/piper",
+             "/tmp/venv/bin/piper", "piper")
+MODEL = pick("PIPER_MODEL", ROOT / "tools/.voice/en_US-lessac-medium.onnx",
+             "/tmp/voice/voice.onnx")
+FFMPEG = pick("FFMPEG", "flyer-remotion/node_modules/ffmpeg-static/ffmpeg",
+              "/tmp/ff/node_modules/ffmpeg-static/ffmpeg", "ffmpeg")
+FFPROBE = pick("FFPROBE", "flyer-remotion/node_modules/ffprobe-static/bin/linux/x64/ffprobe",
+               "/tmp/ff/node_modules/ffprobe-static/bin/linux/x64/ffprobe", "ffprobe")
+
+
 def need(path):
-    if not pathlib.Path(path).exists():
-        raise SystemExit(f"missing tool or model: {path}")
+    if pathlib.Path(path).exists() or shutil.which(path):
+        return
+    raise SystemExit(
+        f"missing tool or model: {path}\n"
+        "Run tools/setup_voice.sh, or set PIPER, PIPER_MODEL, FFMPEG, FFPROBE."
+    )
 
 
 def duration(path):

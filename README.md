@@ -73,6 +73,7 @@ voice tool with `tools/setup_voice.sh`, rebuild the takes with
 | 27 | [docs/27-client-call-script.md](docs/27-client-call-script.md) | One-page script for a client call, phone first |
 | 28 | [docs/28-yes-no-call-workflow.md](docs/28-yes-no-call-workflow.md) | Yes/no call path, with a link for each branch |
 | 29 | [docs/29-call-script-review.md](docs/29-call-script-review.md) | Goals for a call, a test call, and the gaps in docs 27 and 28 |
+| 30 | [docs/30-facebook-marketplace-listing.md](docs/30-facebook-marketplace-listing.md) | Facebook Marketplace ad, three versions, setup fields and the first reply |
 | - | [docs/pricing.md](docs/pricing.md) | The one price list |
 
 Brand: [logo.svg](logo.svg)

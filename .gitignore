@@ -26,6 +26,7 @@ out/
 
 # The voice tools fetched by tools/setup_voice.sh.
 tools/.voice/
+__pycache__/
 
 # Scratch copies of Drive docs used for the text checks.
 tmp-docs/

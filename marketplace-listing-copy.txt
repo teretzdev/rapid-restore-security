@@ -18,9 +18,16 @@ LOCATION
 
 St. Charles, MO
 
-PHOTO
+PHOTO 1
 
-shots/flyer-prices.png. Add a second plain photo of a phone or laptop. No client screens, no client names.
+mockups/phone-hacked-card.png. The "Is your phone hacked?" card, 1080 by 1080. It asks the phone question and carries the phone number.
+On a phone, open https://raw.githubusercontent.com/teretzdev/rapid-restore-security/main/mockups/phone-hacked-card.png, then tap and hold the image and save it to your photos.
+
+PHOTO 2
+
+shots/flyer-prices.png, the price flyer, so a buyer sees the prices before a message.
+
+No photo may show a client phone, a client site or a client name.
 
 DESCRIPTION
 
@@ -54,4 +61,5 @@ BEFORE YOU PRESS PUBLISH
 - The business name, the phone and the town are in the text.
 - No price and no web link are in the text.
 - The location reads St. Charles, MO, not another state.
+- The card is photo 1 of 2, and the flyer is photo 2.
 - The photo has no client name and no client screen.

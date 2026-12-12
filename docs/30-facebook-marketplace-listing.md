@@ -7,7 +7,8 @@ How to set it up
 - Category: Services, then Business and office services. If the list does not show it, use Miscellaneous.
 - Price: $100. Marketplace needs a number, and $100 is the phone triage price in [pricing.md](pricing.md). The ad text still carries no price.
 - Location: St. Charles, MO. That covers O'Fallon, St. Peters, Wentzville and St. Louis. Do not use Warrenton: it is the home town, not the market.
-- Photos: two. First the flyer or `shots/flyer-prices.png`. Second a plain shot of a phone or a laptop, no client screens, no client names.
+- Photos: two. First `mockups/phone-hacked-card.png`: the "Is your phone hacked?" card, 1080 by 1080. It asks the phone question in the first line and carries the phone number, so the listing leads with the phone offer. Second `shots/flyer-prices.png`, the price flyer, so a buyer sees the prices before a message.
+- The card is square, so it fills the frame on a phone and needs no crop. Post it as photo 1 of 2, then the flyer.
 - Put the business name, the phone and the town in the text. Marketplace takes down posts that say only "message me".
 - Check the listing every week and renew it when it expires. Answer every message the same day.
 
@@ -80,3 +81,5 @@ Before you post, check these four lines
 - The phone number is in the text.
 - The town is in the text.
 - No price and no link are in the text.
+- The card `mockups/phone-hacked-card.png` is the first photo, and the flyer is the second.
+- No photo shows a client phone, a client site or a client name.

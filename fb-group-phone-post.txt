@@ -1,0 +1,41 @@
+One Facebook group post, phone first
+
+Post this by hand in one group. Copy the text between the lines into the group's post box.
+No price and no link in the text. The price list goes in a message when someone asks.
+
+Group: What's Happening in O'Fallon Missouri?
+Link: https://www.facebook.com/groups/829221844452244
+Members: 50,300. Public.
+Rule: one post per 30 days. The post must carry the business name, the phone and the location. No "DM for details".
+Post from your own profile, not the business page.
+
+--- copy from here ---
+
+Most people who find a spy app on a phone find it by accident.
+
+A monitoring app can show your texts, your location and your photos to another person. It takes five minutes to install, and it does not show in your app list. I check the phone with you on a video call and tell you what I see.
+
+I also clean hacked WordPress and store sites. Rapid Restore Security, (314) 467-0696, teretz@gmail.com, O'Fallon MO. Remote anywhere in the US, on-site around St. Louis. The first question is free, and I send the price list before any work starts.
+
+--- stop copy ---
+
+Before you press Post
+
+- The business name is in the text. Yes: Rapid Restore Security.
+- The phone is in the text. Yes: (314) 467-0696.
+- The town is in the text. Yes: O'Fallon MO.
+- No price and no link. Yes.
+
+After it is live
+
+- Set `Last post` to today and `Next post` to 30 days later in tracker/fb-groups.csv for this group.
+- Answer a comment within the hour if you can.
+- Send the first reply in docs/30-facebook-marketplace-listing.md to anyone who messages you. Take the call on docs/27-client-call-script.md.
+- Write the lead row in tracker/leads.csv with the source "FB group: O'Fallon".
+
+If you want a different group
+
+- St Louis Small Business (8,300): https://www.facebook.com/groups/867375351697344
+- St. Louis Business Owners (12,700): https://www.facebook.com/groups/stlouisbusinessowners
+- St Charles 411 (2,100): https://www.facebook.com/groups/176305229764872. The page did not load on Dec 11, so open it first.
+- The other posts, with their own text for each group, are in docs/24-post-timer-today.md.

@@ -1,0 +1,187 @@
+{
+  "flow": {
+    "name": "triage-flow",
+    "description": "Triage flow derived from docs/28-yes-no-call-workflow.md and docs/29-call-script-review.md (see notes/T16-spec-the-triage-flow.md). Steps are yes/no or multiple choice; 'I don't know' is an answer everywhere.",
+    "rules": [
+      "'I don't know' is an answer: write it down and move on. Do not repeat the question.",
+      "Order rule: phone, site, or both? Then: safety first, then the live warning page, then the rest.",
+      "A live warning page and card charges come before a phone, unless a person may be in danger.",
+      "Message check is free, within 10 minutes; do not click the link.",
+      "Not the owner of the phone? We only check a phone the owner controls; stop.",
+      "The account is not theirs (e.g. hand-me-down)? A new Apple or Google account and a reset, quoted as its own job.",
+      "If anyone else knows the passcode, or the Apple or Google password? Give the hotline (1-800-799-7233 or text START to 88788) first; do not remove anything yet.",
+      "Are they afraid of someone? Hotline and a safety plan before any removal.",
+      "Money is tight? Payday is a date. Hold the quote until then. Never discount.",
+      "The owner is not on this call? Then we book a time when the owner is here. No quote until then."
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "question": "Is it about a phone?",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {
+          "Yes": "s2",
+          "No": "s6"
+        },
+        "unknown_allowed": true,
+        "note": "Yes + a website too -> order rule: safety first, then the live warning page, then the rest."
+      },
+      {
+        "id": "s1a",
+        "question": "Is the warning a message?",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {
+          "Yes": "s1a_msg",
+          "No": "s7"
+        },
+        "unknown_allowed": true
+      },
+      {
+        "id": "s1a_msg",
+        "question": "Send me the message. I will tell you if it is real before you pay anything.",
+        "type": "message",
+        "next": {
+          "real": "s7",
+          "fake": "stop"
+        },
+        "unknown_allowed": true,
+        "note": "Free, within 10 minutes. Do not click the link."
+      },
+      {
+        "id": "s2",
+        "question": "Do they own the phone, and can they unlock it?",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {
+          "Yes": "s3",
+          "No": "stop"
+        },
+        "unknown_allowed": true,
+        "note": "We only check a phone the owner controls."
+      },
+      {
+        "id": "s3",
+        "question": "Does anyone else know the passcode, or the Apple or Google password?",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {
+          "Yes": "s4",
+          "No": "s4"
+        },
+        "unknown_allowed": true,
+        "note": "Yes -> give the hotline first; do not remove anything yet."
+      },
+      {
+        "id": "s4",
+        "question": "Are they afraid of someone?",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {
+          "Yes": "s5",
+          "No": "s5"
+        },
+        "unknown_allowed": true,
+        "note": "Yes -> hotline and a safety plan before any removal."
+      },
+      {
+        "id": "s5",
+        "question": "Book the $100 triage (then cleanup $150 to $200 in total if something is found).",
+        "type": "terminal",
+        "next": {},
+        "unknown_allowed": true,
+        "note": "If the triage finds something to remove -> cleanup. Nothing found -> say what you saw, say you cannot prove the phone is clean, and give the next steps."
+      },
+      {
+        "id": "s6",
+        "question": "Did they get a message that says the site is hacked?",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {
+          "Yes": "s1a",
+          "No": "s7"
+        },
+        "unknown_allowed": true
+      },
+      {
+        "id": "s7",
+        "question": "Do they see a hack? (warning page, redirect, admin they did not make, card charges)",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {
+          "Yes": "s8",
+          "No": "stop"
+        },
+        "unknown_allowed": true,
+        "note": "No -> $75 check-only visit."
+      },
+      {
+        "id": "s8",
+        "question": "Is it a custom platform, or more than one site or server?",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {
+          "Yes": "s5",
+          "No": "stop"
+        },
+        "unknown_allowed": true,
+        "note": "No, and they know the platform -> $500 flat cleanup. Yes or I don't know -> $100 triage first, then a quote with a written cap."
+      },
+      {
+        "id": "s9",
+        "question": "Are cards or customer data involved?",
+        "type": "yesno",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "next": {},
+        "unknown_allowed": true,
+        "note": "Not sure -> treat it as yes."
+      },
+      {
+        "id": "recap",
+        "question": "End of call: say the price again, in one sentence; send the quote, the permission line or the form; give a written recap with the next step and the date.",
+        "type": "terminal",
+        "next": {},
+        "unknown_allowed": true
+      }
+    ]
+  },
+  "agent": {
+    "home": "Hermes Desktop",
+    "sticky_button": "Start a new triage call",
+    "interaction": "The agent types to the user while the user talks to the person on the phone whom the user is billing.",
+    "parallel": true,
+    "answer_types": [
+      "yes/no",
+      "multiple choice"
+    ],
+    "unknown_answer": "I don't know is an answer"
+  }
+}

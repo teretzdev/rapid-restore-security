@@ -48,9 +48,9 @@ Pricing
 
 The full list is docs/pricing.md. Every quote, the website and the flyer take their numbers from there. Short version:
 
-•  Phone triage, remote, one phone: $100, credited against the cleanup
+•  Phone triage, remote, one phone: $75, credited against the reformat and lockdown
 
-•  Phone cleanup: $150 to $200 in total, less the $100 triage
+•  Reformat and lock down: $150 in total, less the $75 triage
 
 •  Emergency cleanup, standard CMS: $500 flat
 
@@ -76,7 +76,7 @@ The full list is docs/pricing.md. Every quote, the website and the flyer take th
 
 •  Rush, after hours, weekend or front of the line: +$150
 
-•  No job under $250, except the $75 check-only visit and phone work: the $100 triage and the $150 to $200 cleanup
+•  No job under $250, except the $75 check-only visit and phone work: the $75 phone triage and the $150 reformat and lockdown
 
 Why clients pick you
 

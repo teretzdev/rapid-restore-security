@@ -5,7 +5,7 @@ Dec 11, 2026. Phone first, then the site. No prices in the ad text: the price li
 How to set it up
 
 - Category: Services, then Business and office services. If the list does not show it, use Miscellaneous.
-- Price: $100. Marketplace needs a number, and $100 is the phone triage price in [pricing.md](pricing.md). The ad text still carries no price.
+- Price: $75. Marketplace needs a number, and $75 is the phone triage price in [pricing.md](pricing.md). The ad text still carries no price.
 - Location: St. Charles, MO. That covers O'Fallon, St. Peters, Wentzville and St. Louis. Do not use Warrenton: it is the home town, not the market.
 - Photos: two. First `mockups/phone-hacked-card.png`: the "Is your phone hacked?" card, 1080 by 1080. It asks the phone question in the first line and carries the phone number, so the listing leads with the phone offer. Second `shots/flyer-prices.png`, the price flyer, so a buyer sees the prices before a message.
 - The card is square, so it fills the frame on a phone and needs no crop. Post it as photo 1 of 2, then the flyer.

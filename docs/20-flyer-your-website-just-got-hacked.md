@@ -20,7 +20,7 @@ SPY APPS ON A PHONE: THE SIGNS
 
 PHONE CHECKS
 
-Phone triage, one phone, 30 to 45 minutes: $100, and the $100 comes off the cleanup. Cleanup is $150 to $200 in total, so $50 to $100 more. We do it together on a video call. You hold the phone, and I never ask for the passcode. If you are in danger, call the National Domestic Violence Hotline first: 1-800-799-7233, or text START to 88788.
+Phone triage, one phone, 30 to 45 minutes: $75, and the $75 comes off the reformat. Reformat and lockdown is $150 in total: the removal, a wipe, a clean restore, and the accounts secured again. We do it together on a video call. You hold the phone, and I never ask for the passcode. If you are in danger, call the National Domestic Violence Hotline first: 1-800-799-7233, or text START to 88788.
 
 A WARNING PAGE TURNS PAYING VISITORS AWAY
 
@@ -74,9 +74,9 @@ Ransomware triage: from $400
 
 Check-only visit, when no hack is found: $75
 
-Phone triage, one phone: $100, credited against the cleanup
+Phone triage, one phone: $75, credited against the reformat and lockdown
 
-Phone cleanup, after the triage: $150 to $200 in total
+Reformat and lock down, after the triage: $150 in total
 
 A custom job starts with a $100 triage, credited against the job if it goes ahead
 
@@ -153,3 +153,11 @@ WHAT CHANGED IN VERSION 4
 2. Phone cleanup is $150 to $200 in total, so $50 to $100 more.
 
 3. Took out the $75 phone check, the $150 deep check and the $250 business review.
+
+WHAT CHANGED IN VERSION 5
+
+1. The phone triage is $75, not $100.
+
+2. One flat phone price after that: reformat and lockdown, $150 in total, with the $75 triage credited.
+
+3. Took out the $150 to $200 range, so no caller hears two numbers.

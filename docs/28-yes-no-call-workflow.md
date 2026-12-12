@@ -34,14 +34,14 @@ Step 4: Are they afraid of someone?
 - Yes → hotline and a safety plan before any removal. Say it in writing: [doc 25](25-phone-hack-and-stalkerware-checks.md).
 - No → step 5.
 
-Step 5: Book the $100 triage.
+Step 5: Book the $75 triage.
 
 - Quote and book: [doc 27](27-client-call-script.md), [doc 09](09-quote-and-invoice-templates.md).
 - Run the call: [doc 26, tier 11](26-service-runbooks.md), [doc 04](04-client-intake-form.md).
-- The triage finds something to remove? Yes → cleanup, $150 to $200 in total: [doc 26, tier 12](26-service-runbooks.md).
+- The triage shows the phone needs it? Yes → reformat and lock down, $150 in total with the $75 credited: [doc 26, tier 12](26-service-runbooks.md).
 - Nothing found? Say what you saw, say you cannot prove the phone is clean, and give the next steps: [doc 25](25-phone-hack-and-stalkerware-checks.md).
 - More than one phone, or work phones? Yes → quote after the triage: [doc 26, tier 13](26-service-runbooks.md).
-- The phone account is not theirs, for example a hand-me-down? Yes → a new Apple or Google account and a reset, quoted as its own job. It is not part of the $150 to $200 cleanup.
+- The phone account is not theirs, for example a hand-me-down? Yes → a new Apple or Google account and a reset, quoted as its own job. It is not part of the $150 reformat and lockdown.
 
 Step 6: Did they get a message that says the site is hacked?
 
@@ -70,7 +70,7 @@ Check or triage? The two website steps are different jobs.
 
 A check can turn into a triage. If the check finds real work, a web shell or a card skimmer, stop and send a quote: [doc 26, tier 1](26-service-runbooks.md).
 
-A phone has one step only: the $100 triage, then the $150 to $200 cleanup.
+A phone has two flat prices only: the $75 triage, then $150 in total for the reformat and lockdown. No range, and nothing in between.
 
 Step 9: Are cards or customer data involved?
 

@@ -38,7 +38,7 @@ Ask what they see: battery, heat, a message someone should not know, an app they
 
 If the account is not theirs, for example a phone that was their daughter's, say: "Then the account comes first. That changes the job." The fix is a new Apple or Google account and a reset, quoted as its own job.
 
-Price: "$100 for the triage, on a video call, 30 to 45 minutes. The $100 comes off the cleanup. To remove what I find is $150 to $200 in total."
+Price: "$75 for the triage, on a video call, 30 to 45 minutes. If the phone needs a reformat and lockdown, that is $150 in total, and the $75 comes off."
 
 Money is tight? Say: "A payday is a date. I hold the quote until then. The price does not change." Never discount.
 

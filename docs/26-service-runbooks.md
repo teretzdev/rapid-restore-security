@@ -134,9 +134,9 @@ Extras
 - Rush: +$150 for after hours, a weekend, or the front of the line. This includes phone work.
 - Partners: 15% off for white-label, or a 10% referral fee. Never both.
 
-Tier 11: Phone triage, $100
+Tier 11: Phone triage, $75
 
-Client gets: a 30 to 45 minute video call, one phone, findings in plain words. The $100 comes off the cleanup.
+Client gets: a 30 to 45 minute video call, one phone, findings in plain words. The $75 comes off the reformat and lockdown.
 
 - [ ] Ask the safety questions first: do you own the phone, do you share an Apple or Google account, can anyone else unlock it, and are you afraid of someone?
 - [ ] If the answer to the last one is yes: give the hotline (1-800-799-7233, text START to 88788). Stop until the person has a safety plan and a safe device.
@@ -146,9 +146,9 @@ Client gets: a 30 to 45 minute video call, one phone, findings in plain words. T
 - [ ] Say what you saw. Say clearly that you cannot prove the phone is clean.
 - [ ] Give the next steps in order: passwords from a safe device, 2FA, account review, then decide about the phone.
 
-Tier 12: Phone cleanup, $150 to $200 in total, less the $100 triage
+Tier 12: Reformat and lock down, $150 in total, less the $75 triage
 
-Client gets: the monitoring app, profile or admin rights removed, after a safety plan.
+Client gets: the monitoring app, profile or admin rights removed, then a wipe and a clean restore, with the accounts secured again, after a safety plan.
 
 - [ ] Do not remove anything until the client has a safety plan and a safe device.
 - [ ] Take screenshots of each finding, with the date, if it is safe to take them.

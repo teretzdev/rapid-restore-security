@@ -11,8 +11,8 @@ The website work already sells "find out what is wrong before you pay". A phone 
 
 What we sell
 
-1. Phone triage, remote. One phone, 30 to 45 minutes on a video call. We walk the owner through the settings, look for monitoring apps, profiles and admin rights, and say what we found. $100, and the $100 comes off the cleanup.
-2. Phone cleanup. When the triage finds a monitoring app, a profile or admin rights to remove, we remove it together, after a safety plan. $150 to $200 in total, so $50 to $100 more after the $100 triage. Screenshots and a short written report are included, for the client, a lawyer or the police.
+1. Phone triage, remote. One phone, 30 to 45 minutes on a video call. We walk the owner through the settings, look for monitoring apps, profiles and admin rights, and say what we found. $75, and the $75 comes off the reformat and lockdown.
+2. Reformat and lock down. When the triage shows the phone needs it, we remove the monitoring app, a profile or admin rights together, then wipe the phone, restore it clean, and secure the accounts again, after a safety plan. $150 in total, and the $75 triage comes off. Screenshots and a short written report are included, for the client, a lawyer or the police.
 3. More than one phone, or phones that carry work mail and customer data: quoted after the triage. Check each phone for monitoring apps, old management profiles and shared accounts.
 
 What we check (user-level, standard settings)
@@ -62,12 +62,16 @@ Prices (in docs/pricing.md)
 
 | Service | Price | Notes |
 | --- | --- | --- |
-| Phone triage, remote, one phone | $100 | 30 to 45 minutes, findings in plain words. Credited against the cleanup |
-| Phone cleanup, after the triage | $150 to $200 in total | So $50 to $100 more. Screenshots and a short report included |
+| Phone triage, remote, one phone | $75 | 30 to 45 minutes, findings in plain words. Credited against the reformat and lockdown |
+| Reformat and lock down, after the triage | $150 in total | The $75 triage comes off. Screenshots and a short report included |
 | More than one phone, or phones that carry work mail | Quoted after the triage | Never quoted on the phone |
 | Rush, same day | +$150 | Same rush rule as the website work |
 
 Send the price by message only, and say "I will send the price list" in any post. No price in a group post.
+
+The line to paste in a message, word for word:
+
+"Think your phone has been hacked? A remote check is $75. If it needs a full reformat and lockdown, that is $150 in total, and the $75 check comes off the price."
 
 How a job runs
 

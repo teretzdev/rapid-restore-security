@@ -4,7 +4,7 @@ For the next agent. Read this before you touch the site.
 
 Status on Dec 11, 2026
 
-Deployed, and the live page matches the repo. `https://rapid-restore-security.pages.dev` serves this repo's `site/`: the headline "Someone may be watching your phone.", the phone triage at $100, the cleanup at $150 to $200 in total, and "Card, Zelle or Venmo".
+Deployed, and the live page matches the repo. `https://rapid-restore-security.pages.dev` serves this repo's `site/`: the headline "Someone may be watching your phone.", the phone triage at $75, the reformat and lockdown at $150 in total, and "Card, Zelle or Venmo". The live page still shows the old $100 triage and the $150 to $200 range until the next deploy.
 
 The owner checked the live page on Dec 11, 2026: title, phone section, `/flyer` and `/report` all good.
 
@@ -41,7 +41,7 @@ Check after the deploy
 
 1. `curl -s https://rapid-restore-security.pages.dev | grep -o '<title>[^<]*</title>'` gives "Phone Spy App Checks and Hacked Site Cleanup | Rapid Restore Security".
 2. The page has the headline "Someone may be watching your phone." and a `#phone` section.
-3. The price table shows `$100` for the phone triage and `$150 to $200 in total` for the cleanup. No `$75` phone check, no deep check, no business phone review.
+3. The price table shows `$75` for the phone triage and `$150 in total` for the reformat and lockdown. No range on a phone job, no deep check, no business phone review.
 4. `/flyer.html` opens and prints as one US Letter page.
 5. `/report.html` opens, and it says a phone check starts with a call, not the form.
 6. `docs/pricing.md` still matches the page.

@@ -9,7 +9,7 @@ Schedule
 | Time CT | Group | Members | Limit |
 | --- | --- | --- | --- |
 | 9:00 am | What's Happening in O'Fallon Missouri? | 50.3K | 1 per 30 days |
-| 9:40 am | St Louis Small Business | 8.3K | 1 per 30 days |
+| 9:40 am | St Louis Small Business (done Dec 12) | 8.3K | 1 per 30 days |
 | 10:20 am | St. Louis Business Owners | 12.7K | 1 per 30 days |
 | 11:00 am | Small Businesses of Lake St. Louis & Surrounding Areas | 4.6K | 1 per 30 days |
 | 11:40 am | Contractors & Businesses of STL/STC | 2.3K | 1 per 30 days |

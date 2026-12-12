@@ -4,68 +4,81 @@
 <meta charset="utf-8">
 <title>Phone card, Christmas</title>
 <style>
-  :root{ --ink:#fff7ef; --soft:#d8cfc4; --green:#3ee07f; --gold:#f5c451; --red:#ff4d61; }
+  :root{ --ink:#fff8ee; --soft:#f3ddd2; --green:#3ee07f; --gold:#f7c948; --red:#ff4d61; --pine:#0a3a26; }
   *{box-sizing:border-box}
   html,body{margin:0}
   body{
-    width:1080px;height:1080px;
-    background:
-      radial-gradient(60% 45% at 100% 0%,rgba(255,77,97,.35),transparent 60%),
-      radial-gradient(55% 45% at 0% 8%,rgba(62,224,127,.22),transparent 62%),
-      radial-gradient(70% 60% at 85% 100%,rgba(255,77,97,.20),transparent 65%),
-      linear-gradient(150deg,#08201a 0%,#0a1a14 35%,#3d0a13 78%,#5a0d18 100%);
-    color:var(--ink);
+    width:1080px;height:1080px;color:var(--ink);
     font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    background-color:#8c1020;
+    background-image:
+      radial-gradient(85% 60% at 50% -12%,#d0253c 0%,rgba(208,37,60,0) 58%),
+      radial-gradient(60% 55% at -8% 102%,rgba(20,120,71,.85) 0%,rgba(20,120,71,0) 62%),
+      radial-gradient(55% 50% at 106% 96%,rgba(247,201,72,.30) 0%,rgba(247,201,72,0) 60%),
+      linear-gradient(165deg,#a9152a 0%,#8c1020 45%,#610a16 100%);
     display:flex;flex-direction:column;justify-content:space-between;
-    padding:118px 76px 60px;position:relative;overflow:hidden;
+    padding:104px 96px 78px;position:relative;overflow:hidden;
   }
-  .snow{position:absolute;inset:0;opacity:.85;background-image:
-    radial-gradient(4px 4px at 6% 18%,#fff,transparent),
-    radial-gradient(3px 3px at 15% 46%,#fff,transparent),
-    radial-gradient(5px 5px at 24% 12%,#fff,transparent),
-    radial-gradient(3px 3px at 33% 62%,#fff,transparent),
-    radial-gradient(4px 4px at 42% 30%,#fff,transparent),
-    radial-gradient(3px 3px at 51% 74%,#fff,transparent),
-    radial-gradient(5px 5px at 60% 20%,#fff,transparent),
-    radial-gradient(3px 3px at 68% 54%,#fff,transparent),
-    radial-gradient(4px 4px at 77% 34%,#fff,transparent),
-    radial-gradient(3px 3px at 86% 68%,#fff,transparent),
-    radial-gradient(5px 5px at 94% 24%,#fff,transparent),
-    radial-gradient(3px 3px at 10% 84%,#fff,transparent),
-    radial-gradient(4px 4px at 30% 92%,#fff,transparent),
-    radial-gradient(3px 3px at 55% 96%,#fff,transparent),
-    radial-gradient(4px 4px at 72% 88%,#fff,transparent),
-    radial-gradient(3px 3px at 90% 94%,#fff,transparent),
-    radial-gradient(3px 3px at 47% 8%,#fff,transparent),
-    radial-gradient(3px 3px at 64% 44%,#fff,transparent);
-    filter:blur(.3px)}
-  .garland{position:absolute;top:0;left:0;width:1080px;height:104px;pointer-events:none}
-  .garland svg{position:absolute;inset:0;width:100%;height:100%}
-  .bulb{position:absolute;width:20px;height:26px;border-radius:50% 50% 45% 45%;transform:translate(-50%,-50%);
-        box-shadow:0 0 18px 4px currentColor,0 0 46px 10px currentColor;background:currentColor;opacity:.95}
-  .bulb::after{content:"";position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:7px;height:8px;border-radius:2px;background:#3a2418}
+  body::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 260px 40px rgba(0,0,0,.55);pointer-events:none}
+  .frame{position:absolute;inset:20px;border:6px solid var(--gold);border-radius:28px;pointer-events:none;
+         box-shadow:0 0 0 2px rgba(255,255,255,.18) inset,0 0 26px rgba(247,201,72,.35)}
+  .snow{position:absolute;inset:0;opacity:.95;background-image:
+    radial-gradient(7px 7px at 7% 15%,#fff,transparent),
+    radial-gradient(5px 5px at 16% 44%,#fff,transparent),
+    radial-gradient(8px 8px at 25% 9%,#fff,transparent),
+    radial-gradient(5px 5px at 34% 60%,#fff,transparent),
+    radial-gradient(7px 7px at 43% 27%,#fff,transparent),
+    radial-gradient(5px 5px at 52% 72%,#fff,transparent),
+    radial-gradient(8px 8px at 61% 17%,#fff,transparent),
+    radial-gradient(5px 5px at 69% 52%,#fff,transparent),
+    radial-gradient(7px 7px at 78% 31%,#fff,transparent),
+    radial-gradient(5px 5px at 87% 66%,#fff,transparent),
+    radial-gradient(8px 8px at 95% 21%,#fff,transparent),
+    radial-gradient(5px 5px at 11% 82%,#fff,transparent),
+    radial-gradient(7px 7px at 31% 90%,#fff,transparent),
+    radial-gradient(5px 5px at 56% 95%,#fff,transparent),
+    radial-gradient(7px 7px at 73% 86%,#fff,transparent),
+    radial-gradient(5px 5px at 91% 92%,#fff,transparent),
+    radial-gradient(5px 5px at 48% 6%,#fff,transparent),
+    radial-gradient(5px 5px at 65% 41%,#fff,transparent),
+    radial-gradient(5px 5px at 3% 56%,#fff,transparent);
+    filter:blur(.4px)}
   .in{position:relative;display:flex;flex-direction:column;height:100%}
-  .kicker{display:inline-flex;align-items:center;gap:14px;font-size:22px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:800}
-  .kicker .dot{width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 12px 3px rgba(255,77,97,.8)}
-  h1{font-size:90px;line-height:.98;letter-spacing:-.03em;margin:22px 0 0;font-weight:850;text-shadow:0 6px 30px rgba(0,0,0,.45)}
-  h1 em{font-style:normal;color:var(--gold);text-shadow:0 6px 34px rgba(245,196,81,.35)}
-  .sub{font-size:27px;line-height:1.4;color:var(--soft);margin:22px 0 0;max-width:840px}
-  ul{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:15px}
+  .kicker{display:inline-flex;align-items:center;gap:14px;align-self:flex-start;background:var(--pine);
+          color:var(--gold);border:1px solid rgba(247,201,72,.55);border-radius:999px;
+          padding:12px 22px;font-size:21px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+  .kicker .dot{width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 14px 4px rgba(255,77,97,.9)}
+  h1{font-size:92px;line-height:.97;letter-spacing:-.03em;margin:24px 0 0;font-weight:850;text-shadow:0 8px 34px rgba(0,0,0,.45)}
+  h1 em{font-style:normal;color:var(--gold);text-shadow:0 8px 38px rgba(0,0,0,.35)}
+  .sub{font-size:27px;line-height:1.4;color:var(--soft);margin:22px 0 0;max-width:830px}
+  ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:14px}
   li{display:flex;gap:18px;align-items:flex-start;font-size:29px;line-height:1.3}
-  li b{font-weight:700}
-  .n{flex:0 0 40px;height:40px;border-radius:10px;background:rgba(62,224,127,.16);border:1px solid rgba(62,224,127,.55);color:var(--green);font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px;box-shadow:0 0 16px rgba(62,224,127,.25)}
-  .foot{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;border-top:2px solid rgba(245,196,81,.5);padding-top:24px;margin-top:28px}
+  li b{font-weight:750}
+  .n{flex:0 0 40px;height:40px;border-radius:10px;background:var(--pine);border:1px solid rgba(247,201,72,.7);
+     color:var(--gold);font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+  .foot{display:flex;align-items:center;justify-content:space-between;gap:26px;
+        background:rgba(6,42,28,.9);border:1px solid rgba(247,201,72,.5);border-radius:18px;
+        padding:22px 28px;margin-top:26px}
   .foot .name{font-size:30px;font-weight:800;letter-spacing:-.01em}
-  .foot .small{font-size:22px;color:var(--soft);margin-top:6px}
+  .foot .small{font-size:21px;color:#cfe6d9;margin-top:5px}
   .foot .num{text-align:right;white-space:nowrap;flex:0 0 auto}
-  .foot .num .k{font-size:18px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:800}
-  .foot .num .v{font-size:38px;font-weight:850;letter-spacing:-.02em;margin-top:4px;white-space:nowrap}
-  .holly{position:absolute;left:52px;bottom:26px;width:118px;height:118px;opacity:.92;transform:rotate(-6deg)}
+  .foot .num .k{font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:800}
+  .foot .num .v{font-size:36px;font-weight:850;letter-spacing:-.02em;margin-top:2px;white-space:nowrap}
+  .holly{position:absolute;right:52px;top:104px;width:128px;height:128px;opacity:.95;transform:rotate(8deg)}
 </style>
 </head>
 <body>
+<div class="frame"></div>
 <div class="snow"></div>
-<div class="garland" id="garland"><svg viewBox="0 0 1080 104" preserveAspectRatio="none"><path d="M-10,14 Q540,96 1090,14" fill="none" stroke="#2a1a12" stroke-width="5"/></svg><span class="bulb" style="color:#ff4d61;left:49px;top:37px"></span><span class="bulb" style="color:#f5c451;left:147px;top:49px"></span><span class="bulb" style="color:#3ee07f;left:246px;top:59px"></span><span class="bulb" style="color:#ff4d61;left:344px;top:66px"></span><span class="bulb" style="color:#f5c451;left:442px;top:70px"></span><span class="bulb" style="color:#3ee07f;left:540px;top:71px"></span><span class="bulb" style="color:#ff4d61;left:638px;top:70px"></span><span class="bulb" style="color:#f5c451;left:736px;top:66px"></span><span class="bulb" style="color:#3ee07f;left:835px;top:59px"></span><span class="bulb" style="color:#ff4d61;left:933px;top:49px"></span><span class="bulb" style="color:#f5c451;left:1031px;top:37px"></span></div>
+
+<svg class="holly" viewBox="0 0 100 100">
+  <ellipse cx="34" cy="40" rx="26" ry="10" fill="#2f7f4f"/>
+  <ellipse cx="62" cy="34" rx="26" ry="10" transform="rotate(38 62 34)" fill="#3ee07f"/>
+  <ellipse cx="40" cy="64" rx="26" ry="10" transform="rotate(24 40 64)" fill="#2f7f4f"/>
+  <circle cx="46" cy="46" r="7" fill="#ff4d61"/>
+  <circle cx="58" cy="52" r="7" fill="#ff4d61"/>
+  <circle cx="46" cy="58" r="7" fill="#e2405a"/>
+</svg>
 
 <div class="in">
   <div>
@@ -91,17 +104,5 @@
     </div>
   </div>
 </div>
-
-<svg class="holly" viewBox="0 0 100 100">
-  <g transform="rotate(-18 50 50)">
-    <ellipse cx="34" cy="40" rx="26" ry="10" fill="#2f7f4f"/>
-    <ellipse cx="62" cy="34" rx="26" ry="10" transform="rotate(38 62 34)" fill="#3ee07f"/>
-    <ellipse cx="40" cy="64" rx="26" ry="10" transform="rotate(24 40 64)" fill="#2f7f4f"/>
-  </g>
-  <circle cx="46" cy="46" r="7" fill="#ff4d61"/>
-  <circle cx="58" cy="52" r="7" fill="#ff4d61"/>
-  <circle cx="46" cy="58" r="7" fill="#e2405a"/>
-</svg>
-
 </body>
 </html>

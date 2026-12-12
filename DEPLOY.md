@@ -2,11 +2,15 @@ Deploy the site to Cloudflare Pages
 
 For the next agent. Read this before you touch the site.
 
-Status on Dec 11, 2026
+Status on Dec 12, 2026
 
-Deployed, and the live page matches the repo. `https://rapid-restore-security.pages.dev` serves this repo's `site/`: the headline "Someone may be watching your phone.", the phone triage at $75, the reformat and lockdown at $150 in total, and "Card, Zelle or Venmo". The live page still shows the old $100 triage and the $150 to $200 range until the next deploy.
+Deployed, and the live page matches the repo. `https://rapid-restore-security.pages.dev` serves this repo's `site/`: the headline "Someone may be watching your phone.", the phone triage at $75, the reformat and lockdown at $150 in total, and "Card, Zelle or Venmo".
 
 The owner checked the live page on Dec 11, 2026: title, phone section, `/flyer` and `/report` all good.
+
+Dec 12, 2026 deploy, from `main` at `7c43372`, deployment `d40db987`: title correct, `$75` 17 times on the home page, `$150 in total` 3 times, no `150 to 200` anywhere. The 5 `$100` hits on the home page are other jobs (office computer, paid triage for a site, blocklist cleanup, monitoring plan), not the phone. `/flyer` and `/report` return 200 after the `.html` redirect, and the flyer shows `$75` 7 times and `$150 in total` once.
+
+`CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are saved in Freebuff project secrets. The token needs Account, Cloudflare Pages, Edit. A token with no permission groups still passes the verify call and then fails the deploy.
 
 The first deploy is done. The steps below are for the next deploy. Run them after every change to `site/`.
 
@@ -28,7 +32,7 @@ Option B: Wrangler
 
     npx wrangler pages deploy site --project-name rapid-restore-security --branch main
 
-Needs `CLOUDFLARE_API_TOKEN` (Cloudflare Pages, Edit) and `CLOUDFLARE_ACCOUNT_ID`. Ask the owner to save both in Freebuff, Settings, Project settings, Secrets. Never put a token in a file or in a message.
+Needs `CLOUDFLARE_API_TOKEN` (Cloudflare Pages, Edit) and `CLOUDFLARE_ACCOUNT_ID`. Both are saved in Freebuff, Settings, Project settings, Secrets, since Dec 12, 2026. Never put a token in a file or in a message.
 
 Option C: connect the repo
 

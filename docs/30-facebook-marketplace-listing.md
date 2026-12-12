@@ -20,7 +20,7 @@ Title (pick one, 100 characters or less)
 
 Ad 1: phone first (default)
 
-> Your phone can be watched without an app you can see. A spy app can show your texts, your location and your photos, and it does not sit in your app list.
+> Is your phone hacked? Most people who find a spy app on a phone find it by accident. A spy app can show your texts, your location and your photos, and it does not sit in your app list.
 >
 > I check the phone with you on a video call. We look at what is installed, what can read your messages, and where the phone says it is. You get the findings in plain words, on the call. If we find something, I remove it with you and send a short written report.
 >

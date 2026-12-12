@@ -9,22 +9,45 @@ Members: 50,300. Public.
 Rule: one post per 30 days. The post must carry the business name, the phone and the location. No "DM for details".
 Post from your own profile, not the business page.
 
+The photo
+
+Add one photo to the post: mockups/phone-hacked-card.png
+On a phone, open https://raw.githubusercontent.com/teretzdev/rapid-restore-security/main/mockups/phone-hacked-card.png, then tap and hold the image and save it to your photos.
+It is 1080 by 1080, so it fills the frame on a phone. It carries the question "Is your phone hacked?", five signs, and your phone number.
+
+Post the photo first, then paste the text. On a phone: open the group, tap "Write something", tap Photo, pick the card, then type or paste the text below.
+Do not use a screenshot of a client phone or a client site. Do not put a client name in a post.
+
 --- copy from here ---
 
-Most people who find a spy app on a phone find it by accident.
+Is your phone hacked? Most people who find a spy app on a phone find it by accident.
 
-A monitoring app can show your texts, your location and your photos to another person. It takes five minutes to install, and it does not show in your app list. I check the phone with you on a video call and tell you what I see.
+Five signs:
 
-I also clean hacked WordPress and store sites. Rapid Restore Security, (314) 467-0696, teretz@gmail.com, O'Fallon MO. Remote anywhere in the US, on-site around St. Louis. The first question is free, and I send the price list before any work starts.
+1. The phone runs hot and the battery is dead by noon.
+2. Someone knows where you were, or repeats a message you sent to one person.
+3. The phone restarts, or installs an update, on its own.
+4. You hear an echo or a click on your own calls.
+5. Data use jumps, and you added no new app.
+
+One sign is a question. Two or more is worth a look.
+
+I check the phone with you on a video call. You hold the phone, we share the screen, and I never ask for your passcode. You get the findings in plain words on the call, and a short written report after.
+
+I also clean hacked WordPress and store sites.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, O'Fallon MO. Remote anywhere in the US, on-site around St. Louis. The first question is free, and I send the price list before any work starts.
 
 --- stop copy ---
 
 Before you press Post
 
+- The question is in the first line. Yes: "Is your phone hacked?"
 - The business name is in the text. Yes: Rapid Restore Security.
 - The phone is in the text. Yes: (314) 467-0696.
 - The town is in the text. Yes: O'Fallon MO.
 - No price and no link. Yes.
+- The photo is attached, and it shows no client phone and no client name. Yes.
 
 After it is live
 

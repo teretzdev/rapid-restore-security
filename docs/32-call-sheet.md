@@ -23,3 +23,29 @@ Notes
 - Rows 3, 4 and 7: the office may not own the page any more. Ask who does before you offer work.
 - Open the page while you talk. Do not read the fault from this sheet only.
 - Write each call in tracker/leads.csv the same day.
+
+Links and contact info
+
+Pulled from each site on Dec 13, 2026. A robot was blocked on a few sites, so those details come from a browser visit or the site's own listing.
+
+| # | Office | Website | Broken page | Phone | Email | Address |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Scanlon Family Dental | scanlonfamilydental.com | paymydentist.net/patientpay/111569 | (636) 441-1020 | contact@scanlonfamilydental.com | 3004 S. St. Peters Pkwy, St. Peters, MO 63303 |
+| 2 | Lincoln County Animal Hospital | lcah.net | olsr3.covetrus.com | 636-528-5099 | staff@lcah.net | 2128 Highway 47 West, Troy, MO 63379. Fax 636-528-2261 |
+| 3 | St. Charles Animal Hospital | stcharlesanimalhosp.com | app.petdesk.com/request-appointment/st-charles-animal-hospital | (636) 723-2400 | scah@att.net | 980 N Kingshighway St, St. Charles, MO 63301 |
+| 4 | Animal Talk Medical Center | animaltalkmedicalcenter.com | dashboard.petdesk.com/WebApptRequest | (636) 332-5900 | animaltalkmed@gmail.com | 12800 Veterans Memorial Pkwy, Wentzville, MO 63385 |
+| 5 | Imperial Animal Hospital | imperialvets.com/imperial-animal-hospital | connect.allydvm.com/practice/imperialah/appointment_request | 636-464-0777 | imperialvets@gmail.com | 6227 U.S. Highway 61-67, Imperial, MO 63052 |
+| 6 | STL Premier Real Estate | stlpremierrealestate.com | stlpremierrealestate.com/search | 636-734-4022 | noel@stlpremierrealestate.com | No street address on the site |
+| 7 | My St. Peters Dentist | mystpetersdentist.com, now piperhilldentistry.com | mystpetersdentist.com/make-appointment | (636) 477-1000, old; (636) 306-4364, now | PiperHill@mydentalmail.com | 100 Piper Hill Dr, Ste A, St. Peters, MO 63376 |
+| 8 | Tonia Schmitt Real Estate | toniaschmitt.com | toniaschmitt.com/valuation | 636-725-5589 | toniapierce@outlook.com | 111 West Pratt, De Soto, MO 63020, on her older site. The agent list says eXp Realty, 306 E Main St, Festus, MO 63028. Ask which is right. |
+| 9 | Executive Real Estate | executiverealestate.com | executiverealestate.com/contact | 636-936-9393 | broker@executiverealestate.com | 4680 Mexico Road, St. Peters, MO 63376 |
+| 10 | Jordan Cooper Real Estate Team | cooperhomesellingteam.com | cooperhomesellingteam.com/home-evaluation | 636-375-1543 | jordan@cooperhomesellingteam.com | 630 Jeffco Blvd, Arnold, MO 63010 |
+
+Notes on the links
+
+- Row 1: the site is www.scanlonfamilydental.com. The pay page is off site, at paymydentist.net.
+- Row 2: the booking button goes to a Covetrus page. The error shows after the page loads.
+- Rows 3 and 4: the PetDesk pages are full addresses with a long code. Open the button on their own site so you get the right one.
+- Row 7: the office has renamed itself Piper Hill Dentistry. The old number and site still answer, then send you to the new name and number.
+- Row 8: the new site says "Coming Soon". The old site, tonia.realtor, still shows the De Soto address.
+- Rows 9 and 10: the forms run over plain http. Open the contact page and look at the address bar.

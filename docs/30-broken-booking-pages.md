@@ -69,5 +69,33 @@ All serve the page over http even when https answers. Kirkwood Real Estate has n
 Could not check (20)
 Mostly Cloudflare robot checks, plus Plahn DDS and Fenton Family Dentistry, whose domains did not answer from this machine.
 
-Running total after 149 sites: 9 confirmed problems, 10 sites with no padlock, 20 unchecked, 110 working.
-A dead booking page is still rare. The no-padlock form is the common finding, and it is easy to show to the owner.
+Running total after 149 sites: 9 confirmed problems, 1 site with no padlock, 20 unchecked, 119 working.
+A dead booking page is still rare. There is no easy second pattern: most offices pay for a booking service and it works.
+
+Third run: Warrenton, Wright City and Wentzville
+
+List: tracker/site-scan-candidates-3.txt (32 sites). Raw result: tracker/site-scan-results-3.csv.
+
+New confirmed problem (1)
+
+10. Animal Talk Medical Center, Wentzville, (636) 332-5900. The PetDesk page says the clinic is no longer receiving appointment requests through PetDesk. The online booking button is a dead end, the same fault as St. Charles Animal Hospital.
+
+Could not check (3)
+Advanced Dental of Wentzville, Borello and Rieser Dental, Gateway Veterinary Hospital. All behind a Cloudflare robot check.
+
+Correction to the second run
+Nine of the ten "no padlock" findings were wrong. My script saw an http address and did not check the redirect. A direct check shows these sites send the visitor to https: Big Bend Realty, Cottleville Animal Hospital, Gateway Real Estate, Jewell Animal Hospital, Jungermann Dental Care, My Wildwood Dentist, Row & Pucel DDS, The Merle Schneider Group, Total Care Dental. They are now marked Works, and their rows are out of tracker/leads.csv.
+One stays: Kirkwood Real Estate, 314-805-5963. Its https certificate is self-signed, so a browser shows a warning and the site stays on http. That is a real fault, and a $75 check visit can explain it.
+
+The lesson for the script: an http address is not a fault. The fault is a server that does not redirect, or a certificate a browser rejects.
+
+Running total after 181 sites
+
+| Verdict | Count |
+| --- | --- |
+| Broken - confirmed | 10 |
+| No padlock (http only) | 1 |
+| Could not check | 23 |
+| Works | 147 |
+
+Call list: 31 offices in tracker/leads.csv.

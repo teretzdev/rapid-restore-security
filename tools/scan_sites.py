@@ -162,7 +162,9 @@ def check(home, page):
 
 
 def main():
-    rows = list(csv.DictReader(open("tracker/site-scan-candidates.csv", newline="")))
+    src = sys.argv[1] if len(sys.argv) > 1 else "tracker/site-scan-candidates.csv"
+    dst = sys.argv[2] if len(sys.argv) > 2 else "tracker/site-scan-results.csv"
+    rows = list(csv.DictReader(open(src, newline="")))
     out_rows = []
     for i, r in enumerate(rows, 1):
         flags, detail, home_r = check(r["homepage"].strip(), (r.get("online_page") or "").strip())
@@ -184,11 +186,11 @@ def main():
             print("     " + line["detail"][:160])
         sys.stdout.flush()
 
-    with open("tracker/site-scan-results.csv", "w", newline="") as f:
+    with open(dst, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(out_rows[0].keys()))
         w.writeheader()
         w.writerows(out_rows)
-    print("\nwrote tracker/site-scan-results.csv with %d rows" % len(out_rows))
+    print("\nwrote %s with %d rows" % (dst, len(out_rows)))
 
 
 if __name__ == "__main__":

@@ -1,4 +1,5 @@
 Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Checked how
+3,Animal Talk Medical Center,vet,Wentzville,(636) 332-5900,https://animaltalkmedicalcenter.com/,https://dashboard.petdesk.com/WebApptRequest/?placeGUID=875979ae-cd23-4a1d-9231-8aa076ed6cc4,Broken - confirmed,PetDesk page says the clinic is no longer receiving appointment requests through PetDesk.,browser
 1,Executive Real Estate,real estate,St. Peters,636-936-9393,http://executiverealestate.com/,http://executiverealestate.com/contact,Broken - confirmed,"contact page is plain http, form action /contact, no padlock",browser
 2,Imperial Animal Hospital,vet,Imperial,636-464-0777,https://imperialvets.com/imperial-animal-hospital,https://connect.allydvm.com/practice/imperialah/appointment_request,Broken - confirmed,"Home page carries 16 injected links to casino, crypto and foreign sites.",browser
 1,Jordan Cooper Real Estate Team,real estate,Arnold,636-375-1543,http://cooperhomesellingteam.com/,http://cooperhomesellingteam.com/home-evaluation,Broken - confirmed,"whole site is plain http, home evaluation form sends name, address, phone with no padlock",browser
@@ -8,25 +9,19 @@ Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Ch
 2,Scanlon Family Dental,dental,St. Peters,(636) 441-1020,https://scanlonfamilydental.com/,https://paymydentist.net/patientpay/111569,Broken - confirmed,Pay page says: Something Went Wrong! Please contact your dental office for assistance.,browser
 1,St. Charles Animal Hospital,vet,St. Charles,(636) 723-2400,https://www.stcharlesanimalhosp.com/,https://app.petdesk.com/request-appointment/st-charles-animal-hospital?placeGUID=3b4a1934-2a17-4fba-afda-bf1f88bea409,Broken - confirmed,"PetDesk page says the clinic no longer takes requests through PetDesk, online booking is a dead end",browser
 1,Tonia Schmitt Real Estate,real estate,De Soto,636-725-5589,https://toniaschmitt.com/,https://toniaschmitt.com/valuation,Broken - confirmed,"every page returns 503 Coming Soon, site not live",browser
-2,Big Bend Realty,real estate,Webster Groves,(314) 657-0947,http://bigbendrealtyllc.com/,http://bigbendrealtyllc.com/contact-us,No padlock (http only),"Site is served over http. https also answers, but the page does not use it.",script
-2,Cottleville Animal Hospital,vet,Cottleville,636-317-1277,http://cottlevilleanimalhospital.com/,http://cottlevilleanimalhospital.com/book-online/,No padlock (http only),"Site is served over http. https also answers, but the page does not use it.",script
-2,Gateway Real Estate,real estate,Crystal City,636-614-0433,https://mygatewayhomes.com/,http://festus.mygatewayhomes.com/,No padlock (http only),"Site is served over http. https also answers, but the page does not use it.",script
-2,Jewell Animal Hospital,vet,St. Louis,(314) 351-4700,http://www.jewellanimalhospitalstl.com/,http://jewellanimalhospitalstl.com/request-services/,No padlock (http only),"Site is served over http. https also answers, but the page does not use it.",script
-2,Jungermann Dental Care,dental,St. Peters,(636) 928-4441,http://jungermanndentalcare.com/,http://jungermanndentalcare.com/make-appointment,No padlock (http only),"Site is served over http. https also answers, but the page does not use it.",script
-2,Kirkwood Real Estate,real estate,Kirkwood,314-805-5963,http://kirkwoodrealestate.net/,http://kirkwoodrealestate.net/search-mls/,No padlock (http only),No https at all. The whole site is http.,script
-2,My Wildwood Dentist,dental,Wildwood,(636) 273-9258,http://mywildwooddentist.com/,http://mywildwooddentist.com/make-appointment,No padlock (http only),"Site is served over http only, no padlock on the appointment page.",script
-2,Row & Pucel DDS,dental,Chesterfield,(636) 391-1911,http://www.rowpuceldental.com/,http://rowpuceldental.com/appointment_request.html,No padlock (http only),"Site is served over http. https also answers, but the page does not use it.",script
-2,The Merle Schneider Group,real estate,St. Charles,314-422-8040,http://merleschneider.com/,http://merleschneider.com/valuation-form,No padlock (http only),"Site is served over http. https also answers, but the page does not use it.",script
-2,Total Care Dental,dental,Bridgeton,(314) 739-3300,http://mytotalcaredental.com/,http://mytotalcaredental.com/make-appointment,No padlock (http only),"Site is served over http. https also answers, but the page does not use it.",script
+2,Kirkwood Real Estate,real estate,Kirkwood,314-805-5963,http://kirkwoodrealestate.net/,http://kirkwoodrealestate.net/search-mls/,No padlock (http only),"Self-signed certificate. https shows a browser warning, so the site runs on http only.",browser
+3,Advanced Dental of Wentzville,dental,Wentzville,(636) 327-5188,https://wentzvillefamilydentist.com/,https://wentzvillefamilydentist.com/patient-information/pay-my-bill/,Could not check,Cloudflare bot check; open it in your own browser.,browser
 2,Animal Clinic of Clayton,vet,Clayton,(314) 863-2400,http://animalclinicofclayton.com/,,Could not check,home returns 403,script
 2,Back on Track Veterinary Hospital,vet,O'Fallon,(636) 477-6740,https://backontrackvet.com/,http://appointments.petdesk.com/?placeGUID=2a39fb47-4447-42ff-881c-f13a0cdfd206,Could not check,PetDesk page loads but shows no form.,browser
 2,Big Bend Veterinary Clinic,vet,Richmond Heights,(314) 781-6121,http://bigbendvet.com/,,Could not check,home returns 403,script
+3,Borello and Rieser Dental,dental,Wentzville,(636) 332-2044,http://borellorieserdental.com/,https://borellorieserdental.com/appointment,Could not check,Cloudflare bot check; open it in your own browser.,browser
 2,Clayton Road Veterinary Hospital,vet,Chesterfield,(636) 394-7501,https://claytonroad.vet/,https://claytonroadvethospital.vetsfirstchoice.com/,Could not check,Home loads; the pharmacy page sits behind Cloudflare.,browser
 2,De Soto Veterinary Hospital,vet,De Soto,(636) 586-3572,https://desotovet.net/,,Could not check,Connection closed from this machine.,browser
 2,Des Peres Family Dentistry,dental,Des Peres,(314) 394-0540,https://desperesfamilydentistry.com/,,Could not check,Cloudflare bot check; open it in your own browser.,browser
 1,Fallert Dental,dental,St. Louis,314-842-3333,https://fallertdental.com/,https://fallertdental.com/appointment,Could not check,Cloudflare bot check on both pages; open it in your own browser,script
 2,Fenton Family Dentistry,dental,Fenton,(636) 326-7633,https://www.fenton-familydentistry.com/,https://pay.balancecollect.com/m/fentonfd,Could not check,The domain did not answer from this machine.,browser
 1,Festus Smile Center,dental,Festus,636-937-6565,https://www.festussmilecenter.com/,https://festussmilecenter.com/contact-us/request-appointment/,Could not check,Cloudflare bot check on both pages; open it in your own browser,script
+3,Gateway Veterinary Hospital,vet,Wentzville,636-639-6888,https://gatewayveterinary.net/,https://gatewayveterinary.net/appointment,Could not check,Cloudflare bot check; open it in your own browser.,browser
 2,Hillside Animal Hospital,vet,St. Louis,(314) 645-2141,https://www.hillsideanimalhospital.net/,https://hillsideanimalhospital.covetruspharmacy.com/,Could not check,Home loads; the pharmacy page sits behind Cloudflare.,browser
 2,Kehrs Mill Veterinary Care,vet,Ballwin,(636) 204-5229,https://www.kehrsmillvetcare.com/,https://kehrsmillvetcare.greatpetrx.com/,Could not check,Home loads; the pharmacy page sits behind Cloudflare.,browser
 2,L.K. Wood Realty Services,real estate,Affton,314-849-6300,http://lkwood.com/,,Could not check,home returns 522,script
@@ -38,6 +33,7 @@ Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Ch
 1,STL Mid-County Dental,dental,Creve Coeur,314-720-6600,https://stlouismidcountydental.com/,https://stlouismidcountydental.com/schedule-online/,Could not check,Cloudflare bot check on both pages; open it in your own browser,script
 2,The Pet Vet,vet,Troy,(636) 255-9422,https://thepetvettroy.com/,https://petportal.vet/the-pet-vet,Could not check,Cloudflare bot check on the bare domain.,browser
 2,Veterinary Care Center,vet,Chesterfield,(636) 537-9960,https://vetcarechesterfield.com/,https://vetcarechesterfield.com/appointment,Could not check,Cloudflare bot check; open it in your own browser.,browser
+3,Accent Dental of Wentzville,dental,Wentzville,(636) 856-1111,https://accentdentalwentzville.com/,https://book.modento.io/accent-dental-of-wentzville,Works,Modento booking page loads with the form.,browser
 2,ActOn Dentistry,dental,Wentzville,(636) 327-5600,https://actondentistry.com/,https://actondentistry.com/contact/,Works,Home and online page answered 200 with a form.,script
 2,Affton Veterinary Clinic,vet,Affton,(314) 352-8600,https://afftonvet.com/,https://shop.afftonvet.com/pet/,Works,Online store page loads.,browser
 1,Alexander Realty,real estate,St. Charles,636-669-1717,https://www.alexrlty.com/,https://www.alexrlty.com/contact-us,Works,Home and online page answered 200 with a form.,script
@@ -49,9 +45,14 @@ Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Ch
 1,Arch Animal Hospital West,vet,St. Peters,636-240-7646,https://archanimalhospitalwest.com/,https://petportal.vet/arch-animal-hospital-west,Works,pet portal page loads,browser
 2,Arch Dentistry,dental,Hazelwood,(314) 764-5312,https://www.archdentistry.com/,,Works,Home and online page answered 200 with a form.,script
 1,Bahn Realty,real estate,St. Louis,314-849-5858,https://bahnrealty.com/,https://bahnrealty.com/contact/,Works,Home and online page answered 200 with a form.,script
+3,Bankhead Orthodontics,ortho,Warrenton,(636) 456-3770,https://bankheadortho.com/warrenton-orthodontics,https://bankheadortho.com/free-consult/,Works,Home and online page answered 200 with a form.,script
 2,Barrett Station Veterinary Clinic,vet,Ballwin,(314) 822-2882,https://www.barrettstationvet.com/,https://portal.chckup.app/book/barrett-station-veterinary-clinic,Works,Chckup booking page loads.,browser
+3,Beacon Endodontics,dental,Wentzville,636-487-0122,https://beaconrootcanal.com/,https://beaconrootcanal.com/contact,Works,Home and online page answered 200 with a form.,script
+3,Bear Creek Animal Hospital,vet,Wentzville,636-538-6050,https://wentzvilleanimalhospital.com/,https://wentzvilleanimalhospital.com/wentzville-mo-veterinary-appointment/,Works,Booking page loads with the booking widget.,browser
 2,Bethany DeMaggio Realtor,real estate,Webster Groves,(314) 681-7447,https://bethanydemaggio.com/,,Works,Home page loads with a form.,browser
+2,Big Bend Realty,real estate,Webster Groves,(314) 657-0947,http://bigbendrealtyllc.com/,http://bigbendrealtyllc.com/contact-us,Works,Server sends http to https (301). My first flag was wrong.,script
 2,Blondin Real Estate,real estate,Wentzville,636-398-5770,https://blondinrealestate.com/,https://blondinrealestate.com/contact,Works,Home and online page answered 200 with a form.,script
+3,Brady Dental,dental,Warrenton,636-456-8663,https://bradydentaldds.com/,,Works,Home and online page answered 200 with a form.,script
 1,Bryan Road Animal Hospital,vet,O'Fallon,(636) 272-3900,https://bryanroadvets.com/,https://app.vello.idexx.com/book/BryanRoadAnimal,Works,Home and online page answered 200 with a form.,script
 2,Butler Dental,dental,Webster Groves,(314) 961-6406,https://www.butlerdentalstl.com/,https://butlerdentalstl.com/appointment/,Works,Home and online page answered 200 with a form.,script
 1,C4 Realty,real estate,House Springs,636-543-5943,https://c4realty.com/,https://c4realty.com/search-homes,Works,Home and online page answered 200 with a form.,script
@@ -64,9 +65,12 @@ Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Ch
 2,City Paws Veterinary Clinic,vet,St. Louis,(314) 644-0404,https://www.citypawsvet.com/,https://citypawsvet.com/?ottoWidgetOpen=true&ottoWidgetSelectRequestType=RequestAppointment,Works,Home and online page answered 200 with a form.,script
 2,Clarkson-Wilson Veterinary Clinic,vet,Chesterfield,(636) 530-1808,https://clarksonwilsonvet.com/,https://clarksonwilsonveterinaryclinic.ourvet.com/pet/,Works,Home and online page answered 200 with a form.,script
 2,Confident Smiles & Implants,dental,O'Fallon,(636) 447-6060,https://confidentsmilesandimplants.com/,https://book.modento.io/confident-smiles-implants-mo,Works,Modento booking page loads.,browser
+2,Cottleville Animal Hospital,vet,Cottleville,636-317-1277,http://cottlevilleanimalhospital.com/,http://cottlevilleanimalhospital.com/book-online/,Works,Server sends http to https (302). My first flag was wrong.,script
 2,Cottleville Smiles,dental,Cottleville,(636) 928-4090,http://www.cottlevillesmiles.com/,https://book.modento.io/c/ca0e38af9ac740b9a14bce3c419ac9b9/csbookonline,Works,Site moved to Good Company Dental; Modento booking loads.,browser
+3,Country Tyme Realty,real estate,Warrenton,636-384-7355,https://countrytymerealty.com/,https://countrytymerealty.com/contact,Works,Home and online page answered 200 with a form.,script
 2,Crews Dental,dental,Webster Groves,(314) 961-3244,https://www.crewsdental.com/,,Works,Home and online page answered 200 with a form.,script
 2,Cribbin Realty,real estate,O'Fallon,314-954-6500,https://cribbinrealty.com/,https://cribbinrealty.com/contact/,Works,Home and online page answered 200 with a form.,script
+3,Crossroads Veterinary Hospital,vet,Wentzville,636-828-4673,https://www.crossroads-vet.com/,https://www.crossroads-vet.com/,Works,Home and online page answered 200 with a form.,script
 1,Dalin Dental Associates,dental,Creve Coeur,(314) 567-3555,https://dalindental.com/,https://dalindental.com/appointment/,Works,"browser 200, appointment form with 26 fields",browser
 2,Dardenne Dental Arts,dental,O'Fallon,(636) 978-4848,https://www.dardennedentalarts.com/,https://dardennedentalarts.com/request-appointment/,Works,"Loaded in a browser, request page has a form.",browser
 2,Demko Orthodontics,ortho,Chesterfield,314-576-4955,https://demkosmiles.com/,https://demkosmiles.com/online-payments,Works,Page loads; pay buttons go to lq-pay.net.,browser
@@ -84,7 +88,9 @@ Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Ch
 2,Florissant Animal Hospital,vet,Florissant,(314) 921-0500,http://floah.com/,https://shop.florissantanimalhospital.com/,Works,Home and online page answered 200 with a form.,script
 2,Florissant Dental Services,dental,Florissant,(314) 831-8500,https://florissantdentalservices.com/,https://florissantdentalservices.com/contact/,Works,Home and online page answered 200 with a form.,script
 2,GFW Properties LLC,real estate,Ballwin,636-686-0569,https://gfwproperties.com/,,Works,Home page loads.,browser
+2,Gateway Real Estate,real estate,Crystal City,636-614-0433,https://mygatewayhomes.com/,http://festus.mygatewayhomes.com/,Works,Server sends http to https (301). My first flag was wrong.,script
 2,Gateway Realty Group,real estate,O'Fallon,636-626-0753,https://livingstlouismo.com/,https://livingstlouismo.com/contact/,Works,Home and online page answered 200 with a form.,script
+3,Gentle Dentist Warrenton,dental,Warrenton,(636) 377-2120,https://visitgentledentist.com/locations/warrenton,https://visitgentledentist.com/schedule/,Works,Home and online page answered 200 with a form.,script
 2,Gold Bell Real Estate,real estate,Foristell,636-614-8693,https://goldbellre.com/,https://goldbellre.com/contact,Works,Home and online page answered 200 with a form.,script
 1,Grantview Animal Hospital,vet,St. Louis,(314) 842-0403,https://grantviewah.com/,https://grantviewah.com/make-an-appointment-2/,Works,Home and online page answered 200 with a form.,script
 1,Hampton Animal Hospital,vet,St. Louis,(314) 647-8818,https://www.hamptonanimalhospital.com/,,Works,Home and online page answered 200 with a form.,script
@@ -96,28 +102,41 @@ Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Ch
 1,Helmkamp Orthodontics,ortho,Manchester,(314) 849-9800,http://pickhelmortho.com/,http://pickhelmortho.com/schedule-online,Works,"old domain 301s to https://www.helmkamportho.com, Ortho2 booking loads",browser
 1,Heritage Veterinary Hospital,vet,Creve Coeur,(314) 878-8454,https://heritageveterinary.com/,https://heritageveterinary.com/appointment,Works,Home and online page answered 200 with a form.,script
 2,Hilbert Nation Realty,real estate,Ballwin,(314) 481-7355,http://hilbertnationrealty.com/,,Works,Google Sites page loads.,browser
+3,Humphrey Orthodontics,ortho,Wentzville,(636) 332-5550,https://humphreyorthodontics.com/,https://humphreyorthodontics.com/free-exam,Works,Home and online page answered 200 with a form.,script
 1,Jane Otto Family Dentistry,dental,St. Louis,(314) 842-2442,https://ottodentistry.com/,https://ottodentistry.com/book-appointment/,Works,Home and online page answered 200 with a form.,script
 2,Jefferson Animal Hospital,vet,St. Louis,(314) 772-4438,https://jeffersonanimalhospital-stl.com/,https://jeffersonanimalhospital-stl.com/request-an-appointment,Works,Home and online page answered 200 with a form.,script
+2,Jewell Animal Hospital,vet,St. Louis,(314) 351-4700,http://www.jewellanimalhospitalstl.com/,http://jewellanimalhospitalstl.com/request-services/,Works,Server sends http to https (301). My first flag was wrong.,script
+3,John Meier Realty,real estate,Warrenton,636-242-5365,http://johnmeiersells.com/,http://johnmeiersells.com/listings,Works,Home and listings load. Server sends http to https (308).,browser
 2,Jones Animal Health Clinic,vet,Crystal City,(636) 937-9000,https://jonesanimalclinic.com/,https://jonesanimalclinic.com/book-an-appointment/,Works,Booking page loads with the widget.,browser
 2,Junction Orthodontics,ortho,Kirkwood,(314) 821-1101,https://www.junctionortho.com/,,Works,Home and online page answered 200 with a form.,script
+2,Jungermann Dental Care,dental,St. Peters,(636) 928-4441,http://jungermanndentalcare.com/,http://jungermanndentalcare.com/make-appointment,Works,Server sends http to https (301). My first flag was wrong.,script
 2,Kersting Veterinary Hospital,vet,Chesterfield,(314) 469-6661,https://kerstingveterinaryhospital.com/,https://kerstingveterinaryhospital.com/book-now,Works,Book now page loads with the booking widget.,browser
 2,Key Cornerstone Realty,real estate,St. Peters,636-447-8661,https://keycornerstonerealty.com/st-peters-mo-real-estate,https://keycornerstonerealty.com/contact-form/,Works,"Home loads; the contact page is /contact, so the URLs I was given were stale.",browser
 1,Kingsbury Animal Hospital,vet,St. Louis,(314) 721-6251,https://kah.com/,https://portal.chckup.app/book/kingsbury-animal-hospital?id=f670cf1c-d286-4a2d-bbd7-87fe9309d47e,Works,Chckup booking loads with Stripe,browser
 2,Kirkwood Animal Hospital,vet,Kirkwood,(314) 965-2660,https://kirkwoodvets.com/,https://app.petdesk.com/request-appointment/kirkwood-animal-hospital?placeGUID=6b184801-50e0-4217-ae26-d5b8fcd6135e,Works,Home and online page answered 200 with a form.,script
 2,Kling Orthodontics,ortho,Florissant,(314) 837-5787,https://www.klingorthodontics.com/,,Works,Home and online page answered 200 with a form.,script
 2,Koda Realty,real estate,St. Peters,636-378-7093,https://www.kodastl.com/,https://search.kodastl.com/search,Works,Home and search page load.,browser
+3,Laser Comfort Dentistry,dental,Warrenton,(636) 456-2454,https://www.pazdental.com/,https://weavebillpay.com/4a978f4d,Works,Home and online page answered 200 with a form.,script
+3,Legend Realty,real estate,Wentzville,636-856-0212,https://www.legendrealtystl.com/,,Works,Home and online page answered 200 with a form.,script
 1,Lemay Family Dentistry,dental,St. Louis,(314) 638-2121,https://lemaydentistry.com/,https://lemaydentistry.com/pay-bill-online,Works,pay page links to pay.balancecollect.com; http item is one old image,browser
 1,Leo Lawrence Realty,real estate,O'Fallon,314-503-3871,https://leolawrence.com/,,Works,Home and online page answered 200 with a form.,script
 2,Licata Dental,dental,Chesterfield,(636) 532-2101,https://licatadental.com/,https://leadsmanagementweb.revenuewell.com/f3890e62-4bd2-47e0-b0eb-b221bc8bf018?Location=1,Works,RevenueWell request form loads with 3 steps.,browser
 2,Lindbergh Dental,dental,Florissant,(314) 408-8390,https://lindberghdental.com/,https://lindberghdental.com/appointment/,Works,Appointment page loads with 30 fields.,browser
+3,Lisa Peabody Homes,real estate,Wentzville,314-606-6202,https://lisapeabodyhomes.com/,https://lisapeabodyhomes.com/home-valuation,Works,Home and online page answered 200 with a form.,script
+3,Main St. Real Estate,real estate,Warrenton,636-456-1111,https://mainstre.com/,https://mainstre.com/contact,Works,Home and online page answered 200 with a form.,script
 2,Mary Vann Realtor,real estate,Kirkwood,(314) 574-3030,https://maryvann.com/,https://maryvann.com/contact,Works,Home and online page answered 200 with a form.,script
 2,MetroVet St. Louis,vet,Clayton,(314) 794-6800,https://metrovetstl.com/,https://metrovetstl.com/prescription-refills-form/,Works,Refill form loads with 55 fields.,browser
 2,Michael F. Grasso DDS,dental,Chesterfield,(636) 777-7700,https://mfgrassodds.com/,,Works,"Loaded in a browser, 403 was bot blocking.",browser
+3,Mid-Rivers Equine Centre,vet,Wentzville,(636) 332-5373,https://www.midriversequine.com/,https://midriversequine.com/patient-forms/request-an-appointment/,Works,Request page loads with 53 fields.,browser
+3,Midwest Oral and Maxillofacial Surgery,oral surgery,Wentzville,(636) 332-5524,https://midwestomfs.com/locations/wentzville-office,,Works,Home and online page answered 200 with a form.,script
 2,Mike Fisher & Associates Realty,real estate,St. Charles,314-518-0806,https://www.mikefisher.us/,https://mikefisher.us/listings,Works,"Loaded in a browser, listings page works.",browser
 2,Monticello Dental Care,dental,Weldon Spring,(636) 300-4280,https://monticellodental.com/,https://monticellodental.com/contact,Works,Home and online page answered 200 with a form.,script
+3,My Crossroads Dentist,dental,Wentzville,(636) 639-1720,http://mycrossroadsdentist.com/,http://mycrossroadsdentist.com/make-appointment,Works,"Booking form loads. Server sends http to https, so my http flag was wrong.",browser
+2,My Wildwood Dentist,dental,Wildwood,(636) 273-9258,http://mywildwooddentist.com/,http://mywildwooddentist.com/make-appointment,Works,Server sends http to https (301). My first flag was wrong.,script
 1,NextDoor Realty,real estate,St. Louis,314-930-9991,https://nextdoorstl.com/,https://nextdoorstl.com/contact,Works,Home and online page answered 200 with a form.,script
 1,Normandy Animal Hospital & Urgent Care,vet,St. Louis,(314) 383-4677,https://normandyvet.com/,https://petportal.vet/normandy,Works,"pet portal page loads, site behind Cloudflare",browser
 1,Oakville Dental Care,dental,St. Louis,314-487-0333,https://oakdc.com/,https://oakdc.com/for-patient/patient-forms/,Works,patient form link goes to RevenueWell portal,browser
+3,Oehler Dental,dental,Wentzville,636-327-8989,https://oehlerdental.com/,https://oehlerdental.com/contact-us/,Works,Home and online page answered 200 with a form.,script
 1,Parkside Dentistry (Dr. Danielle Wolfe),dental,St. Charles,636-689-0540,https://stcharlesfamilydentist.com/,https://stcharlesfamilydentist.com/request-appointment/,Works,"browser 200, request form with 25 fields",browser
 2,Parkway Family Dental Care,dental,Wentzville,(636) 327-6880,https://parkwayfamilydentalcare.com/,https://parkwayfamilydentalcare.com/contact-us/,Works,"Loaded in a browser, contact form works.",browser
 1,Patriot Realtors,real estate,St. Louis,314-520-5386,https://www.patriot-realtors.com/,,Works,Home and online page answered 200 with a form.,script
@@ -125,10 +144,14 @@ Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Ch
 2,Pet Pals Animal Hospital,vet,St. Peters,(636) 278-7257,https://petpalsanimalhospital.com/,https://petpalsanimalhospital.com/saint-peters-mo-vet-appointment/,Works,Booking page loads with 27 fields.,browser
 1,Pine Lawn Dental,dental,St. Louis,(314) 382-2000,https://pinelawndental.com/,https://onlineappointment.carestack.com/?dn=pld,Works,Carestack booking loads,browser
 1,Powerhaus Realty,real estate,St. Louis,314-843-5959,https://www.powerhausrealty.com/,https://powerhausrealty.com/quick-search,Works,"http items are two Trulia badge images, no form",browser
+3,Premier Dental Partners Wentzville,dental,Wentzville,(636) 445-3770,https://pdpwentzville.com/,https://pdpwentzville.com/make-appointment,Works,Home and online page answered 200 with a form.,script
+3,Premier Pet Care,vet,Wentzville,636-322-4052,https://ppcvet.com/,,Works,Home and online page answered 200 with a form.,script
 2,Pristine Dental and Orthodontics,dental,St. Ann,(314) 427-7400,https://pdgcare.com/dentist-in-st-ann-mo,https://onlineappointment.carestack.com/?dn=pdo&ln=30085,Works,Carestack booking loads.,browser
 1,R-L Properties,real estate,St. Louis,314-721-6004,https://r-lproperties.com/,https://r-lproperties.com/pay-application-fee.html,Works,fee page links to a Square payment link,browser
 2,Rebecca Darland Pet Clinic,vet,Festus,(636) 937-2546,https://www.rebeccadarlandpetclinic.com/,https://darlandpetclinic.vetsfirstchoice.com/,Works,Pharmacy page loads.,browser
+3,Rick and Tracy Ellis Real Estate Team,real estate,Wentzville,636-299-3702,https://www.tracyellis.com/,https://www.tracyellis.com/search/,Works,Home and online page answered 200 with a form.,script
 2,Ries Orthodontics,ortho,Ellisville,(636) 230-6100,https://riesortho.com/,https://edgebooking.ortho2.com/search?catalog=18fbf8b0-a217-4fb9-8b64-808895486d9f&code=oyvdrv,Works,Home and online page answered 200 with a form.,script
+2,Row & Pucel DDS,dental,Chesterfield,(636) 391-1911,http://www.rowpuceldental.com/,http://rowpuceldental.com/appointment_request.html,Works,Server sends http to https (301). My first flag was wrong.,script
 1,Sheldon Dental Group,dental,St. Louis,(314) 991-0103,https://sheldondentalgroup.com/,https://sheldondentalgroup.com/appointment-request/,Works,Home and online page answered 200 with a form.,script
 2,SmileWell Dental,dental,Affton,(314) 849-1998,https://www.smilewellstl.com/,https://smilewellstl.com/schedule-appointment/,Works,Home and online page answered 200 with a form.,script
 1,St. Louis Cat Clinic,vet,St. Louis,314-832-2287,https://stlouiscatclinic.com/,https://stlouiscatclinic.com/book-now/,Works,Vetstoria booking widget loads,browser
@@ -137,14 +160,23 @@ Batch,Name,Kind,Town,Phone,Website,Booking or payment page,Verdict,What I saw,Ch
 2,Sunset Realty Co.,real estate,Hillsboro,636-797-2700,https://sunsetrealtyco.com/,https://sunsetrealtyco.com/contact1.html,Works,"Page loads. The contact page is text only, no form.",browser
 2,Sunset Tower Family & Implant Dentistry,dental,Sunset Hills,(314) 849-5600,https://sunset-tower.com/,https://sunset-tower.com/contact-us/,Works,"Loaded in a browser, contact form works.",browser
 2,Susan Brewer Service First Real Estate,real estate,Cottleville,636-936-8600,https://service1sthomes.com/,https://service1sthomes.com/contact/,Works,Contact page loads with 25 fields.,browser
+2,The Merle Schneider Group,real estate,St. Charles,314-422-8040,http://merleschneider.com/,http://merleschneider.com/valuation-form,Works,Server sends http to https (301). My first flag was wrong.,script
 2,The Otto Group,real estate,Ballwin,(314) 816-6885,https://theottogrp.com/,,Works,Home page loads.,browser
 2,The Smile Company,dental,Maryland Heights,(314) 254-4000,https://smilecodental.com/,https://patientviewer.com/?RSID=36373932&CID=30&C=1256,Works,Home and online page answered 200 with a form.,script
+2,Total Care Dental,dental,Bridgeton,(314) 739-3300,http://mytotalcaredental.com/,http://mytotalcaredental.com/make-appointment,Works,Server sends http to https (301). My first flag was wrong.,script
+3,Veterinary Orthopedic Surgery Center,vet,Wentzville,(636) 538-1450,https://orthocenter.vet/,https://orthocenter.vet/contact/,Works,Home and contact page load with a form. The coming soon text was a false alarm.,browser
 2,Vogel Team Realty,real estate,Oakville,(314) 805-7854,https://www.stlhomes.org/,https://stlhomes.org/contact,Works,Home and online page answered 200 with a form.,script
 1,Walton Real Estate Group,real estate,St. Charles,636-202-4265,https://waltonrealestategroup.com/,,Works,Home and online page answered 200 with a form.,script
+3,Warrenton Family Dental Care,dental,Warrenton,(636) 456-4746,https://warrentonfamilydentalcare.com/,,Works,Home and online page answered 200 with a form.,script
+3,Warrenton Family Dentistry,dental,Warrenton,636-377-1233,https://warrentonfamilydentist.com/,https://warrentonfamilydentist.com/online-bill-pay,Works,Site loads fast. The Pay Now button is the site builder's checkout button; I did not open the checkout.,browser
 2,Watson Road Veterinary Clinic,vet,St. Louis,(314) 644-1544,https://www.watsonrdvet.com/,https://watsonrdvet.covetruspharmacy.com/,Works,Pharmacy page loads.,browser
+3,Wentzville Endodontics,dental,Wentzville,(636) 327-7177,https://wentzvilleendo.com/,https://patportal.net/WentzvilleEndo,Works,Home and online page answered 200 with a form.,script
+3,Wentzville Veterinary Clinic,vet,Wentzville,636-327-6488,https://troyandwentzvillevet.com/,https://troyandwentzvillevet.com/book-now/,Works,Book now page loads with the booking widget.,browser
 2,Westbound Real Estate,real estate,Foristell,636-456-5922,https://www.westboundrealestate.com/,https://westboundrealestate.com/homes-for-sale/,Works,Homes for sale page loads.,browser
+3,Westplex Real Estate,real estate,Warrenton,636-456-2669,http://www.westplexre.com/,http://www.westplexre.com/fine/real/estate/marketeval,Works,Home and valuation pages load. Server sends http to https.,browser
 1,Whittier Realty Group,real estate,Chesterfield,314-757-1522,https://www.whittierrealtygroup.com/,https://www.whittierrealtygroup.com/contact?type=valuation,Works,Home and online page answered 200 with a form.,script
 2,Wolfe Realty,real estate,St. Charles,314-753-9800,https://wolferealtystl.com/,https://wolferealtystl.com/ContactMeInformation,Works,Home and online page answered 200 with a form.,script
+3,Wright City Dental,dental,Wright City,(636) 201-1221,https://wrightcitydental.com/,https://wrightcitydental.com/contact/appointment-request/,Works,Home and online page answered 200 with a form.,script
 2,Wright City and Warrenton Veterinary Clinics,vet,Wright City,(636) 745-3377,https://wrightcityvetclinic.com/,https://wrightcityvet.ourvet.com/pet/,Works,Loaded in a browser; pharmacy page loads.,browser
 2,Yorkshire Animal Hospital,vet,Webster Groves,(314) 843-2394,https://yorkshireanimalhospital.com/,https://app.petdesk.com/sign-up/yorkshire-animal-hospital/a8a6e25a-d363-4491-a8e9-eecc3424c85c,Works,PetDesk sign-up page loads.,browser
 2,Zieba Family Dentistry,dental,Ellisville,(636) 391-6030,https://www.ziebafamilydentistry.com/,https://ziebafamilydentistry.com/contact-us/,Works,Home and online page answered 200 with a form.,script

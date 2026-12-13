@@ -21,16 +21,16 @@ b2 = {
  "Imperial Animal Hospital": (BROKEN, "Home page carries 16 injected links to casino, crypto and foreign sites.", "browser"),
  "STL Premier Real Estate": (BROKEN, "The Search link in the menu goes to a 404 page.", "browser"),
  "My St. Peters Dentist": (BROKEN, "Old domain now redirects to Piper Hill Dentistry; the old appointment link is dead.", "browser"),
- "Row & Pucel DDS": (HTTP, "Site is served over http. https also answers, but the page does not use it.", "script"),
- "My Wildwood Dentist": (HTTP, "Site is served over http only, no padlock on the appointment page.", "script"),
- "Jungermann Dental Care": (HTTP, "Site is served over http. https also answers, but the page does not use it.", "script"),
- "Total Care Dental": (HTTP, "Site is served over http. https also answers, but the page does not use it.", "script"),
- "Jewell Animal Hospital": (HTTP, "Site is served over http. https also answers, but the page does not use it.", "script"),
- "Cottleville Animal Hospital": (HTTP, "Site is served over http. https also answers, but the page does not use it.", "script"),
- "The Merle Schneider Group": (HTTP, "Site is served over http. https also answers, but the page does not use it.", "script"),
- "Kirkwood Real Estate": (HTTP, "No https at all. The whole site is http.", "script"),
- "Gateway Real Estate": (HTTP, "Site is served over http. https also answers, but the page does not use it.", "script"),
- "Big Bend Realty": (HTTP, "Site is served over http. https also answers, but the page does not use it.", "script"),
+ "Row & Pucel DDS": (WORKS, "Server sends http to https (301). My first flag was wrong.", "script"),
+ "My Wildwood Dentist": (WORKS, "Server sends http to https (301). My first flag was wrong.", "script"),
+ "Jungermann Dental Care": (WORKS, "Server sends http to https (301). My first flag was wrong.", "script"),
+ "Total Care Dental": (WORKS, "Server sends http to https (301). My first flag was wrong.", "script"),
+ "Jewell Animal Hospital": (WORKS, "Server sends http to https (301). My first flag was wrong.", "script"),
+ "Cottleville Animal Hospital": (WORKS, "Server sends http to https (302). My first flag was wrong.", "script"),
+ "The Merle Schneider Group": (WORKS, "Server sends http to https (301). My first flag was wrong.", "script"),
+ "Kirkwood Real Estate": (HTTP, "Self-signed certificate. https shows a browser warning, so the site runs on http only.", "browser"),
+ "Gateway Real Estate": (WORKS, "Server sends http to https (301). My first flag was wrong.", "script"),
+ "Big Bend Realty": (WORKS, "Server sends http to https (301). My first flag was wrong.", "script"),
  # browser-checked and fine
  "Michael F. Grasso DDS": (WORKS, "Loaded in a browser, 403 was bot blocking.", "browser"),
  "Licata Dental": (WORKS, "RevenueWell request form loads with 3 steps.", "browser"),
@@ -89,6 +89,24 @@ b2 = {
 }
 
 
+# Batch 3: Warrenton, Wright City and Wentzville.
+b3 = {
+ "Animal Talk Medical Center": (BROKEN, "PetDesk page says the clinic is no longer receiving appointment requests through PetDesk.", "browser"),
+ "Advanced Dental of Wentzville": (UNKNOWN, "Cloudflare bot check; open it in your own browser.", "browser"),
+ "Borello and Rieser Dental": (UNKNOWN, "Cloudflare bot check; open it in your own browser.", "browser"),
+ "Gateway Veterinary Hospital": (UNKNOWN, "Cloudflare bot check; open it in your own browser.", "browser"),
+ "Accent Dental of Wentzville": (WORKS, "Modento booking page loads with the form.", "browser"),
+ "Bear Creek Animal Hospital": (WORKS, "Booking page loads with the booking widget.", "browser"),
+ "Mid-Rivers Equine Centre": (WORKS, "Request page loads with 53 fields.", "browser"),
+ "My Crossroads Dentist": (WORKS, "Booking form loads. Server sends http to https, so my http flag was wrong.", "browser"),
+ "Veterinary Orthopedic Surgery Center": (WORKS, "Home and contact page load with a form. The coming soon text was a false alarm.", "browser"),
+ "Warrenton Family Dentistry": (WORKS, "Site loads fast. The Pay Now button is the site builder's checkout button; I did not open the checkout.", "browser"),
+ "Wentzville Veterinary Clinic": (WORKS, "Book now page loads with the booking widget.", "browser"),
+ "Westplex Real Estate": (WORKS, "Home and valuation pages load. Server sends http to https.", "browser"),
+ "John Meier Realty": (WORKS, "Home and listings load. Server sends http to https (308).", "browser"),
+}
+
+
 def batch1(row):
     detail = row.get("detail", "")
     flags = row.get("flags", "")
@@ -124,6 +142,13 @@ for row in csv.DictReader(open("tracker/site-scan-results.csv", newline="")):
 for row in csv.DictReader(open("tracker/site-scan-results-2.csv", newline="")):
     v, e, how = batch2(row)
     rows.append(["2", row["name"], row["category"], row["town"], row["phone"], row["homepage"], row["online_page"], v, e, how])
+for row in csv.DictReader(open("tracker/site-scan-results-3.csv", newline="")):
+    name = row["name"]
+    if name in b3:
+        v, e, how = b3[name]
+    else:
+        v, e, how = WORKS, "Home and online page answered 200 with a form.", "script"
+    rows.append(["3", name, row["category"], row["town"], row["phone"], row["homepage"], row["online_page"], v, e, how])
 
 rows.sort(key=lambda r: ({BROKEN: 0, HTTP: 1, UNKNOWN: 2, WORKS: 3}[r[7]], r[1]))
 header = ["Batch", "Name", "Kind", "Town", "Phone", "Website", "Booking or payment page", "Verdict", "What I saw", "Checked how"]

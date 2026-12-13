@@ -47,3 +47,27 @@ What this means for selling
 
 Next step
 Call the four. Use docs/27-client-call-script.md. Write each call in tracker/leads.csv.
+
+Second run, same day: 105 more sites
+
+List: tracker/site-scan-candidates-2.txt. Raw result: tracker/site-scan-results-2.csv. Merged table: tracker/site-scan-all.csv.
+The table also sits in the Google Sheet "Rapid Restore Security - Facebook groups", tab "Site scan Dec 13".
+Every 403 and every dead link was opened again in a real browser.
+
+New confirmed problems (5)
+
+5. Scanlon Family Dental, St. Peters, (636) 441-1020. The pay page at paymydentist.net shows "Something Went Wrong! Please contact your dental office for assistance." The Pay Now button is a dead end.
+6. Lincoln County Animal Hospital, Troy, 636-528-5099. The Covetrus online scheduling link opens an error page: "Something went wrong".
+7. Imperial Animal Hospital, Imperial, (636) 464-0777. The home page carries 16 injected links to casino, crypto and foreign sites. That is spam injection on an old site, not a code break.
+8. STL Premier Real Estate, O'Fallon, 636-734-4022. The Search link in the menu goes to a 404 page.
+9. My St. Peters Dentist, St. Peters, (636) 477-1000. The old domain now redirects to Piper Hill Dentistry, and the old appointment link is dead.
+
+No padlock (10)
+Big Bend Realty, Cottleville Animal Hospital, Gateway Real Estate, Jewell Animal Hospital, Jungermann Dental Care, Kirkwood Real Estate, My Wildwood Dentist, Row & Pucel DDS, The Merle Schneider Group, Total Care Dental.
+All serve the page over http even when https answers. Kirkwood Real Estate has no https at all.
+
+Could not check (20)
+Mostly Cloudflare robot checks, plus Plahn DDS and Fenton Family Dentistry, whose domains did not answer from this machine.
+
+Running total after 149 sites: 9 confirmed problems, 10 sites with no padlock, 20 unchecked, 110 working.
+A dead booking page is still rare. The no-padlock form is the common finding, and it is easy to show to the owner.

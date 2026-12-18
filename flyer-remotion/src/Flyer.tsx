@@ -7,7 +7,17 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import {C, EMAIL, FONT, HOURS, PHONE} from './theme';
+import {
+  BRAND,
+  C,
+  EMAIL,
+  FONT,
+  HOURS,
+  PHONE,
+  PRICES,
+  PROMISES,
+} from './theme';
+import {sceneFrames} from './timing';
 
 export type Variant = 'vertical' | 'square';
 export type FlyerProps = {
@@ -15,15 +25,11 @@ export type FlyerProps = {
 };
 
 /**
- * Scene lengths in frames. Both variants share the same lengths, so one
- * voice track and one caption sheet fit both cuts.
+ * Scene lengths in frames. The voice sets them (see src/timing.ts). Both
+ * variants share the same lengths, so one voice track and one caption sheet
+ * fit both cuts.
  */
-const TIMELINE: Record<Variant, number[]> = {
-  // Both cuts share these lengths, so one voice track and one caption sheet
-  // fit both. The signs scene is 4.33 s and the end card 3 s.
-  vertical: [110, 120, 130, 90, 140, 130, 70, 80, 90],
-  square: [110, 120, 130, 90, 140, 130, 70, 80, 90],
-};
+const DURATIONS = sceneFrames('film32');
 
 type Layout = {
   padX: number;
@@ -276,7 +282,7 @@ const PriceRow: React.FC<{
 const Hook: React.FC<{l: L}> = ({l}) => (
   <Scene l={l}>
     <Label l={l} delay={2}>
-      Rapid Restore Security
+      {BRAND}
     </Label>
     <Rise delay={8}>
       <Body l={l} size={l.hero} weight={900}>
@@ -395,7 +401,7 @@ const Steps: React.FC<{l: L}> = ({l}) => (
         l={l}
         index={2}
         title="Sign a short agreement"
-        detail="I start within two business days."
+        detail={PROMISES.start}
         delay={22}
       />
       <Row
@@ -412,24 +418,22 @@ const Steps: React.FC<{l: L}> = ({l}) => (
 const Prices: React.FC<{l: L}> = ({l}) => (
   <Scene l={l} align="left">
     <Label l={l} delay={2}>
-      Flat prices. No surprise bills.
+      {PROMISES.flat_prices}
     </Label>
     <div style={{width: '100%'}}>
-      <PriceRow l={l} label="WordPress and store platforms" price="$500 flat" delay={10} />
-      <PriceRow l={l} label="Custom PHP and MySQL" price="from $750" delay={18} />
-      <PriceRow l={l} label="Web servers, first server" price="$750" delay={26} />
-      <PriceRow l={l} label="Forensics report" price="$250" delay={34} />
-      <PriceRow
-        l={l}
-        label="Office computers, first machine"
-        price="from $150"
-        delay={42}
-      />
+      {PRICES.rows.map((row, i) => (
+        <PriceRow
+          key={row.label}
+          l={l}
+          label={row.label}
+          price={row.price}
+          delay={10 + i * 8}
+        />
+      ))}
     </div>
     <Rise delay={52}>
       <Body l={l} size={l.small} weight={500} color={C.muted}>
-        Extra sites, servers and computers cost less. Ransomware triage from
-        $400. On-site visit +$150. After-hours or weekend rush +$150.
+        {PRICES.addons}
       </Body>
     </Rise>
   </Scene>
@@ -466,7 +470,7 @@ const Monitoring: React.FC<{l: L}> = ({l}) => (
     </Label>
     <Rise delay={10}>
       <Body l={l} size={l.hero * 0.62} weight={900} color={C.green}>
-        $100 per month per site
+        {PRICES.monitor_amount} {PRICES.monitor_unit}
       </Body>
     </Rise>
     <Rise delay={20}>
@@ -505,7 +509,7 @@ const EndCard: React.FC<{l: L}> = ({l}) => (
     </Rise>
     <Rise delay={20}>
       <Body l={l} size={l.lead} weight={600} color={C.ink}>
-        Taking new jobs now.
+        {PROMISES.new_jobs}
       </Body>
     </Rise>
     <Rise delay={24}>
@@ -515,7 +519,7 @@ const EndCard: React.FC<{l: L}> = ({l}) => (
     </Rise>
     <Rise delay={32}>
       <Body l={l} size={l.small} weight={700} color={C.ink}>
-        Rapid Restore Security
+        {BRAND}
       </Body>
     </Rise>
   </Scene>
@@ -539,7 +543,7 @@ const SceneFade: React.FC<{duration: number; children: React.ReactNode}> = ({
 export const Flyer: React.FC<FlyerProps> = ({variant}) => {
   const l = LAYOUT[variant];
   const compact = variant === 'square';
-  const durations = TIMELINE[variant];
+  const durations = DURATIONS;
   let at = 0;
   const starts = durations.map((d) => {
     const from = at;

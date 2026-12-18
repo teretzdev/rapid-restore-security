@@ -6,6 +6,7 @@
     <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../assets/scene.css" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="../assets/rrs-data.js"></script>
   </head>
   <body>
     <div id="s7-root" data-composition-id="s7-trust" data-width="1080" data-height="1920">
@@ -20,11 +21,12 @@
     </div>
     <script>
       window.__timelines = window.__timelines || {};
+      RRS.fill();
       const tl = gsap.timeline({ paused: true });
       tl.fromTo("#s7-root", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power1.out", immediateRender: false }, 0);
       tl.fromTo(".eyebrow", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out", immediateRender: false }, 0.06);
       tl.fromTo(".trust-line", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out", stagger: 0.18, immediateRender: false }, 0.24);
-      tl.to("#s7-root", { opacity: 0, duration: 0.2, ease: "power1.in" }, 3.3);
+      tl.to("#s7-root", { opacity: 0, duration: 0.2, ease: "power1.in" }, RRS.dur("s7-trust") - 0.2);
       window.__timelines["s7-trust"] = tl;
       tl.seek(0);
     </script>

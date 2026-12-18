@@ -2,6 +2,7 @@ import React from 'react';
 import {Composition} from 'remotion';
 import {Flyer, FlyerProps} from './Flyer';
 import {Ad15} from './Ad15';
+import {takeFrames} from './timing';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -9,7 +10,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="FlyerVertical"
         component={Flyer as React.ComponentType<FlyerProps>}
-        durationInFrames={960}
+        durationInFrames={takeFrames('film32')}
         fps={30}
         width={1080}
         height={1920}
@@ -18,7 +19,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="FlyerSquare"
         component={Flyer as React.ComponentType<FlyerProps>}
-        durationInFrames={960}
+        durationInFrames={takeFrames('film32')}
         fps={30}
         width={1080}
         height={1080}
@@ -27,7 +28,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="FlyerAd15"
         component={Ad15}
-        durationInFrames={450}
+        durationInFrames={takeFrames('ad15')}
         fps={30}
         width={1080}
         height={1920}

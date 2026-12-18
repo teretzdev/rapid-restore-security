@@ -1,0 +1,50 @@
+{
+  "brand": "Rapid Restore Security",
+  "contact": {
+    "phone": "(314) 467-0696",
+    "hours": "Mon to Sat, 8am to 8pm.",
+    "email": "teretz@gmail.com"
+  },
+  "promises": {
+    "start": "I start within two business days.",
+    "new_jobs": "Taking new jobs now.",
+    "flat_prices": "Flat prices. No surprise bills."
+  },
+  "prices": {
+    "rows": [
+      {"label": "WordPress and store platforms", "price": "$500 flat"},
+      {"label": "Custom PHP and MySQL", "price": "from $750"},
+      {"label": "Web servers, first server", "price": "$750"},
+      {"label": "Forensics report", "price": "$250"},
+      {"label": "Office computers, first machine", "price": "from $150"}
+    ],
+    "addons": "Extra sites, servers and computers cost less. Ransomware triage from $400. On-site visit +$150. After-hours or weekend rush +$150.",
+    "cleanup_flat": "$500 flat",
+    "monitor_amount": "$100",
+    "monitor_unit": "per month, per site"
+  },
+  "takes": {
+    "film32": {
+      "scenes": [
+        {"key": "s1-hook", "say": "Your website just got hacked.", "scale": 0.95, "min": 3.0},
+        {"key": "s2-cost", "say": "A Chrome warning turns visitors away. Sales stop.", "scale": 0.95, "min": 4.0},
+        {"key": "s3-signs", "say": "Six signs. Rogue admins. Strange files. Card charges.", "scale": 0.86, "min": 4.3},
+        {"key": "s4-first", "say": "Do not delete files. Call me first.", "scale": 0.95, "min": 3.0},
+        {"key": "s5-steps", "say": "I clean it, close the hole, and send a report.", "scale": 0.95, "min": 3.5},
+        {"key": "s6-prices", "say": "Five hundred dollars flat. I start within two business days.", "scale": 0.95, "min": 4.1},
+        {"key": "s7-trust", "say": "Twenty years of web work. St. Louis local.", "scale": 0.95, "min": 3.4},
+        {"key": "s8-monitoring", "say": "Monitoring is a hundred a month.", "scale": 0.95, "min": 3.0},
+        {"key": "s9-end", "say": "Three one four, four six seven, zero six nine six.", "scale": 0.85, "min": 3.7}
+      ]
+    },
+    "ad15": {
+      "scenes": [
+        {"key": "b1-hook", "say": "Your website just got hacked.", "scale": 0.95, "min": 2.7},
+        {"key": "b2-first", "say": "Do not delete files. Call me first.", "scale": 0.92, "min": 3.0},
+        {"key": "b3-clean", "say": "I clean it and send a report.", "scale": 0.95, "min": 2.7},
+        {"key": "b4-fast", "say": "I start within two business days.", "scale": 0.92, "min": 3.0},
+        {"key": "b5-phone", "say": "Three one four, four six seven, zero six nine six.", "scale": 0.78, "min": 3.6}
+      ]
+    }
+  }
+}

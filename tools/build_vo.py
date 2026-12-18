@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""Build the voiceover one clip per scene, then mix it with a music bed.
+"""Build the voiceover one clip per scene, mix it with a music bed, and write
+the scene times the video uses.
 
-One clip per scene keeps the voice in step with the picture: each clip starts
-exactly when its scene starts, so the captions can follow the same windows.
+The voice sets the timing. Each scene gets its voice clip, measured, then
+enough quiet after it to breathe. A scene can have a longer ``min`` time in
+content.json when the picture needs more reading time. The result goes to
+flyer-remotion/audio/timing.json, and the Remotion cuts, the HyperFrames cut
+and the captions all read that file.
 
 Usage:
-  python3 tools/build_vo.py                 # build every take in the manifest
+  python3 tools/build_vo.py                 # build every take in content.json
   python3 tools/build_vo.py film32          # build one take
 
-Needs the piper voice model and the ffmpeg binary. Set them with PIPE_R and
-FFMPEG if they are not in the default places used here.
+Needs the piper voice model and the ffmpeg binary. Run tools/setup_voice.sh
+once to put them in tools/.voice/. Set PIPER, PIPER_MODEL, FFMPEG or FFPROBE
+to use other copies.
 """
 
 import json
@@ -21,9 +26,14 @@ import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
-MANIFEST = HERE / "vo_manifest.json"
+CONTENT = ROOT / "content.json"
 
 OUT = ROOT / "flyer-remotion" / "audio"
+TIMING = OUT / "timing.json"
+HF_VOICE = ROOT / "flyer-hyperframes" / "assets" / "audio" / "flyer-vo.wav"
+
+# Quiet time after each voice line, in seconds.
+TAIL = 0.35
 
 
 def pick(env_name, *candidates):
@@ -43,9 +53,10 @@ PIPER = pick("PIPER", ROOT / "tools/.voice/venv/bin/piper",
              "/tmp/venv/bin/piper", "piper")
 MODEL = pick("PIPER_MODEL", ROOT / "tools/.voice/en_US-lessac-medium.onnx",
              "/tmp/voice/voice.onnx")
-FFMPEG = pick("FFMPEG", "flyer-remotion/node_modules/ffmpeg-static/ffmpeg",
+FFMPEG = pick("FFMPEG", ROOT / "flyer-remotion/node_modules/ffmpeg-static/ffmpeg",
               "/tmp/ff/node_modules/ffmpeg-static/ffmpeg", "ffmpeg")
-FFPROBE = pick("FFPROBE", "flyer-remotion/node_modules/ffprobe-static/bin/linux/x64/ffprobe",
+FFPROBE = pick("FFPROBE",
+               ROOT / "flyer-remotion/node_modules/ffprobe-static/bin/linux/x64/ffprobe",
                "/tmp/ff/node_modules/ffprobe-static/bin/linux/x64/ffprobe", "ffprobe")
 
 
@@ -97,68 +108,78 @@ def make_bed(seconds, target):
 
 
 def build(take_name, take):
+    """Return the take's timing: total length and each scene's start and end."""
     work = OUT / "vo-parts" / take_name
     work.mkdir(parents=True, exist_ok=True)
-    inputs, filters, labels = [], [], []
-    problems = []
+    clips, scenes, clock = [], [], 0.0
 
     for index, scene in enumerate(take["scenes"], start=1):
-        clip = work / f"scene{index:02d}.wav"
-        seconds = say(scene["text"], scene["scale"], clip)
-        window = scene["end"] - scene["start"]
-        flag = "OVER" if seconds > window else "ok"
-        print(
-            f"  {take_name} scene {index}: {seconds:5.2f}s in a "
-            f"{window:4.2f}s window  {flag}"
-        )
-        if seconds > window:
-            problems.append(index)
-        inputs += ["-i", str(clip)]
-        delay_ms = int(round(scene["start"] * 1000))
-        filters.append(f"[{index - 1}:a]adelay={delay_ms}|{delay_ms}[s{index}]")
-        labels.append(f"[s{index}]")
+        clip = work / f"{scene['key']}.wav"
+        spoken = say(scene["say"], scene["scale"], clip)
+        length = max(scene.get("min", 0.0), spoken + TAIL)
+        start = round(clock, 3)
+        end = round(clock + length, 3)
+        clips.append((clip, start))
+        scenes.append({"key": scene["key"], "start": start, "end": end,
+                       "voice": round(spoken, 3)})
+        clock = end
+        print(f"  {take_name} {scene['key']}: voice {spoken:5.2f}s, "
+              f"scene {start:5.2f} to {end:5.2f}s")
 
+    total = scenes[-1]["end"]
+
+    inputs = []
+    for clip, _ in clips:
+        inputs += ["-i", str(clip)]
     bed = work / "bed.wav"
-    make_bed(take["bed_seconds"], bed)
-    bed_index = len(take["scenes"])
+    make_bed(total, bed)
     inputs += ["-i", str(bed)]
 
-    mixed = OUT / f"mix-{take_name}.wav"
-    n = len(labels)
-    graph = ";".join(filters) + ";" + "".join(labels) + \
-        f"[{bed_index}:a]volume=0.20[bed];" + \
-        "".join(labels) + "[bed]amix=inputs=" + str(n + 1) + \
-        ":duration=first:normalize=0,volume=1.0[mix]"
+    filters, labels = [], []
+    for i, (_, start) in enumerate(clips):
+        delay_ms = int(round(start * 1000))
+        filters.append(f"[{i}:a]adelay={delay_ms}|{delay_ms}[s{i + 1}]")
+        labels.append(f"[s{i + 1}]")
+    filters.append(f"[{len(clips)}:a]volume=0.20[bed]")
+    mix = (
+        "".join(labels) + "[bed]amix=inputs=" + str(len(clips) + 1)
+        + ":duration=longest:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[mix]"
+    )
 
+    mixed = OUT / f"mix-{take_name}.wav"
     subprocess.run(
         [FFMPEG, "-y", "-v", "error", *inputs,
-         "-filter_complex",
-         ";".join(filters)
-         + ";" + f"[{bed_index}:a]volume=0.20[bed]"
-         + ";" + "".join(labels) + "[bed]amix=inputs=" + str(n + 1)
-         + ":duration=longest:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[mix]",
-         "-map", "[mix]", "-ar", "48000", "-t", str(take["duration"]),
-         str(mixed)],
+         "-filter_complex", ";".join(filters + [mix]),
+         "-map", "[mix]", "-ar", "48000", "-t", str(total), str(mixed)],
         check=True,
     )
-    print(f"  wrote {mixed} ({duration(mixed):.2f}s)")
-    if problems:
-        print(f"  scenes over their window: {problems}", file=sys.stderr)
-    return not problems
+    print(f"  wrote {mixed.name} ({duration(mixed):.2f}s)")
+    return {"duration": total, "scenes": scenes}
 
 
 def main(argv):
+    sys.path.insert(0, str(HERE))
     for path in (PIPER, MODEL, FFMPEG, FFPROBE):
         need(path)
-    takes = json.loads(MANIFEST.read_text())
+    content = json.loads(CONTENT.read_text())
+    takes = content["takes"]
     wanted = argv[1:] or list(takes)
-    ok = True
+    timing = json.loads(TIMING.read_text()) if TIMING.exists() else {}
     for name in wanted:
         if name not in takes:
-            raise SystemExit(f"no such take in the manifest: {name}")
+            raise SystemExit(f"no such take in content.json: {name}")
         print(f"building {name}")
-        ok = build(name, takes[name]) and ok
-    return 0 if ok else 2
+        timing[name] = build(name, takes[name])
+    TIMING.write_text(json.dumps(timing, indent=2) + "\n")
+    print(f"wrote {TIMING.relative_to(ROOT)}")
+    if "film32" in timing:
+        shutil.copyfile(OUT / "mix-film32.wav", HF_VOICE)
+        print(f"copied the voice to {HF_VOICE.relative_to(ROOT)}")
+        import build_hyperframes
+        build_hyperframes.main()
+    import make_captions
+    make_captions.main()
+    return 0
 
 
 if __name__ == "__main__":

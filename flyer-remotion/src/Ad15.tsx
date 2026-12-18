@@ -7,13 +7,25 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import {C, EMAIL, FONT, HOURS, PHONE} from './theme';
+import {
+  BRAND,
+  C,
+  EMAIL,
+  FONT,
+  HOURS,
+  PHONE,
+  PRICES,
+  PROMISES,
+} from './theme';
+import {sceneFrames, sceneStarts} from './timing';
 
 /**
- * 15-second paid-ad cut. Five beats, 90 frames each at 30 fps.
- * This is a separate, tighter film: it is not a speed-up of the 32 s flyer.
+ * 15-second paid-ad cut. Five beats. The voice sets each beat's length (see
+ * src/timing.ts). This is a separate, tighter film: it is not a speed-up of
+ * the 32 s flyer.
  */
-const BEAT = 90;
+const FRAMES = sceneFrames('ad15');
+const STARTS = sceneStarts('ad15');
 
 const PAD_X = 84;
 const PAD_Y = 120;
@@ -144,7 +156,7 @@ const Phone: React.FC<{size: number; delay?: number}> = ({size, delay = 0}) => (
 
 const Beat1: React.FC = () => (
   <Scene>
-    <Label delay={2}>Rapid Restore Security</Label>
+    <Label delay={2}>{BRAND}</Label>
     <Rise delay={6}>
       <Text size={HERO} weight={900}>
         YOUR WEBSITE JUST GOT{' '}
@@ -196,7 +208,7 @@ const Beat3: React.FC = () => (
     </Rise>
     <Rise delay={26}>
       <Text size={HERO * 0.9} weight={900} color={C.green}>
-        $500 flat
+        {PRICES.cleanup_flat}
       </Text>
     </Rise>
     <Rise delay={34}>
@@ -212,7 +224,7 @@ const Beat4: React.FC = () => (
     <Label delay={2}>How fast</Label>
     <Rise delay={8}>
       <Text size={H2} weight={800}>
-        I start within two business days.
+        {PROMISES.start}
       </Text>
     </Rise>
     <Rise delay={24}>
@@ -222,7 +234,7 @@ const Beat4: React.FC = () => (
     </Rise>
     <Rise delay={34}>
       <Text size={LEAD} weight={600} color={C.green}>
-        Flat prices. No surprise bills.
+        {PROMISES.flat_prices}
       </Text>
     </Rise>
   </Scene>
@@ -239,7 +251,7 @@ const Beat5: React.FC = () => (
     </Rise>
     <Rise delay={24}>
       <Text size={LEAD} weight={600} color={C.green}>
-        Taking new jobs now.
+        {PROMISES.new_jobs}
       </Text>
     </Rise>
     <Rise delay={32}>
@@ -249,7 +261,7 @@ const Beat5: React.FC = () => (
     </Rise>
     <Rise delay={40}>
       <Text size={SMALL + 2} weight={600} color={C.muted}>
-        Rapid Restore Security
+        {BRAND}
       </Text>
     </Rise>
   </Scene>
@@ -260,8 +272,8 @@ export const Ad15: React.FC = () => {
   return (
     <AbsoluteFill style={{background: C.bg}}>
       {beats.map((Beat, i) => (
-        <Sequence key={i} from={i * BEAT} durationInFrames={BEAT}>
-          <BeatFade length={BEAT}>
+        <Sequence key={i} from={STARTS[i]} durationInFrames={FRAMES[i]}>
+          <BeatFade length={FRAMES[i]}>
             <Beat />
           </BeatFade>
         </Sequence>

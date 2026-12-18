@@ -6,25 +6,27 @@
     <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../assets/scene.css" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="../assets/rrs-data.js"></script>
   </head>
   <body>
     <div id="s1-root" data-composition-id="s1-hook" data-width="1080" data-height="1920">
       <section class="scene">
         <h1 class="h1">YOUR WEBSITE JUST GOT <span class="green">HACKED.</span></h1>
         <p class="h2" style="font-size: 76px; margin-top: 26px">Now what?</p>
-        <p class="phone" style="margin-top: 54px">(314) 467-0696</p>
-        <p class="lead muted" style="font-size: 34px; margin-top: 22px">Call or text. Mon to Sat, 8am to 8pm.</p>
+        <p class="phone" style="margin-top: 54px" data-rrs="phone">(314) 467-0696</p>
+        <p class="lead muted" style="font-size: 34px; margin-top: 22px">Call or text. <span data-rrs="hours">Mon to Sat, 8am to 8pm.</span></p>
       </section>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
+      RRS.fill();
       const tl = gsap.timeline({ paused: true });
       // The headline is on screen at frame 0: it is the thumbnail on social players.
       tl.fromTo(".h1", { opacity: 1, y: 44 }, { opacity: 1, y: 0, duration: 0.72, ease: "power3.out", immediateRender: false }, 0);
       tl.fromTo(".h2", { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out", immediateRender: false }, 0.48);
       tl.fromTo(".phone", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.4)", immediateRender: false }, 0.88);
       tl.fromTo(".lead", { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out", immediateRender: false }, 0.8);
-      tl.to("#s1-root", { opacity: 0, duration: 0.24, ease: "power1.in" }, 2.76);
+      tl.to("#s1-root", { opacity: 0, duration: 0.24, ease: "power1.in" }, RRS.dur("s1-hook") - 0.24);
       window.__timelines["s1-hook"] = tl;
       tl.seek(0);
     </script>

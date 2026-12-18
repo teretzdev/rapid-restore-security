@@ -22,7 +22,7 @@ Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Pri
 
 ## One price list
 
-`docs/pricing.md` is the only place a price lives. Docs 01, 09, 11, 18, 20 and the site all follow it. Change the price list first, then the quote, the site and the flyer.
+`docs/pricing.md` is the only place a price lives. Docs 01, 09, 11, 18, 20, the site and the videos all follow it. Change the price list first, then the quote, the site, the flyer and `content.json`.
 
 ## Videos
 
@@ -34,6 +34,11 @@ renders with sound.
 | `flyer-remotion/` | 32 s vertical, 32 s square, 15 s ad (Remotion) |
 | `flyer-hyperframes/` | 32 s vertical (HyperFrames) |
 
+`content.json` is the one place for the video prices, phone, hours, email,
+promises and voice lines. The voice sets the scene times: `tools/build_vo.py`
+measures each clip and writes `flyer-remotion/audio/timing.json`. The Remotion
+cuts, the HyperFrames cut and the captions all read those two files.
+
 From a fresh clone:
 
 ```bash
@@ -41,9 +46,9 @@ cd flyer-remotion && npm install && cd ..
 tools/render_cuts.sh          # all four cuts, with voice and captions
 ```
 
-The script text lives in `tools/vo_manifest.json`. If you change it, install the
-voice tool with `tools/setup_voice.sh`, rebuild the takes with
-`python3 tools/build_vo.py`, then render again. Details: `flyer-remotion/README.md`.
+If you change `content.json`, install the voice tool once with
+`tools/setup_voice.sh`, rebuild with `python3 tools/build_vo.py`, then render
+again. Details: `flyer-remotion/README.md`.
 
 ## Documents
 

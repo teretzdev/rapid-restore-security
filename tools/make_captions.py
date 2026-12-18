@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build burned-in caption files (.ass) from the voiceover manifest.
+"""Build burned-in caption files (.ass) from content.json and the voice timing.
 
-Captions follow the scene windows in tools/vo_manifest.json, so a caption
-appears only while its line is spoken and while its scene is on screen.
+The lines come from content.json. The times come from
+flyer-remotion/audio/timing.json, which tools/build_vo.py writes after it
+measures each voice clip. A caption stays up only while its line is spoken.
 """
 
 import json
@@ -11,17 +12,14 @@ import re
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
-MANIFEST = HERE / "vo_manifest.json"
+CONTENT = ROOT / "content.json"
+TIMING = ROOT / "flyer-remotion" / "audio" / "timing.json"
 OUT = ROOT / "flyer-remotion" / "audio"
 
-# take -> (output file, font size, margin from the bottom, play height,
+# Take -> (output file, font size, margin from the bottom, play height,
 #          most characters on one caption line)
 JOBS = {
-    # The HyperFrames cut has its own scene lengths, so it needs its own sheet.
     "film32": [
-        ("captions-hf.ass", 46, 300, 1920, 34),
-    ],
-    "film32rm": [
         ("captions-film32.ass", 46, 300, 1920, 34),
         ("captions-film32-square.ass", 40, 150, 1080, 32),
     ],
@@ -29,6 +27,9 @@ JOBS = {
         ("captions-ad15.ass", 50, 300, 1920, 30),
     ],
 }
+
+# A caption can stay a moment after the voice stops, but not into the next scene.
+LINGER = 0.3
 
 
 def split_long(part, limit):
@@ -67,7 +68,7 @@ def stamp(seconds):
     return f"{int(hours)}:{int(minutes):02d}:{secs:05.2f}"
 
 
-def build(take, font_size, margin_v, play_height, max_chars):
+def build(said, timed, font_size, margin_v, play_height, max_chars):
     lines = [
         "[Script Info]",
         "ScriptType: v4.00+",
@@ -89,21 +90,23 @@ def build(take, font_size, margin_v, play_height, max_chars):
         "Effect, Text",
     ]
     count = 0
-    for scene in take["scenes"]:
-        chunks = phrases(scene["text"], max_chars)
+    for scene in said:
+        chunks = phrases(scene["say"], max_chars)
         if not chunks:
             continue
         total = sum(len(chunk) for chunk in chunks)
-        window = scene["end"] - scene["start"]
-        clock = scene["start"]
+        # Sound out at the end of the voice, not at the end of the scene.
+        start = timed.scene_start(scene)
+        finish = timed.speech_end(scene)
+        window = finish - start
+        clock = start
         for chunk in chunks:
             share = window * len(chunk) / total
             # Leave a hair between captions so they read as separate beats.
             gap = min(0.04, share * 0.1)
-            start = clock
-            end = min(clock + share - gap, scene["end"])
             lines.append(
-                f"Dialogue: 0,{stamp(start)},{stamp(end)},Cap,,0,0,0,,{chunk}"
+                f"Dialogue: 0,{stamp(clock)},{stamp(min(clock + share - gap, finish))},"
+                f"Cap,,0,0,0,,{chunk}"
             )
             count += 1
             clock += share
@@ -111,14 +114,32 @@ def build(take, font_size, margin_v, play_height, max_chars):
 
 
 def main():
-    takes = json.loads(MANIFEST.read_text())
+    said = json.loads(CONTENT.read_text())["takes"]
+    timing = json.loads(TIMING.read_text())
     for take_name, jobs in JOBS.items():
         for name, font, margin, height, max_chars in jobs:
-            body, count = build(takes[take_name], font, margin, height, max_chars)
+            body, count = build(
+                said[take_name]["scenes"], SceneTimes(timing[take_name]),
+                font, margin, height, max_chars,
+            )
             target = OUT / name
             target.write_text(body)
             print(f"wrote {target.name}: {count} captions")
     return 0
+
+
+class SceneTimes:
+    """Find a scene's time in the voice timing by its place in the take."""
+
+    def __init__(self, take):
+        self.by_key = {scene["key"]: scene for scene in take["scenes"]}
+
+    def scene_start(self, scene):
+        return self.by_key[scene["key"]]["start"]
+
+    def speech_end(self, scene):
+        timed = self.by_key[scene["key"]]
+        return min(timed["end"], timed["start"] + timed["voice"] + LINGER)
 
 
 if __name__ == "__main__":

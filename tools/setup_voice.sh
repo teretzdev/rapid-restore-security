@@ -5,7 +5,7 @@
 #
 # It writes to tools/.voice/ and git ignores that folder. Needs python3, curl
 # and network. The video cuts do not need this: the rendered voice files are
-# committed. Run this only when you change tools/vo_manifest.json.
+# committed. Run this only when you change the voice lines in content.json.
 set -euo pipefail
 
 HERE=$(cd "$(dirname "$0")" && pwd)

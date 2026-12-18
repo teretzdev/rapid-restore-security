@@ -6,6 +6,7 @@
     <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../assets/scene.css" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="../assets/rrs-data.js"></script>
   </head>
   <body>
     <div id="s3-root" data-composition-id="s3-signs" data-width="1080" data-height="1920">
@@ -22,12 +23,13 @@
     </div>
     <script>
       window.__timelines = window.__timelines || {};
+      RRS.fill();
       const tl = gsap.timeline({ paused: true });
       tl.fromTo("#s3-root", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out", immediateRender: false }, 0);
       tl.fromTo(".eyebrow", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 0.08);
       tl.fromTo(".h1-small", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out", immediateRender: false }, 0.24);
       tl.fromTo(".sign", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out", stagger: 0.16, immediateRender: false }, 0.7);
-      tl.to("#s3-root", { opacity: 0, duration: 0.24, ease: "power1.in" }, 4.26);
+      tl.to("#s3-root", { opacity: 0, duration: 0.24, ease: "power1.in" }, RRS.dur("s3-signs") - 0.24);
       window.__timelines["s3-signs"] = tl;
       tl.seek(0);
     </script>

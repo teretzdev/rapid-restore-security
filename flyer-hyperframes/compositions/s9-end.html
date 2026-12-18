@@ -6,20 +6,22 @@
     <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../assets/scene.css" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="../assets/rrs-data.js"></script>
   </head>
   <body>
     <div id="s9-root" data-composition-id="s9-end" data-width="1080" data-height="1920">
       <section class="scene">
         <p class="eyebrow">Call or text</p>
-        <p class="phone" style="font-size: 104px">(314) 467-0696</p>
+        <p class="phone" style="font-size: 104px" data-rrs="phone">(314) 467-0696</p>
         <div class="end-rule" style="margin: 42px 0"></div>
-        <p class="lead">Mon to Sat, 8am to 8pm.<br /><span class="green">Taking new jobs now.</span></p>
-        <p class="lead muted" style="margin-top: 24px; font-size: 40px">teretz@gmail.com</p>
-        <p class="brand-small" style="margin-top: 64px; font-size: 38px; color: var(--ink)">Rapid Restore Security</p>
+        <p class="lead"><span data-rrs="hours">Mon to Sat, 8am to 8pm.</span><br /><span class="green" data-rrs="new-jobs">Taking new jobs now.</span></p>
+        <p class="lead muted" style="margin-top: 24px; font-size: 40px" data-rrs="email">teretz@gmail.com</p>
+        <p class="brand-small" style="margin-top: 64px; font-size: 38px; color: var(--ink)" data-rrs="brand">Rapid Restore Security</p>
       </section>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
+      RRS.fill();
       const tl = gsap.timeline({ paused: true });
       tl.fromTo("#s9-root", { opacity: 0 }, { opacity: 1, duration: 0.28, ease: "power1.out", immediateRender: false }, 0);
       tl.fromTo(".eyebrow", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out", immediateRender: false }, 0.08);

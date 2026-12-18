@@ -6,6 +6,7 @@
     <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../assets/scene.css" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="../assets/rrs-data.js"></script>
   </head>
   <body>
     <div id="s5-root" data-composition-id="s5-steps" data-width="1080" data-height="1920">
@@ -18,7 +19,7 @@
           </div>
           <div class="step">
             <span class="step-num">02</span>
-            <span class="step-text">Sign a short agreement. I start within two business days.</span>
+            <span class="step-text">Sign a short agreement. <span data-rrs="start">I start within two business days.</span></span>
           </div>
           <div class="step">
             <span class="step-num">03</span>
@@ -29,11 +30,12 @@
     </div>
     <script>
       window.__timelines = window.__timelines || {};
+      RRS.fill();
       const tl = gsap.timeline({ paused: true });
       tl.fromTo("#s5-root", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out", immediateRender: false }, 0);
       tl.fromTo(".eyebrow", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out", immediateRender: false }, 0.08);
       tl.fromTo(".step", { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out", stagger: 0.24, immediateRender: false }, 0.3);
-      tl.to("#s5-root", { opacity: 0, duration: 0.22, ease: "power1.in" }, 3.28);
+      tl.to("#s5-root", { opacity: 0, duration: 0.22, ease: "power1.in" }, RRS.dur("s5-steps") - 0.22);
       window.__timelines["s5-steps"] = tl;
       tl.seek(0);
     </script>

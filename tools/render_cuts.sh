@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # Render the cuts, add the voice, and burn in the captions.
 #
-#   tools/render_cuts.sh              # all four cuts
-#   tools/render_cuts.sh remotion     # the three Remotion cuts
-#   tools/render_cuts.sh hyperframes  # the one HyperFrames cut
+#   tools/render_cuts.sh                     # all four cuts
+#   tools/render_cuts.sh remotion            # the three Remotion cuts
+#   tools/render_cuts.sh remotion vertical   # one Remotion cut: vertical, square or ad15
+#   tools/render_cuts.sh hyperframes         # the one HyperFrames cut
 #
 # First run: npm install in flyer-remotion/ (for Remotion and ffmpeg) and in
 # flyer-hyperframes/ (nothing to install; the CLI comes from npx).
-# The voice files are in the repo. If you changed the script, rebuild them
-# first with: python3 tools/build_vo.py
+# The voice files and the scene times are in the repo. If you changed
+# content.json, rebuild them first with: python3 tools/build_vo.py
 set -euo pipefail
 
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -55,7 +56,11 @@ fi
 if [ -d /tmp/deps/root/usr/lib/x86_64-linux-gnu ]; then
   export LD_LIBRARY_PATH="/tmp/deps/root/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 fi
-if [ -f /tmp/fonts/fonts.conf ]; then
+# Chrome and ffmpeg need fontconfig to draw any text. The repo ships a small
+# config that points at tools/fonts/, so a bare box with no system fonts works.
+if [ -f "$HERE/fonts.conf" ]; then
+  export FONTCONFIG_FILE="$HERE/fonts.conf"
+elif [ -f /tmp/fonts/fonts.conf ]; then
   export FONTCONFIG_FILE=/tmp/fonts/fonts.conf
 fi
 
@@ -67,7 +72,9 @@ if [ -n "$CHROME" ] && [ -x "$CHROME" ] && [ -d /tmp/deps/root/usr/lib/x86_64-li
   export PUPPETEER_EXECUTABLE_PATH="$CHROME"
 fi
 
-# Captions come from the same scene windows as the voice.
+# Captions and the HyperFrames page come from content.json and the voice
+# timing. Both are rebuilt here, so a fresh clone needs no extra step.
+python3 "$HERE/build_hyperframes.py"
 python3 "$HERE/make_captions.py"
 
 mux() { # silent video + voice mix -> video with sound
@@ -101,16 +108,24 @@ hyperframes_cut() {
   echo "rendering the HyperFrames cut"
   ( cd "$HF" && npx --yes hyperframes@0.10.29 render --output out/flyer-hyperframes.mp4 )
   burn "$HF/out/flyer-hyperframes.mp4" \
-    "$HF/out/flyer-hyperframes-captions.mp4" captions-hf.ass
+    "$HF/out/flyer-hyperframes-captions.mp4" captions-film32.ass
   echo "wrote flyer-hyperframes/out/flyer-hyperframes-captions.mp4"
 }
 
 what=${1:-all}
+only=${2:-}
+want() { [ -z "$only" ] || [ "$only" = "$1" ]; }
 case "$what" in
   all|remotion)
-    remotion_cut FlyerVertical flyer-vertical mix-film32rm.wav captions-film32.ass
-    remotion_cut FlyerSquare flyer-square mix-film32rm.wav captions-film32-square.ass
-    remotion_cut FlyerAd15 flyer-ad15 mix-ad15.wav captions-ad15.ass
+    if want vertical; then
+      remotion_cut FlyerVertical flyer-vertical mix-film32.wav captions-film32.ass
+    fi
+    if want square; then
+      remotion_cut FlyerSquare flyer-square mix-film32.wav captions-film32-square.ass
+    fi
+    if want ad15; then
+      remotion_cut FlyerAd15 flyer-ad15 mix-ad15.wav captions-ad15.ass
+    fi
     ;;
 esac
 case "$what" in

@@ -52,7 +52,7 @@ Total: $[ ]
 
 Payment due: [on completion / 50% upfront for custom work]
 
-Accepted: card, Zelle, Venmo, Cash App
+Accepted: card, Zelle, Venmo
 
 Time
 
@@ -112,7 +112,7 @@ Paid upfront: $[ ]
 
 Balance due: $[ ]
 
-Pay by card, Zelle, Venmo or Cash App. Late after 14 days: work stops on open items and the 30-day reinfection warranty does not apply.
+Pay by card, Zelle or Venmo. Late after 14 days: work stops on open items and the 30-day reinfection warranty does not apply.
 
 One line to add on every invoice:
 

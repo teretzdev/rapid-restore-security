@@ -2,6 +2,20 @@ Prices
 
 The one price list. Every other document, the website and the flyer must match this page. If a number changes, change it here first. Draft, Dec 10, 2026.
 
+Phone checks
+
+Two flat prices, nothing in between.
+
+Phone triage, remote, one phone, 30 to 45 minutes, findings in plain words: $75. The $75 comes off the reformat and lockdown.
+
+Reformat and lock down, when the triage shows the phone needs it: $150 in total, with the $75 triage credited. The phone is wiped, restored clean, and the accounts are secured again. This covers the removal of a monitoring app, a profile or admin rights too. Screenshots and a short written report are included.
+
+Never quote a range on a phone job. $75, then $150 in total.
+
+More than one phone, or phones that carry work mail: quoted after the triage.
+
+Phone work is remote and always done with the owner. Never ask for a passcode. The phone safety rules at the end of this page apply to every phone job.
+
 Standard work
 
 Emergency cleanup, WordPress and common store platforms (WooCommerce, Magento, OpenCart, Joomla, Drupal, Exponent): $500 flat.
@@ -32,7 +46,9 @@ Rush: +$150, for after hours, a weekend, or a place at the front of the line.
 
 Rules that go with these prices
 
-No job under $250, except the $75 check-only visit.
+No job under $250, except the $75 check-only visit, the $75 phone triage and the $150 phone reformat and lockdown.
+
+Phone rules. Only check a phone the client owns and controls, and get a one-line permission first. If the client is afraid of another person, give the hotline (1-800-799-7233) and a safety plan before any removal. Never install monitoring software. Do not upload phone logs, screenshots or reports to a cloud service or an AI agent.
 
 Do not discount the $500 cleanup. If the owner cannot pay, offer the $75 check or the $100 triage.
 
@@ -53,6 +69,8 @@ The same store, plus a card skimmer that ran 9 days, and the owner needs a repor
 Dedicated server, 12 WordPress sites, one web shell found: $750 plus 11 extra sites at $125 = $2,125, quoted after triage, capped at $2,500.
 
 Three office computers, a fake invoice attachment opened: $150 plus 2 at $100 = $350, plus a $150 on-site visit = $500.
+
+Phone triage that finds a monitoring app, and the phone needs a full reformat: $75, then $150 in total, with the $75 credited. Report included.
 
 Yearly check
 

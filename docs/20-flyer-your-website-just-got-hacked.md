@@ -1,8 +1,26 @@
-Your website just got hacked. Now what?
+Is someone watching your phone?
 
 Rapid Restore Security. Call or text (314) 467-0696. Jason James, St. Louis.
 
-Version 2, Dec 10, 2026. This version applies every note from version 1. Prices follow docs/pricing.md. Edit here, then export to PDF to print.
+Version 4, Dec 11, 2026. The printed flyer is site/flyer.html and flyer-print.pdf. It leads with the phone check, and the website work follows. Prices follow docs/pricing.md. Edit here, then export to PDF to print.
+
+SPY APPS ON A PHONE: THE SIGNS
+
+- Battery drains fast, or the phone is warm when idle
+
+- Data use rises, and your bill shows it
+
+- Someone knows where you were, or repeats a private message
+
+- An app you did not install, or one with no icon
+
+- Your Apple or Google account lists an unknown device
+
+- The screen lights up on its own
+
+PHONE CHECKS
+
+Phone triage, one phone, 30 to 45 minutes: $75, and the $75 comes off the reformat. Reformat and lockdown is $150 in total: the removal, a wipe, a clean restore, and the accounts secured again. We do it together on a video call. You hold the phone, and I never ask for the passcode. If you are in danger, call the National Domestic Violence Hotline first: 1-800-799-7233, or text START to 88788.
 
 A WARNING PAGE TURNS PAYING VISITORS AWAY
 
@@ -55,6 +73,10 @@ Office computers: $150 first, $100 each extra
 Ransomware triage: from $400
 
 Check-only visit, when no hack is found: $75
+
+Phone triage, one phone: $75, credited against the reformat and lockdown
+
+Reformat and lock down, after the triage: $150 in total
 
 A custom job starts with a $100 triage, credited against the job if it goes ahead
 
@@ -123,3 +145,19 @@ WHAT CHANGED IN VERSION 2
 6. Added the services line at the bottom for search.
 
 7. Added the $75 check, the $100 triage and the extra-site price, so every number matches docs/pricing.md.
+
+WHAT CHANGED IN VERSION 4
+
+1. One phone price: a $100 triage, credited against the cleanup.
+
+2. Phone cleanup is $150 to $200 in total, so $50 to $100 more.
+
+3. Took out the $75 phone check, the $150 deep check and the $250 business review.
+
+WHAT CHANGED IN VERSION 5
+
+1. The phone triage is $75, not $100.
+
+2. One flat phone price after that: reformat and lockdown, $150 in total, with the $75 triage credited.
+
+3. Took out the $150 to $200 range, so no caller hears two numbers.

@@ -2,7 +2,7 @@
 
 Cyberattack clean-up and recovery business kit. Owner: Jason James. Based near Warrenton, MO, serving St. Louis. Draft, Dec 10, 2026.
 
-What the business does: emergency clean-up for hacked websites, web servers and office computers, then ongoing monitoring. Flat prices, written report every job.
+What the business does: phone checks for spy apps and hidden monitoring, and emergency clean-up for hacked websites, web servers and office computers, then ongoing monitoring. Flat prices, written report every job. The phone check leads every page, flyer, ad and post.
 
 This repo is the shared source of truth. The original documents live in the Google Drive folder "Incident Response Business". Chats work from this repo, not from Drive.
 
@@ -12,11 +12,11 @@ This repo is the shared source of truth. The original documents live in the Goog
 
 ## Live site
 
-https://rapid-restore-security-i5g6bd-preview.freebuff.site
+https://rapid-restore-security.pages.dev
 
-Free hosting on Freebuff Sites. The site is `site/` in this repo, served by `worker.js` through `env.ASSETS`. To change the site: edit `site/`, deploy with the manifest `sites.manifest.json`, then publish.
+Hosted on Cloudflare Pages. The site is `site/` in this repo, served by `worker.js` through `env.ASSETS`. To change the site: edit `site/`, deploy with the manifest `sites.manifest.json`, then publish.
 
-The production environment is created but not published. Use it when you want to move off the preview URL.
+The same `site/` folder also builds on Freebuff Sites (site `i5g6bd`), which is a preview copy, not the public address. The page was deployed to Cloudflare Pages on Dec 11, 2026, and it matches the repo. For the next deploy, see [`DEPLOY.md`](DEPLOY.md).
 
 Print page: `/flyer.html` on the live site. On Samsung DeX, use Chrome, then Print, then Save as PDF. It is set for US Letter at 100% and fits one page.
 
@@ -73,8 +73,12 @@ again. Details: `flyer-remotion/README.md`.
 | 17 | [docs/17-lead-tracker.md](docs/17-lead-tracker.md) | Lead sheet and fields |
 | 18 | [docs/18-pricing-rules-and-response-times.md](docs/18-pricing-rules-and-response-times.md) | Rules for odd jobs and response times |
 | 19 | [docs/19-gamma-deck-outline.md](docs/19-gamma-deck-outline.md) | Slide outline for Gamma |
-| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 2 |
+| 20 | [docs/20-flyer-your-website-just-got-hacked.md](docs/20-flyer-your-website-just-got-hacked.md) | Flyer, version 4, phone checks first |
 | 21 | [docs/21-startup-steps-and-links.md](docs/21-startup-steps-and-links.md) | Free and cheap first steps, with links, fees and the name check result |
+| 27 | [docs/27-client-call-script.md](docs/27-client-call-script.md) | One-page script for a client call, phone first |
+| 28 | [docs/28-yes-no-call-workflow.md](docs/28-yes-no-call-workflow.md) | Yes/no call path, with a link for each branch |
+| 29 | [docs/29-call-script-review.md](docs/29-call-script-review.md) | Goals for a call, a test call, and the gaps in docs 27 and 28 |
+| 30 | [docs/30-facebook-marketplace-listing.md](docs/30-facebook-marketplace-listing.md) | Facebook Marketplace ad, three versions, setup fields and the first reply |
 | - | [docs/pricing.md](docs/pricing.md) | The one price list |
 
 Brand: [logo.svg](logo.svg)
@@ -83,9 +87,9 @@ Brand: [logo.svg](logo.svg)
 
 | File | What it is |
 |------|-----------|
-| [site/index.html](site/index.html) | One page: headline, signs, services, prices, about, questions, contact |
-| [site/report.html](site/report.html) | The "My site is hacked" intake, doc 04 questions |
-| [site/flyer.html](site/flyer.html) | Printable flyer, version 2 prices, US Letter, one page |
+| [site/index.html](site/index.html) | One page: phone checks first, then website signs, services, prices, about, questions, contact |
+| [site/report.html](site/report.html) | Intake, doc 04 questions. It says a phone check starts by phone, not with the form |
+| [site/flyer.html](site/flyer.html) | Printable flyer, version 4, phone checks first, US Letter, one page |
 | [site/styles.css](site/styles.css) | Dark navy and green, mobile first |
 | [site/app.js](site/app.js) | Builds the intake summary and opens the mail app. No backend, nothing stored |
 | [site/assets/logo.svg](site/assets/logo.svg) | Logo |

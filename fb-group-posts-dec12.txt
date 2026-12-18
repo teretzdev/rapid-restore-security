@@ -1,0 +1,131 @@
+Facebook group posts: Saturday, December 12, 2026
+
+Six posts are left. O'Fallon and St Louis Small Business are done.
+Post from your own profile, not the business page.
+Post in this order. Leave 30 to 40 minutes between posts.
+No price and no link in the text. Send the price list in a message when someone asks.
+Every text has the business name, the phone, the email and the town.
+You can add the card photo to each post: mockups/phone-hacked-card.png. It has no price.
+
+Wentzville MO 411 is not here. It takes posts on Monday, Wednesday and Friday only.
+Its text is in docs/24-post-timer-today.md, for Monday, December 14.
+
+After each post goes live: tell me the group name. I set Last post to 2026-12-12 and
+Next post to 2027-01-11 in tracker/fb-groups.csv. Warrenton gets one post only, so it
+gets Last post and no Next post.
+
+If a group holds the post for admin approval, asks for a fee, or rejects it: stop on
+that group, tell me the reason, and go on to the next one.
+
+
+1. St Louis Small Business -- DONE Dec 12
+Link: https://www.facebook.com/groups/867375351697344
+Limit: one post per 30 days
+
+--- copy from here ---
+
+Sharing my business info, as the group asks.
+
+Rapid Restore Security. I check phones for spy apps and hidden monitoring, and I clean hacked websites for small businesses in St. Louis and St. Charles County. Remote work is my default, so I can help anywhere in the US.
+
+What you get: the price before I start, the work, and a short written report of what I found and what to change.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, St. Louis MO. Message me with what you see, and I will tell you what it means.
+
+--- stop copy ---
+
+
+2. St. Louis Business Owners
+Link: https://www.facebook.com/groups/stlouisbusinessowners
+Limit: one post per 30 days
+
+--- copy from here ---
+
+I am new here, so a short hello.
+
+I check phones for spy apps and hidden monitoring, and I clean hacked WordPress and store sites. People usually find out about a spy app from a feeling, not a warning. On a site, they find out from a customer or from Google.
+
+If someone seems to know your messages or where you were, ask me. If your site is slow, sends mail you did not write, or has an admin user nobody added, ask me too. I answer free.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, St. Louis area MO. Remote anywhere in the US.
+
+--- stop copy ---
+
+
+3. Small Businesses of Lake St. Louis & Surrounding Areas
+Link: https://www.facebook.com/groups/smallbusinessesoflakestlouissurroundingareas
+Limit: one post per 30 days
+
+--- copy from here ---
+
+Lake St. Louis and Wentzville: if your phone runs hot and drains by noon, or your site shows a warning page, act the same day.
+
+I check phones for spy apps, and I clean hacked WordPress and store sites. I work remote, I tell you the price before I start, and I give you a short written report.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, Lake St. Louis MO. The first question is free. I will send the price list by message before any work starts.
+
+--- stop copy ---
+
+
+4. Contractors & Businesses of STL/STC
+Link: https://www.facebook.com/groups/642276319633420
+Limit: one post per 30 days
+
+--- copy from here ---
+
+For the contractors here: a phone that another person watches can hand over your quotes, your customer texts and your location. A hacked site can do the same with your quote form and your customer emails. That is a customer problem, not just a phone or website problem.
+
+I check phones for spy apps, and I clean hacked WordPress and store sites, for businesses that serve homes and offices in St. Louis and St. Charles County. I work remote and I give the price before I start.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, St. Louis MO. If someone seems to know your messages, or your host sent a warning about malware, message me and I will tell you what to do first.
+
+--- stop copy ---
+
+
+5. St Charles 411
+Link: https://www.facebook.com/groups/176305229764872
+Limit: one post per 30 days
+Note: this page did not load from here on Dec 11. Open it first and check the rules.
+
+--- copy from here ---
+
+Small business owners in St. Charles: if your phone runs hot and drains fast, or your website shows a warning page, you can get help today.
+
+I check phones for spy apps, and I clean hacked WordPress and store sites. I work remote, I give the price before I start, and I send a short written report at the end.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, St. Charles MO.
+
+--- stop copy ---
+
+
+6. St. Charles County Small Businesses
+Link: https://www.facebook.com/groups/1184315541626551
+Limit: one post per 30 days
+
+--- copy from here ---
+
+Posting for the local business owners here.
+
+If your phone drains fast and someone seems to know where you were, get the phone checked. If your site shows a warning page, do not pay the first company that calls you. Those calls are often scams.
+
+I check phones for spy apps, and I clean hacked WordPress and store sites in St. Charles County. I work remote, I give the price before I start, and I send a short written report of what was changed.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, St. Charles County MO. First question free.
+
+--- stop copy ---
+
+
+7. Warrenton/Warren County Missouri Community Group
+Link: https://www.facebook.com/groups/warrenton.mo
+Limit: one post only
+Note: this is the home town. One post, then stop.
+
+--- copy from here ---
+
+I work from Warrenton. I check phones for spy apps, and I clean hacked websites for small businesses across Warren County, St. Charles County and St. Louis.
+
+For a phone, you show me the screen on a video call and I tell you what I see. For a site, do not pay the company that calls you first. Get a second look.
+
+Rapid Restore Security, (314) 467-0696, teretz@gmail.com, Warrenton MO. I give the price before I start, and I send a written report at the end. Happy to answer questions here for free.
+
+--- stop copy ---

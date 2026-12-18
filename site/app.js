@@ -52,7 +52,7 @@ if (form) {
 
     const business = document.getElementById('business').value.trim();
     const body = summary();
-    const subject = 'Hacked site: ' + business;
+    const subject = 'Website job: ' + business;
     const href =
       'mailto:teretz@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 
@@ -72,7 +72,7 @@ if (form) {
   });
 
   copyButton.addEventListener('click', async () => {
-    const text = 'Hacked site: ' + document.getElementById('business').value.trim() + '\n\n' + summary();
+    const text = 'Website job: ' + document.getElementById('business').value.trim() + '\n\n' + summary();
     try {
       await navigator.clipboard.writeText(text);
       copyButton.textContent = 'Copied';

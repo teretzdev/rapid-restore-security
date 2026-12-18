@@ -1,0 +1,106 @@
+name,category,town,phone,homepage,online_page,home_status,home_final,flags,detail
+Michael F. Grasso DDS,dental,Chesterfield,(636) 777-7700,https://mfgrassodds.com/,,200,https://www.mfgrassodds.com/,,
+Row & Pucel DDS,dental,Chesterfield,(636) 391-1911,http://www.rowpuceldental.com/,http://rowpuceldental.com/appointment_request.html,200,https://www.rowpuceldental.com/,no https,payment page is plain http
+Chesterfield Valley Dental,dental,Chesterfield,(636) 537-5240,https://www.chesterfieldvalleydental.com/,https://www.chesterfieldvalleydental.com/contact,200,https://www.chesterfieldvalleydental.com/,,
+Licata Dental,dental,Chesterfield,(636) 532-2101,https://licatadental.com/,https://leadsmanagementweb.revenuewell.com/f3890e62-4bd2-47e0-b0eb-b221bc8bf018?Location=1,200,https://licatadental.com/,no form,online page has no form and no booking service
+Demko Orthodontics,ortho,Chesterfield,314-576-4955,https://demkosmiles.com/,https://demkosmiles.com/online-payments,200,https://www.demkosmiles.com/,no form,online page has no form and no booking service
+Carron Family Dental,dental,Ballwin,(636) 256-3559,https://www.ballwinmodentist.com/,https://patientsreach.com/schedule/ballwinmodentist/patient_types/,200,https://www.ballwinmodentist.com/,no form,online page has no form and no booking service
+Century Orthodontics,ortho,Manchester,(636) 391-0499,https://www.centuryorthodontics.com/,https://edgebooking.ortho2.com/search?catalog=25a3b2cf-cd2f-40bf-8f8d-a8f5b982b3b9&code=srmcbf,200,https://www.centuryorthodontics.com/,,
+Little Pearls Pediatric Dentistry,dental,Manchester,(314) 343-1037,https://lppdstl.com/,,403,https://lppdstl.com/,site down,home returns 403
+St. Louis Dental West,dental,Kirkwood,(314) 965-4624,https://stldentalwest.com/,https://app.nexhealth.com/appt/st-louis-dental-west,403,https://stldentalwest.com/,site down,home returns 403
+Plahn DDS,dental,Kirkwood,(314) 965-7222,https://www.plahndds.com/,https://plahndds.com/appointments/,[Errno -2] Name or service not known,https://www.plahndds.com/,site down; page dead,home: [Errno -2] Name or service not known | online page: [Errno -2] Name or service not known
+Junction Orthodontics,ortho,Kirkwood,(314) 821-1101,https://www.junctionortho.com/,,200,https://www.junctionortho.com/,,
+Butler Dental,dental,Webster Groves,(314) 961-6406,https://www.butlerdentalstl.com/,https://butlerdentalstl.com/appointment/,200,https://www.butlerdentalstl.com/,,online page redirects to butlerdentalstl.com:443
+Crews Dental,dental,Webster Groves,(314) 961-3244,https://www.crewsdental.com/,,200,https://crewsdental.com/,,
+Fenton Family Dentistry,dental,Fenton,(636) 326-7633,https://www.fenton-familydentistry.com/,https://pay.balancecollect.com/m/fentonfd,[Errno -2] Name or service not known,https://www.fenton-familydentistry.com/,site down,home: [Errno -2] Name or service not known
+Sunset Tower Family & Implant Dentistry,dental,Sunset Hills,(314) 849-5600,https://sunset-tower.com/,https://sunset-tower.com/contact-us/,403,https://sunset-tower.com/,site down; page dead,home returns 403 | online page returns 403
+SmileWell Dental,dental,Affton,(314) 849-1998,https://www.smilewellstl.com/,https://smilewellstl.com/schedule-appointment/,200,https://smilewellstl.com/,,
+Des Peres Family Dentistry,dental,Des Peres,(314) 394-0540,https://desperesfamilydentistry.com/,,200,https://desperesfamilydentistry.com/,,
+Zieba Family Dentistry,dental,Ellisville,(636) 391-6030,https://www.ziebafamilydentistry.com/,https://ziebafamilydentistry.com/contact-us/,200,https://www.ziebafamilydentistry.com/,,
+Ries Orthodontics,ortho,Ellisville,(636) 230-6100,https://riesortho.com/,https://edgebooking.ortho2.com/search?catalog=18fbf8b0-a217-4fb9-8b64-808895486d9f&code=oyvdrv,200,https://www.riesortho.com/,,
+My Wildwood Dentist,dental,Wildwood,(636) 273-9258,http://mywildwooddentist.com/,http://mywildwooddentist.com/make-appointment,200,https://mywildwooddentist.com/,no https,payment page is plain http
+Scanlon Family Dental,dental,St. Peters,(636) 441-1020,https://scanlonfamilydental.com/,https://paymydentist.net/patientpay/111569,403,https://scanlonfamilydental.com/,site down; page dead,home returns 403 | online page: [Errno -5] No address associated with hostname
+My St. Peters Dentist,dental,St. Peters,(636) 477-1000,https://mystpetersdentist.com/,https://mystpetersdentist.com/make-appointment/,200,https://piperhilldentistry.com/,page dead,online page returns 404
+Jungermann Dental Care,dental,St. Peters,(636) 928-4441,http://jungermanndentalcare.com/,http://jungermanndentalcare.com/make-appointment,200,https://jungermanndentalcare.com/,no https,payment page is plain http
+Confident Smiles & Implants,dental,O'Fallon,(636) 447-6060,https://confidentsmilesandimplants.com/,https://book.modento.io/confident-smiles-implants-mo,403,https://confidentsmilesandimplants.com/,site down; no form,home returns 403 | online page has no form and no booking service
+Dardenne Dental Arts,dental,O'Fallon,(636) 978-4848,https://www.dardennedentalarts.com/,https://dardennedentalarts.com/request-appointment/,403,https://www.dardennedentalarts.com/,site down; page dead,home returns 403 | online page returns 403
+ActOn Dentistry,dental,Wentzville,(636) 327-5600,https://actondentistry.com/,https://actondentistry.com/contact/,200,https://actondentistry.com/,,
+Parkway Family Dental Care,dental,Wentzville,(636) 327-6880,https://parkwayfamilydentalcare.com/,https://parkwayfamilydentalcare.com/contact-us/,403,https://parkwayfamilydentalcare.com/,site down; page dead,home returns 403 | online page returns 403
+Hawk Ridge Dental Care,dental,Lake St. Louis,(636) 561-4540,https://www.hawkridgedentalcare.com/,https://hawkridgedentalcare.com/appointment-request/,200,https://www.hawkridgedentalcare.com/,,
+Monticello Dental Care,dental,Weldon Spring,(636) 300-4280,https://monticellodental.com/,https://monticellodental.com/contact,200,https://monticellodental.com/,,
+Cottleville Smiles,dental,Cottleville,(636) 928-4090,http://www.cottlevillesmiles.com/,https://book.modento.io/c/ca0e38af9ac740b9a14bce3c419ac9b9/csbookonline,200,https://goodcompanydental.com/,no form,online page has no form and no booking service
+Florissant Dental Services,dental,Florissant,(314) 831-8500,https://florissantdentalservices.com/,https://florissantdentalservices.com/contact/,200,https://florissantdentalservices.com/,,
+Kling Orthodontics,ortho,Florissant,(314) 837-5787,https://www.klingorthodontics.com/,,200,https://www.klingorthodontics.com/,,
+Derhake Dental,dental,Florissant,(314) 921-0070,https://www.derhakedental.com/,https://onlinebooking.mydentistlink.com/4a1ba522-afaa-4ec6-8dba-ba9dc2f538c3/ec6e3b6d-7e86-4c27-bb95-b213f82ea80b,200,https://www.derhakedental.com/,page dead,online page returns 403
+Lindbergh Dental,dental,Florissant,(314) 408-8390,https://lindberghdental.com/,https://lindberghdental.com/appointment/,403,https://lindberghdental.com/,site down; page dead,home returns 403 | online page returns 403
+Arch Dentistry,dental,Hazelwood,(314) 764-5312,https://www.archdentistry.com/,,200,https://www.archdentistry.com/,,
+Total Care Dental,dental,Bridgeton,(314) 739-3300,http://mytotalcaredental.com/,http://mytotalcaredental.com/make-appointment,200,https://mytotalcaredental.com/,no https,payment page is plain http
+The Smile Company,dental,Maryland Heights,(314) 254-4000,https://smilecodental.com/,https://patientviewer.com/?RSID=36373932&CID=30&C=1256,200,https://smilecodental.com/,,
+Pristine Dental and Orthodontics,dental,St. Ann,(314) 427-7400,https://pdgcare.com/dentist-in-st-ann-mo,https://onlineappointment.carestack.com/?dn=pdo&ln=30085,200,https://pdgcare.com/dentist-in-st-ann-mo/,no form,online page has no form and no booking service
+Kirkwood Animal Hospital,vet,Kirkwood,(314) 965-2660,https://kirkwoodvets.com/,https://app.petdesk.com/request-appointment/kirkwood-animal-hospital?placeGUID=6b184801-50e0-4217-ae26-d5b8fcd6135e,200,https://kirkwoodvets.com/,,
+Barrett Station Veterinary Clinic,vet,Ballwin,(314) 822-2882,https://www.barrettstationvet.com/,https://portal.chckup.app/book/barrett-station-veterinary-clinic,200,https://www.barrettstationvet.com/,no form,online page has no form and no booking service
+Kehrs Mill Veterinary Care,vet,Ballwin,(636) 204-5229,https://www.kehrsmillvetcare.com/,https://kehrsmillvetcare.greatpetrx.com/,200,https://www.kehrsmillvetcare.com/,page dead,online page returns 403
+Old Webster Animal Hospital,vet,Webster Groves,(314) 968-2002,https://oldwebsteranimalhospital.com/,http://caseydavisdvm.greatpetrx.com/,200,https://oldwebsteranimalhospital.com/,home error text; page dead,home page shows: under construction | online page returns 403
+Yorkshire Animal Hospital,vet,Webster Groves,(314) 843-2394,https://yorkshireanimalhospital.com/,https://app.petdesk.com/sign-up/yorkshire-animal-hospital/a8a6e25a-d363-4491-a8e9-eecc3424c85c,403,https://yorkshireanimalhospital.com/,site down,home returns 403
+Clarkson-Wilson Veterinary Clinic,vet,Chesterfield,(636) 530-1808,https://clarksonwilsonvet.com/,https://clarksonwilsonveterinaryclinic.ourvet.com/pet/,200,https://clarksonwilsonvet.com/,,
+Kersting Veterinary Hospital,vet,Chesterfield,(314) 469-6661,https://kerstingveterinaryhospital.com/,https://kerstingveterinaryhospital.com/book-now,403,https://kerstingveterinaryhospital.com/,site down; page dead,home returns 403 | online page returns 403
+Veterinary Care Center,vet,Chesterfield,(636) 537-9960,https://vetcarechesterfield.com/,https://vetcarechesterfield.com/appointment,403,https://vetcarechesterfield.com/,site down; page dead,home returns 403 | online page returns 403
+Chesterfield Veterinary Center,vet,Chesterfield,(314) 469-1700,https://chesterfieldvets.com/,https://chesterfieldvets.ourvet.com/pet/,200,https://chesterfieldvets.com/,,
+Clayton Road Veterinary Hospital,vet,Chesterfield,(636) 394-7501,https://claytonroad.vet/,https://claytonroadvethospital.vetsfirstchoice.com/,200,https://www.claytonroad.vet/,page dead,online page returns 403
+Florissant Animal Hospital,vet,Florissant,(314) 921-0500,http://floah.com/,https://shop.florissantanimalhospital.com/,200,https://www.florissantanimalhospital.com/,,
+Affton Veterinary Clinic,vet,Affton,(314) 352-8600,https://afftonvet.com/,https://shop.afftonvet.com/pet/,403,https://afftonvet.com/,site down,home returns 403
+Big Bend Veterinary Clinic,vet,Richmond Heights,(314) 781-6121,http://bigbendvet.com/,,403,https://bigbendvet.com/,site down,home returns 403
+MetroVet St. Louis,vet,Clayton,(314) 794-6800,https://metrovetstl.com/,https://metrovetstl.com/prescription-refills-form/,403,https://metrovetstl.com/,site down; page dead,home returns 403 | online page returns 403
+Animal Clinic of Clayton,vet,Clayton,(314) 863-2400,http://animalclinicofclayton.com/,,403,https://vcahospitals.com/clayton,site down,home returns 403
+City Paws Veterinary Clinic,vet,St. Louis,(314) 644-0404,https://www.citypawsvet.com/,https://citypawsvet.com/?ottoWidgetOpen=true&ottoWidgetSelectRequestType=RequestAppointment,200,https://www.citypawsvet.com/,,
+Hillside Animal Hospital,vet,St. Louis,(314) 645-2141,https://www.hillsideanimalhospital.net/,https://hillsideanimalhospital.covetruspharmacy.com/,403,https://www.hillsideanimalhospital.net/,site down; page dead,home returns 403 | online page returns 403
+Jefferson Animal Hospital,vet,St. Louis,(314) 772-4438,https://jeffersonanimalhospital-stl.com/,https://jeffersonanimalhospital-stl.com/request-an-appointment,200,https://jeffersonanimalhospital-stl.com/,,
+Jewell Animal Hospital,vet,St. Louis,(314) 351-4700,http://www.jewellanimalhospitalstl.com/,http://jewellanimalhospitalstl.com/request-services/,200,https://jewellanimalhospitalstl.com/,no https,payment page is plain http
+Watson Road Veterinary Clinic,vet,St. Louis,(314) 644-1544,https://www.watsonrdvet.com/,https://watsonrdvet.covetruspharmacy.com/,200,https://www.watsonrdvet.com/,page dead,online page returns 403
+Harvester Animal Clinic,vet,St. Peters,(636) 447-3565,https://harvesteranimalclinic.com/,https://harvesteranimalclinic.com/payment-options,200,https://harvesteranimalclinic.com/,,
+Pet Health Center,vet,St. Peters,636-447-4555,https://pethealthctr.com/,https://petcare.vettersoftware.com/new-visit?vetId=UzVkUTdiZUo3ZWl3U0RNb3lWalJLYkg5US9ROVJ6eEp2OW9EWDFwVUVUQT06Op1UId4vP5s0ECxR6KGgFBg,403,https://pethealthctr.com/,site down; no form,home returns 403 | online page has no form and no booking service
+Pet Pals Animal Hospital,vet,St. Peters,(636) 278-7257,https://petpalsanimalhospital.com/,https://petpalsanimalhospital.com/saint-peters-mo-vet-appointment/,403,https://petpalsanimalhospital.com/,site down; page dead,home returns 403 | online page returns 403
+Back on Track Veterinary Hospital,vet,O'Fallon,(636) 477-6740,https://backontrackvet.com/,http://appointments.petdesk.com/?placeGUID=2a39fb47-4447-42ff-881c-f13a0cdfd206,200,https://backontrackvet.com/,home error text; no https,home page shows: coming soon | payment page is plain http | online page redirects to app.petdesk.com:443
+Hawk Ridge Animal Hospital,vet,Lake St. Louis,636-755-9500,https://hawkridgeanimalhospital.com/,https://hawkridgeanimalhospital.com/appointment-request-form-louis-mo/,200,https://hawkridgeanimalhospital.com/,,
+Animal Medical Center Wentzville,vet,Wentzville,(636) 332-4411,https://www.wentzvillevet.com/,https://wentzvillevet.com/make-an-appointment,200,https://www.wentzvillevet.com/,,
+Cottleville Animal Hospital,vet,Cottleville,636-317-1277,http://cottlevilleanimalhospital.com/,http://cottlevilleanimalhospital.com/book-online/,200,https://cottlevilleanimalhospital.com/,no https,payment page is plain http
+Wright City and Warrenton Veterinary Clinics,vet,Wright City,(636) 745-3377,https://wrightcityvetclinic.com/,https://wrightcityvet.ourvet.com/pet/,403,https://wrightcityvetclinic.com/,site down,home returns 403
+The Pet Vet,vet,Troy,(636) 255-9422,https://thepetvettroy.com/,https://petportal.vet/the-pet-vet,200,https://thepetvettroy.com/,no form,online page has no form and no booking service
+Lincoln County Animal Hospital,vet,Troy,636-528-5099,https://lcah.net/,https://olsr3.covetrus.com/,403,https://lcah.net/,site down,home returns 403
+Animal House Veterinary Hospital,vet,Arnold,(636) 464-1038,https://www.animalhousevetstl.com/,https://animalhousevetstl.com/request-appointment.pml,200,https://www.animalhousevetstl.com/,,
+Rebecca Darland Pet Clinic,vet,Festus,(636) 937-2546,https://www.rebeccadarlandpetclinic.com/,https://darlandpetclinic.vetsfirstchoice.com/,200,https://www.rebeccadarlandpetclinic.com/,page dead,online page returns 403
+Jones Animal Health Clinic,vet,Crystal City,(636) 937-9000,https://jonesanimalclinic.com/,https://jonesanimalclinic.com/book-an-appointment/,403,https://jonesanimalclinic.com/,site down; page dead,home returns 403 | online page returns 403
+De Soto Veterinary Hospital,vet,De Soto,(636) 586-3572,https://desotovet.net/,,200,https://desotovet.net/,,
+Imperial Animal Hospital,vet,Imperial,636-464-0777,https://imperialvets.com/imperial-animal-hospital,https://connect.allydvm.com/practice/imperialah/appointment_request,200,https://imperialvets.com/imperial-animal-hospital/,page dead,online page returns 403
+Alexander Realty Homes,real estate,St. Charles,636-669-1717,https://alexanderrealtyhomes.com/,https://alexanderrealtyhomes.com/contact-us,200,https://www.alexrlty.com/,page dead,online page returns 404
+Mike Fisher & Associates Realty,real estate,St. Charles,314-518-0806,https://www.mikefisher.us/,https://mikefisher.us/listings,403,https://www.mikefisher.us/,site down; page dead,home returns 403 | online page returns 403
+Dutchman Realty,real estate,St. Charles,314-267-2664,https://dutchmanrealty.com/,https://dutchmanrealty.com/properties/,403,https://dutchmanrealty.com/,site down; page dead,home returns 403 | online page returns 403
+Wolfe Realty,real estate,St. Charles,314-753-9800,https://wolferealtystl.com/,https://wolferealtystl.com/ContactMeInformation,200,https://wolferealtystl.com/,,
+The Merle Schneider Group,real estate,St. Charles,314-422-8040,http://merleschneider.com/,http://merleschneider.com/valuation-form,200,https://merleschneider.com/,no https,payment page is plain http
+Blondin Real Estate,real estate,Wentzville,636-398-5770,https://blondinrealestate.com/,https://blondinrealestate.com/contact,200,https://blondinrealestate.com/,,
+Koda Realty,real estate,St. Peters,636-378-7093,https://www.kodastl.com/,https://search.kodastl.com/search,200,https://www.kodastl.com/,page error text,online page shows: coming soon
+Key Cornerstone Realty,real estate,St. Peters,636-447-8661,https://keycornerstonerealty.com/st-peters-mo-real-estate,https://keycornerstonerealty.com/contact-form/,404,https://www.keycornerstonerealty.com/st-peters-mo-real-estate,site down; page dead,home returns 404 | online page returns 404
+Envision Realty,real estate,O'Fallon,636-351-3553,https://www.envisionrealty.us/,https://www.envisionrealty.us/contact.php,403,https://www.envisionrealty.us/,site down; page dead,home returns 403 | online page returns 403
+Cribbin Realty,real estate,O'Fallon,314-954-6500,https://cribbinrealty.com/,https://cribbinrealty.com/contact/,200,https://cribbinrealty.com/,,
+STL Premier Real Estate,real estate,O'Fallon,636-734-4022,https://stlpremierrealestate.com/,https://stlpremierrealestate.com/search,200,https://www.stlpremierrealestate.com/,home error text; page dead,home page shows: coming soon | online page returns 404
+Gateway Realty Group,real estate,O'Fallon,636-626-0753,https://livingstlouismo.com/,https://livingstlouismo.com/contact/,200,https://livingstlouismo.com/,,
+First Freedom Properties,real estate,O'Fallon,636-856-3358,https://firstfreedomproperties.com/,,200,https://www.firstfreedomproperties.com/,,
+Call Dolly Realtors,real estate,Lake St. Louis,636-265-1180,https://calldolly.com/,https://calldolly.com/contact/,200,https://calldolly.com/,,
+Westbound Real Estate,real estate,Foristell,636-456-5922,https://www.westboundrealestate.com/,https://westboundrealestate.com/homes-for-sale/,200,https://westboundrealestate.com/,page error text,online page shows: coming soon
+Gold Bell Real Estate,real estate,Foristell,636-614-8693,https://goldbellre.com/,https://goldbellre.com/contact,200,https://www.goldbellre.com/,,
+Susan Brewer Service First Real Estate,real estate,Cottleville,636-936-8600,https://service1sthomes.com/,https://service1sthomes.com/contact/,403,https://service1sthomes.com/,site down; page dead,home returns 403 | online page returns 403
+Kirkwood Real Estate,real estate,Kirkwood,314-805-5963,http://kirkwoodrealestate.net/,http://kirkwoodrealestate.net/search-mls/,200,http://kirkwoodrealestate.net/,no https,payment page is plain http
+Mary Vann Realtor,real estate,Kirkwood,(314) 574-3030,https://maryvann.com/,https://maryvann.com/contact,200,https://www.maryvann.com/,,
+Hilbert Nation Realty,real estate,Ballwin,(314) 481-7355,http://hilbertnationrealty.com/,,200,https://sites.google.com/hn-re.com/hilbertnationrealty/home,,
+The Otto Group,real estate,Ballwin,(314) 816-6885,https://theottogrp.com/,,200,https://www.theottogrp.com/,,
+GFW Properties LLC,real estate,Ballwin,636-686-0569,https://gfwproperties.com/,,200,https://www.gfwproperties.com/,,
+L.K. Wood Realty Services,real estate,Affton,314-849-6300,http://lkwood.com/,,522,https://lkwood.com/,site down,home returns 522
+Vogel Team Realty,real estate,Oakville,(314) 805-7854,https://www.stlhomes.org/,https://stlhomes.org/contact,200,https://www.stlhomes.org/,,
+EXIT Elite Realty,real estate,Arnold,(636) 464-3222,https://exiteliterealtystl.com/,https://exiteliterealtystl.com/search,timed out,https://exiteliterealtystl.com/,site down; page dead,home: timed out | online page: timed out
+Main Key Realty,real estate,Festus,636-937-7727,https://mainkey.net/,https://mainkey.net/contact.php,403,https://mainkey.net/,site down; page dead,home returns 403 | online page returns 403
+Heartland Realty,real estate,De Soto,(636) 337-0600,https://www.heartlandhomesrealty.com/,https://heartlandhomesrealty.com/search,200,https://www.heartlandhomesrealty.com/,no form,online page has no form and no booking service
+Gateway Real Estate,real estate,Crystal City,636-614-0433,https://mygatewayhomes.com/,http://festus.mygatewayhomes.com/,200,https://mygatewayhomes.com/,no https,payment page is plain http
+Hearth 2 Home Realty,real estate,Imperial,636-741-4414,https://whetstoneteam.hearth2home.com/,https://whetstoneteam.hearth2home.com/contact-us,200,https://whetstoneteam.hearth2home.com/,,
+Sunset Realty Co.,real estate,Hillsboro,636-797-2700,https://sunsetrealtyco.com/,https://sunsetrealtyco.com/contact1.html,200,https://sunsetrealtyco.com/,no form,online page has no form and no booking service
+Bethany DeMaggio Realtor,real estate,Webster Groves,(314) 681-7447,https://bethanydemaggio.com/,,200,https://bethanydemaggio.com/,,
+Big Bend Realty,real estate,Webster Groves,(314) 657-0947,http://bigbendrealtyllc.com/,http://bigbendrealtyllc.com/contact-us,200,https://www.bigbendrealtyllc.com/,no https,payment page is plain http
